@@ -6,32 +6,36 @@
 <title>ALMOND Beauty Salon — Design Preview</title>
 <meta name="description" content="Review draft for ALMOND Beauty Salon: private-room manicures and pedicures in Woodley Park, Washington, DC. Opening soon.">
 <meta name="robots" content="noindex, nofollow, noarchive">
-<meta name="theme-color" content="#2446A8">
+<meta name="theme-color" content="#183549">
 <link rel="icon" href="./favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="./preview.css">
+<script src="./copy.js"></script>
+<script src="./i18n.js"></script>
+<script src="./icons.js"></script>
+<script src="./packages.js"></script>
 <script src="./support.js"></script>
 </head>
 <body>
-<noscript><p style="padding:24px;font-family:system-ui,sans-serif">This design preview needs JavaScript. For salon inquiries, email <a href="mailto:almondubs@gmail.com">almondubs@gmail.com</a>.</p></noscript>
+<noscript><p style="padding:24px;font-family:system-ui,sans-serif">This design preview needs JavaScript. For salon inquiries, email <a href="mailto:almondubs@gmail.com" class="almond-link-with-icon">almondubs@gmail.com</a>.</p></noscript>
 <x-dc>
 <helmet>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
-<style>body{margin:0;background:#fff;color:#202431;font-family:Manrope,system-ui,sans-serif;-webkit-font-smoothing:antialiased}*{box-sizing:border-box}button,input,textarea,select{font-family:inherit}a{color:#2446A8}a:hover{color:#1B3786}@keyframes almondMarquee{from{transform:translateX(0)}to{transform:translateX(-50%)}}@keyframes almondFloat{0%,100%{transform:translateY(0) rotate(-28deg)}50%{transform:translateY(-16px) rotate(-22deg)}}@keyframes almondProgress{from{width:0}to{width:100%}}@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important;animation:none!important}}</style>
+<style>body{margin:0;background:#F7F2E9;color:#183549;font-family:Manrope,system-ui,sans-serif;-webkit-font-smoothing:antialiased}*{box-sizing:border-box}button,input,textarea,select{font-family:inherit}a{color:#183549}a:hover{color:#102838}@keyframes almondMarquee{from{transform:translateX(0)}to{transform:translateX(-50%)}}@keyframes almondFloat{0%,100%{transform:translateY(0) rotate(-28deg)}50%{transform:translateY(-16px) rotate(-22deg)}}@keyframes almondProgress{from{width:0}to{width:100%}}@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important;animation:none!important}}</style>
 </helmet>
 <div style="background:{{ outerBg }};min-height:100vh">
-<div ref="{{ rootRef }}" style="max-width:{{ frameMax }};margin:0 auto;background:#fff;container-type:inline-size;position:relative">
+<div ref="{{ rootRef }}" style="max-width:{{ frameMax }};margin:0 auto;background:#F7F2E9;container-type:inline-size;position:relative">
 
-<div role="note" style="background:#F7F5F0;color:#4A4F5E;padding:9px 20px;text-align:center;font-size:12px;line-height:1.5;border-bottom:1px solid #E6DCC4">Design preview · Photos and reviews pending · Booking, payments, and messaging are not connected</div>
+<div role="note" style="background:#F1EADF;color:#44545D;padding:9px 20px;text-align:center;font-size:12px;line-height:1.5;border-bottom:1px solid #E6DCC4">{{ copy.k001 }}</div>
 
-<div style="background:#2446A8;color:#fff;padding:10px 20px;display:flex;align-items:center;justify-content:center;gap:14px;text-align:center;font-size:13px;line-height:1.5;letter-spacing:.02em;border-bottom:1px solid #B59A58"><span aria-hidden="true" style="width:6px;height:6px;background:#B59A58;transform:rotate(45deg);flex:none"></span><span>{{ promo }}</span><span aria-hidden="true" style="width:6px;height:6px;background:#B59A58;transform:rotate(45deg);flex:none"></span></div>
+<div style="background:#183549;color:#F7F2E9;padding:10px 20px;display:flex;align-items:center;justify-content:center;gap:14px;text-align:center;font-size:13px;line-height:1.5;letter-spacing:.02em;border-bottom:1px solid #B79A63"><span aria-hidden="true" style="width:6px;height:6px;background:#B79A63;transform:rotate(45deg);flex:none"></span><span>{{ promo }}</span><span aria-hidden="true" style="width:6px;height:6px;background:#B79A63;transform:rotate(45deg);flex:none"></span></div>
 
-<header style="position:sticky;top:0;z-index:20;background:rgba(255,255,255,.97);border-bottom:1px solid #E6DCC4">
-  <div ref="{{ progRef }}" aria-hidden="true" style="position:absolute;left:0;bottom:-1px;height:2px;width:0;background:linear-gradient(90deg,#B59A58,#D8C28A);pointer-events:none"></div>
+<header style="position:sticky;top:0;z-index:20;background:rgba(247,242,233,.97);border-bottom:1px solid #E6DCC4">
+  <div ref="{{ progRef }}" aria-hidden="true" style="position:absolute;left:0;bottom:-1px;height:2px;width:0;background:linear-gradient(90deg,#B79A63,#D6C29F);pointer-events:none"></div>
   <div class="almond-header-row" style="max-width:1320px;margin:0 auto;padding:14px clamp(16px,4cqw,48px);display:flex;align-items:center;justify-content:space-between;gap:24px">
-    <button onClick="{{ goHome }}" aria-label="ALMOND Beauty Salon, home" style="background:none;border:none;padding:4px 0;cursor:pointer;display:flex;flex-direction:column;align-items:center;gap:6px;color:#202431;flex:none">
-      <span class="almond-wordmark" style="font-family:'Cormorant Garamond',Georgia,serif;font-weight:500;font-size:29px;letter-spacing:.34em;line-height:1;margin-right:-.34em">ALMOND</span>
-      <span style="display:flex;align-items:center;gap:8px"><span style="width:14px;height:1px;background:#B59A58"></span><span class="almond-wordmark-caption" style="font-size:10px;font-weight:700;letter-spacing:.32em;text-transform:uppercase;color:#2446A8;line-height:1">Beauty Salon</span><span style="width:14px;height:1px;background:#B59A58"></span></span>
+    <button onClick="{{ goHome }}" aria-label="{{ copy.k002 }}" style="background:none;border:none;padding:4px 0;cursor:pointer;display:flex;flex-direction:column;align-items:center;gap:6px;color:#183549;flex:none">
+      <span class="almond-wordmark" style="font-family:'Cormorant Garamond',Georgia,serif;font-weight:500;font-size:29px;letter-spacing:.34em;line-height:1;margin-right:-.34em">{{ copy.k003 }}</span>
+      <span style="display:flex;align-items:center;gap:8px"><span style="width:14px;height:1px;background:#B79A63"></span><span class="almond-wordmark-caption" style="font-size:10px;font-weight:700;letter-spacing:.32em;text-transform:uppercase;color:#183549;line-height:1">{{ copy.k004 }}</span><span style="width:14px;height:1px;background:#B79A63"></span></span>
     </button>
     <sc-if value="{{ showDesktopNav }}" hint-placeholder-val="{{ true }}">
       <nav style="display:flex;align-items:center;gap:clamp(16px,2.2cqw,32px)">
@@ -40,38 +44,38 @@
         </sc-for>
       </nav>
       <div style="display:flex;align-items:center;gap:20px;flex:none">
-        <div role="group" aria-label="Language" style="display:flex;gap:2px">
+        <div role="group" aria-label="{{ copy.k005 }}" style="display:flex;gap:2px">
           <sc-for list="{{ langs }}" as="l" hint-placeholder-count="3">
             <button onClick="{{ l.onClick }}" aria-label="{{ l.name }}" style="background:none;border:none;cursor:pointer;padding:8px 6px;font-size:12px;letter-spacing:.1em;font-weight:{{ l.weight }};color:{{ l.color }}">{{ l.code }}</button>
           </sc-for>
         </div>
         <div style="display:flex;align-items:center;gap:14px">
-          <sc-if value="{{ preOpening }}" hint-placeholder-val="{{ true }}"><span style="font-size:12px;color:#5A5F6E;text-align:right;line-height:1.35;max-width:96px">{{ ctaNote }}</span></sc-if>
-          <button onClick="{{ primaryAction }}" style="display:inline-flex;align-items:center;justify-content:center;height:48px;padding:0 26px;background:#2446A8;color:#fff;border:none;border-radius:2px;font-size:14px;font-weight:600;letter-spacing:.04em;cursor:pointer;transition:background .2s,box-shadow .3s" style-hover="background:#1B3786;box-shadow:inset 0 0 0 1px #B59A58,0 12px 26px -14px rgba(181,154,88,.9)">{{ ctaLabel }}</button>
+          <sc-if value="{{ preOpening }}" hint-placeholder-val="{{ true }}"><span style="font-size:12px;color:#52636D;text-align:right;line-height:1.35;max-width:96px">{{ ctaNote }}</span></sc-if>
+          <button onClick="{{ primaryAction }}" style="display:inline-flex;align-items:center;justify-content:center;height:48px;padding:0 26px;background:#183549;color:#F7F2E9;border:none;border-radius:2px;font-size:14px;font-weight:600;letter-spacing:.04em;cursor:pointer;transition:background .2s,box-shadow .3s" style-hover="background:#102838;box-shadow:inset 0 0 0 1px #B79A63,0 12px 26px -14px rgba(183,154,99,.9)">{{ ctaLabel }}</button>
         </div>
       </div>
     </sc-if>
     <sc-if value="{{ isCompact }}" hint-placeholder-val="{{ false }}">
       <div class="almond-header-actions" style="display:flex;align-items:center;gap:8px">
-        <button class="almond-header-cta" onClick="{{ primaryAction }}" style="height:44px;padding:0 18px;background:#2446A8;color:#fff;border:none;border-radius:2px;font-size:14px;font-weight:600;cursor:pointer">{{ ctaLabel }}</button>
-        <button class="almond-menu-toggle" onClick="{{ toggleMenu }}" aria-label="Menu" style="height:44px;min-width:64px;padding:0 12px;background:#fff;color:#202431;border:1px solid #D9D4C8;border-radius:2px;font-size:14px;font-weight:600;cursor:pointer">{{ menuLabel }}</button>
+        <button class="almond-header-cta" onClick="{{ primaryAction }}" style="height:44px;padding:0 18px;background:#183549;color:#F7F2E9;border:none;border-radius:2px;font-size:14px;font-weight:600;cursor:pointer">{{ ctaLabel }}</button>
+        <button class="almond-menu-toggle" onClick="{{ toggleMenu }}" aria-label="{{ menuLabel }}" style="height:44px;min-width:64px;padding:0 12px;background:#F7F2E9;color:#183549;border:1px solid #D9D4C8;border-radius:2px;font-size:14px;font-weight:600;cursor:pointer">{{ menuLabel }}</button>
       </div>
     </sc-if>
   </div>
   <sc-if value="{{ showMobileMenu }}" hint-placeholder-val="{{ false }}">
-    <div style="border-top:1px solid #ECE8DF;padding:8px clamp(16px,4cqw,48px) 28px;background:#fff;max-height:calc(100vh - 120px);overflow:auto">
+    <div style="border-top:1px solid #ECE8DF;padding:8px clamp(16px,4cqw,48px) 28px;background:#F7F2E9;max-height:calc(100vh - 120px);overflow:auto">
       <sc-for list="{{ navItems }}" as="n" hint-placeholder-count="5">
         <button onClick="{{ n.onClick }}" style="display:flex;width:100%;align-items:center;min-height:58px;background:none;border:none;border-bottom:1px solid #F0ECE4;cursor:pointer;text-align:left;font-family:'Cormorant Garamond',Georgia,serif;font-size:26px;font-weight:500;color:{{ n.color }}">{{ n.label }}</button>
       </sc-for>
-      <div style="margin-top:24px;font-size:12px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:#5A5F6E">Language</div>
+      <div style="margin-top:24px;font-size:12px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:#52636D">{{ icons.globe }} {{ copy.k005 }}</div>
       <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:10px">
         <sc-for list="{{ langs }}" as="l" hint-placeholder-count="3">
           <button onClick="{{ l.onClick }}" style="height:48px;border:1px solid #D9D4C8;border-radius:2px;background:{{ l.bg }};color:{{ l.fg }};font-size:14px;font-weight:600;cursor:pointer">{{ l.name }}</button>
         </sc-for>
       </div>
       <div style="display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:20px">
-        <a href="tel:+12023738695" style="height:48px;display:flex;align-items:center;justify-content:center;border:1px solid #202431;color:#202431;text-decoration:none;font-size:14px;font-weight:600">Call</a>
-        <a href="sms:+12023738695" style="height:48px;display:flex;align-items:center;justify-content:center;border:1px solid #202431;color:#202431;text-decoration:none;font-size:14px;font-weight:600">Text</a>
+        <a href="tel:+12023738695" style="height:48px;display:flex;align-items:center;justify-content:center;border:1px solid #183549;color:#183549;text-decoration:none;font-size:14px;font-weight:600" class="almond-link-with-icon">{{ icons.phone }}{{ copy.k006 }}</a>
+        <a href="sms:+12023738695" style="height:48px;display:flex;align-items:center;justify-content:center;border:1px solid #183549;color:#183549;text-decoration:none;font-size:14px;font-weight:600" class="almond-link-with-icon">{{ icons.message }}{{ copy.k007 }}</a>
       </div>
     </div>
   </sc-if>
@@ -79,26 +83,26 @@
 
 <main>
 <sc-if value="{{ isHome }}" hint-placeholder-val="{{ true }}">
-  <section style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,440px),1fr));background:#F7F5F0">
+  <section style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,440px),1fr));background:#F1EADF">
     <div style="padding:clamp(52px,8cqw,112px) clamp(20px,5cqw,72px);display:flex;flex-direction:column;justify-content:center;gap:28px">
-      <div style="display:flex;align-items:center;gap:12px;font-size:12px;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:#2446A8"><span style="width:28px;height:1px;background:#B59A58;flex:none"></span>{{ eyebrow }}</div>
+      <div style="display:flex;align-items:center;gap:12px;font-size:12px;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:#183549"><span style="width:28px;height:1px;background:#B79A63;flex:none"></span>{{ eyebrow }}</div>
       <h1 style="font-family:'Cormorant Garamond',Georgia,serif;font-weight:500;font-size:clamp(46px,6.2cqw,88px);line-height:1.02;letter-spacing:-.01em;margin:0;max-width:13ch;text-wrap:balance">{{ h1 }}</h1>
-      <p style="font-size:clamp(17px,1.4cqw,19px);line-height:1.65;color:#4A4F5E;margin:0;max-width:32em;text-wrap:pretty">{{ sub }}</p>
+      <p style="font-size:clamp(17px,1.4cqw,19px);line-height:1.65;color:#44545D;margin:0;max-width:32em;text-wrap:pretty">{{ sub }}</p>
       <div style="display:flex;flex-wrap:wrap;gap:12px">
-        <button onClick="{{ primaryAction }}" style="display:inline-flex;align-items:center;justify-content:center;height:54px;padding:0 30px;background:#2446A8;color:#fff;border:none;border-radius:2px;font-size:15px;font-weight:600;letter-spacing:.03em;cursor:pointer;transition:background .2s,box-shadow .3s" style-hover="background:#1B3786;box-shadow:inset 0 0 0 1px #B59A58,0 12px 26px -14px rgba(181,154,88,.9)">{{ ctaLabel }}</button>
-        <button onClick="{{ goServices }}" style="display:inline-flex;align-items:center;justify-content:center;height:54px;padding:0 30px;background:transparent;color:#202431;border:1px solid #202431;border-radius:2px;font-size:15px;font-weight:600;letter-spacing:.03em;cursor:pointer;transition:background .2s,box-shadow .3s" style-hover="background:#fff">{{ explore }}</button>
+        <button onClick="{{ primaryAction }}" style="display:inline-flex;align-items:center;justify-content:center;height:54px;padding:0 30px;background:#183549;color:#F7F2E9;border:none;border-radius:2px;font-size:15px;font-weight:600;letter-spacing:.03em;cursor:pointer;transition:background .2s,box-shadow .3s" style-hover="background:#102838;box-shadow:inset 0 0 0 1px #B79A63,0 12px 26px -14px rgba(183,154,99,.9)">{{ ctaLabel }}</button>
+        <button onClick="{{ goServices }}" style="display:inline-flex;align-items:center;justify-content:center;height:54px;padding:0 30px;background:transparent;color:#183549;border:1px solid #183549;border-radius:2px;font-size:15px;font-weight:600;letter-spacing:.03em;cursor:pointer;transition:background .2s,box-shadow .3s" style-hover="background:#F7F2E9">{{ explore }}</button>
       </div>
-      <sc-if value="{{ preOpening }}" hint-placeholder-val="{{ true }}"><p style="font-size:14px;line-height:1.5;color:#5A5F6E;margin:0">Online booking opens soon. Until then, call, text, or WhatsApp us with any questions.</p></sc-if>
+      <sc-if value="{{ preOpening }}" hint-placeholder-val="{{ true }}"><p style="font-size:14px;line-height:1.5;color:#52636D;margin:0">{{ copy.k008 }}</p></sc-if>
     </div>
     <div style="min-height:clamp(400px,50cqw,760px);position:relative;overflow:hidden;background:#E9E4D9">
       <sc-for list="{{ heroSlides }}" as="hs" hint-placeholder-count="1">
         <div style="position:absolute;inset:0;opacity:{{ hs.opacity }};transition:opacity 1.4s ease">
           <div style="position:absolute;inset:-3%;background:{{ hs.bg }};transform:scale({{ hs.scale }});transition:transform 6s ease-out"></div>
-          <div style="position:absolute;left:20px;bottom:24px"><span style="font-family:ui-monospace,Menlo,monospace;font-size:11px;letter-spacing:.06em;color:#4A4F5E;background:rgba(255,255,255,.88);padding:5px 9px;text-transform:uppercase">{{ hs.label }}</span></div>
+          <div style="position:absolute;left:20px;bottom:24px"><span style="font-family:ui-monospace,Menlo,monospace;font-size:11px;letter-spacing:.06em;color:#44545D;background:rgba(247,242,233,.88);padding:5px 9px;text-transform:uppercase">{{ hs.label }}</span></div>
         </div>
       </sc-for>
       {{ heroOrnament }}
-      <div aria-hidden="true" style="position:absolute;inset:16px;border:1px solid rgba(181,154,88,.65);pointer-events:none"></div>
+      <div aria-hidden="true" style="position:absolute;inset:16px;border:1px solid rgba(183,154,99,.65);pointer-events:none"></div>
       <div style="position:absolute;right:12px;bottom:12px;display:flex">
         <sc-for list="{{ heroDots }}" as="d" hint-placeholder-count="3"><button onClick="{{ d.onClick }}" aria-label="{{ d.aria }}" style="height:44px;padding:0 6px;background:none;border:none;cursor:pointer;display:flex;align-items:center"><span style="display:block;width:{{ d.w }};height:3px;background:{{ d.c }};transition:width .5s ease,background .5s ease"></span></button></sc-for>
       </div>
@@ -108,9 +112,9 @@
   {{ marquee }}
   <section style="border-bottom:1px solid #ECE8DF;padding:0 clamp(20px,5cqw,64px)">
     <div data-reveal="1" style="max-width:1200px;margin:0 auto;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr))">
-      <div style="display:flex;align-items:center;gap:14px;padding:24px 0;font-size:15px;font-weight:600"><span style="width:7px;height:7px;background:#B59A58;transform:rotate(45deg);flex:none"></span>A private room for every client</div>
-      <div style="display:flex;align-items:center;gap:14px;padding:24px 0;font-size:15px;font-weight:600"><span style="width:7px;height:7px;background:#B59A58;transform:rotate(45deg);flex:none"></span>Gel manicures and SMART pedicures</div>
-      <div style="display:flex;align-items:center;gap:14px;padding:24px 0;font-size:15px;font-weight:600"><span style="width:7px;height:7px;background:#B59A58;transform:rotate(45deg);flex:none"></span>By Woodley Park Metro, Red Line</div>
+      <div style="display:flex;align-items:center;gap:14px;padding:24px 0;font-size:15px;font-weight:600"><span style="width:7px;height:7px;background:#B79A63;transform:rotate(45deg);flex:none"></span>{{ copy.k009 }}</div>
+      <div style="display:flex;align-items:center;gap:14px;padding:24px 0;font-size:15px;font-weight:600"><span style="width:7px;height:7px;background:#B79A63;transform:rotate(45deg);flex:none"></span>{{ copy.k010 }}</div>
+      <div style="display:flex;align-items:center;gap:14px;padding:24px 0;font-size:15px;font-weight:600"><span style="width:7px;height:7px;background:#B79A63;transform:rotate(45deg);flex:none"></span>{{ copy.k011 }}</div>
     </div>
   </section>
 
@@ -118,8 +122,8 @@
     <div data-reveal="1" style="max-width:1200px;margin:0 auto">
       <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:24px 40px;margin-bottom:40px">
         <div style="display:flex;flex-direction:column;gap:18px;max-width:640px">
-          <div style="display:flex;align-items:center;gap:12px;font-size:12px;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:#2446A8"><span style="width:28px;height:1px;background:#B59A58"></span>Services &amp; prices</div>
-          <h2 style="font-family:'Cormorant Garamond',Georgia,serif;font-weight:500;font-size:clamp(36px,4.4cqw,58px);line-height:1.06;margin:0;text-wrap:balance">Manicures and pedicures in Woodley Park</h2>
+          <div style="display:flex;align-items:center;gap:12px;font-size:12px;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:#183549"><span style="width:28px;height:1px;background:#B79A63"></span>{{ copy.k012 }}</div>
+          <h2 style="font-family:'Cormorant Garamond',Georgia,serif;font-weight:500;font-size:clamp(36px,4.4cqw,58px);line-height:1.06;margin:0;text-wrap:balance">{{ copy.k013 }}</h2>
         </div>
         <div role="tablist" style="display:flex;gap:clamp(16px,2.4cqw,32px);border-bottom:1px solid #E6E2D8">
           <sc-for list="{{ svcTabs }}" as="tb" hint-placeholder-count="3">
@@ -132,42 +136,42 @@
           <sc-for list="{{ svcFrames }}" as="fr" hint-placeholder-count="1">
             <div style="position:absolute;inset:0;opacity:{{ fr.opacity }};transition:opacity 1s ease">
               <div style="position:absolute;inset:0;background:{{ fr.bg }}"></div>
-              <div style="position:absolute;left:16px;bottom:16px;right:16px"><span style="font-family:ui-monospace,Menlo,monospace;font-size:11px;letter-spacing:.06em;color:#4A4F5E;background:rgba(255,255,255,.88);padding:5px 9px;text-transform:uppercase">{{ fr.label }}</span></div>
+              <div style="position:absolute;left:16px;bottom:16px;right:16px"><span style="font-family:ui-monospace,Menlo,monospace;font-size:11px;letter-spacing:.06em;color:#44545D;background:rgba(247,242,233,.88);padding:5px 9px;text-transform:uppercase">{{ fr.label }}</span></div>
             </div>
           </sc-for>
-          <div style="position:absolute;top:16px;left:16px;background:#fff;padding:6px 10px;font-size:13px;font-weight:700;letter-spacing:.08em">{{ svcCounter }}</div>
+          <div style="position:absolute;top:16px;left:16px;background:#F7F2E9;padding:6px 10px;font-size:13px;font-weight:700;letter-spacing:.08em">{{ svcCounter }}</div>
           <div style="position:absolute;top:8px;right:8px;display:flex;gap:6px">
-            <button onClick="{{ svcPrev }}" aria-label="Previous photo" style="width:44px;height:44px;border-radius:50%;border:none;background:rgba(255,255,255,.92);font-size:18px;cursor:pointer;color:#202431">‹</button>
-            <button onClick="{{ svcNext }}" aria-label="Next photo" style="width:44px;height:44px;border-radius:50%;border:none;background:rgba(255,255,255,.92);font-size:18px;cursor:pointer;color:#202431">›</button>
+            <button onClick="{{ svcPrev }}" aria-label="{{ copy.k014 }}" style="width:44px;height:44px;border-radius:50%;border:none;background:rgba(247,242,233,.92);font-size:18px;cursor:pointer;color:#183549">‹</button>
+            <button onClick="{{ svcNext }}" aria-label="{{ copy.k015 }}" style="width:44px;height:44px;border-radius:50%;border:none;background:rgba(247,242,233,.92);font-size:18px;cursor:pointer;color:#183549">›</button>
           </div>
         </div>
         <div style="display:flex;flex-direction:column">
           <sc-for list="{{ svcList }}" as="it" hint-placeholder-count="5">
-            <button onClick="{{ it.onClick }}" style="display:grid;grid-template-columns:minmax(0,1fr) auto;gap:6px 20px;align-items:baseline;text-align:left;width:100%;padding:20px {{ it.pad }};border:none;border-top:1px solid #E6E2D8;background:{{ it.bg }};cursor:pointer;color:#202431;transition:background .35s ease,padding .35s ease" style-hover="background:#F7F5F0">
-              <span style="display:flex;align-items:center;gap:12px;font-size:17px;font-weight:600;line-height:1.4"><sc-if value="{{ it.active }}" hint-placeholder-val="{{ false }}"><span style="width:7px;height:7px;background:#B59A58;transform:rotate(45deg);flex:none"></span></sc-if>{{ it.name }}</span>
-              <span style="display:flex;align-items:baseline;gap:6px;white-space:nowrap"><sc-if value="{{ it.from }}" hint-placeholder-val="{{ false }}"><span style="font-size:13px;color:#5A5F6E;font-weight:600">from</span></sc-if><span style="font-family:'Cormorant Garamond',Georgia,serif;font-size:28px;font-weight:600;line-height:1">{{ it.price }}</span></span>
-              <sc-if value="{{ it.showDesc }}" hint-placeholder-val="{{ false }}"><span style="grid-column:1 / -1;font-size:15px;line-height:1.6;color:#4A4F5E;max-width:34em">{{ it.desc }}</span></sc-if>
+            <button onClick="{{ it.onClick }}" style="display:grid;grid-template-columns:minmax(0,1fr) auto;gap:6px 20px;align-items:baseline;text-align:left;width:100%;padding:20px {{ it.pad }};border:none;border-top:1px solid #E6E2D8;background:{{ it.bg }};cursor:pointer;color:#183549;transition:background .35s ease,padding .35s ease" style-hover="background:#F1EADF">
+              <span style="display:flex;align-items:center;gap:12px;font-size:17px;font-weight:600;line-height:1.4"><sc-if value="{{ it.active }}" hint-placeholder-val="{{ false }}"><span style="width:7px;height:7px;background:#B79A63;transform:rotate(45deg);flex:none"></span></sc-if>{{ it.name }}</span>
+              <span style="display:flex;align-items:baseline;gap:6px;white-space:nowrap"><sc-if value="{{ it.from }}" hint-placeholder-val="{{ false }}"><span style="font-size:13px;color:#52636D;font-weight:600">{{ copy.k016 }}</span></sc-if><span style="font-family:'Cormorant Garamond',Georgia,serif;font-size:28px;font-weight:600;line-height:1">{{ it.price }}</span></span>
+              <sc-if value="{{ it.showDesc }}" hint-placeholder-val="{{ false }}"><span style="grid-column:1 / -1;font-size:15px;line-height:1.6;color:#44545D;max-width:34em">{{ it.desc }}</span></sc-if>
             </button>
           </sc-for>
           <div style="display:flex;flex-wrap:wrap;gap:12px 24px;align-items:center;padding-top:28px;border-top:1px solid #E6E2D8">
-            <button onClick="{{ primaryAction }}" style="height:52px;padding:0 28px;background:#2446A8;color:#fff;border:none;border-radius:2px;font-size:15px;font-weight:600;cursor:pointer;transition:background .2s,box-shadow .3s" style-hover="background:#1B3786;box-shadow:inset 0 0 0 1px #B59A58,0 12px 26px -14px rgba(181,154,88,.9)">{{ ctaLabel }}</button>
-            <button onClick="{{ goServices }}" style="background:none;border:none;border-bottom:1px solid #202431;padding:8px 0;font-size:15px;font-weight:600;color:#202431;cursor:pointer">Full menu and prices</button>
+            <button onClick="{{ primaryAction }}" style="height:52px;padding:0 28px;background:#183549;color:#F7F2E9;border:none;border-radius:2px;font-size:15px;font-weight:600;cursor:pointer;transition:background .2s,box-shadow .3s" style-hover="background:#102838;box-shadow:inset 0 0 0 1px #B79A63,0 12px 26px -14px rgba(183,154,99,.9)">{{ ctaLabel }}</button>
+            <button onClick="{{ goServices }}" style="background:none;border:none;border-bottom:1px solid #183549;padding:8px 0;font-size:15px;font-weight:600;color:#183549;cursor:pointer">{{ copy.k017 }}</button>
           </div>
         </div>
       </div>
     </div>
   </section>
 
-  <section style="background:#F7F5F0;padding:clamp(72px,9cqw,128px) clamp(20px,5cqw,64px)">
+  <section style="background:#F1EADF;padding:clamp(72px,9cqw,128px) clamp(20px,5cqw,64px)">
     <div data-reveal="1" style="max-width:1200px;margin:0 auto;display:flex;flex-direction:column;gap:36px">
       <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:20px 64px;align-items:end">
         <div style="display:flex;flex-direction:column;gap:18px">
-          <div style="display:flex;align-items:center;gap:12px;font-size:12px;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:#2446A8"><span style="width:28px;height:1px;background:#B59A58"></span>The private room</div>
-          <h2 style="font-family:'Cormorant Garamond',Georgia,serif;font-weight:500;font-size:clamp(36px,4.4cqw,58px);line-height:1.06;margin:0;text-wrap:balance">Your appointment, <em style="font-style:italic">your room.</em></h2>
+          <div style="display:flex;align-items:center;gap:12px;font-size:12px;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:#183549"><span style="width:28px;height:1px;background:#B79A63"></span>{{ copy.k018 }}</div>
+          <h2 style="font-family:'Cormorant Garamond',Georgia,serif;font-weight:500;font-size:clamp(36px,4.4cqw,58px);line-height:1.06;margin:0;text-wrap:balance">{{ copy.k019 }} <em style="font-style:italic">{{ copy.k020 }}</em></h2>
         </div>
-        <p style="font-size:17px;line-height:1.7;color:#4A4F5E;margin:0;text-wrap:pretty">At ALMOND there is no shared floor. Every manicure and pedicure takes place in a private, fully equipped room, so the hour can be whatever you need it to be.</p>
+        <p style="font-size:17px;line-height:1.7;color:#44545D;margin:0;text-wrap:pretty">{{ copy.k021 }}</p>
       </div>
-      <div role="tablist" aria-label="Ways to spend your appointment" style="display:flex;flex-wrap:wrap;gap:8px">
+      <div role="tablist" aria-label="{{ copy.k022 }}" style="display:flex;flex-wrap:wrap;gap:8px">
         <sc-for list="{{ roomTabs }}" as="rt" hint-placeholder-count="5">
           <button role="tab" onClick="{{ rt.onClick }}" style="height:46px;padding:0 18px;display:flex;align-items:center;gap:10px;border:1px solid {{ rt.border }};background:{{ rt.bg }};color:{{ rt.fg }};border-radius:999px;font-size:14px;font-weight:600;cursor:pointer;transition:background .35s,color .35s,border-color .35s"><span style="font-family:'Cormorant Garamond',Georgia,serif;font-size:17px">{{ rt.num }}</span>{{ rt.label }}</button>
         </sc-for>
@@ -177,39 +181,38 @@
           <sc-for list="{{ roomFrames }}" as="rf" hint-placeholder-count="1">
             <div style="position:absolute;inset:0;opacity:{{ rf.opacity }};transition:opacity 1.1s ease">
               <div style="position:absolute;inset:-3%;background:{{ rf.bg }};transform:scale({{ rf.scale }});transition:transform 6s ease-out"></div>
-              <div style="position:absolute;left:16px;bottom:16px;right:16px"><span style="font-family:ui-monospace,Menlo,monospace;font-size:11px;letter-spacing:.06em;color:#4A4F5E;background:rgba(255,255,255,.88);padding:5px 9px;text-transform:uppercase">{{ rf.label }}</span></div>
+              <div style="position:absolute;left:16px;bottom:16px;right:16px"><span style="font-family:ui-monospace,Menlo,monospace;font-size:11px;letter-spacing:.06em;color:#44545D;background:rgba(247,242,233,.88);padding:5px 9px;text-transform:uppercase">{{ rf.label }}</span></div>
             </div>
           </sc-for>
         </div>
         <div style="display:flex;flex-direction:column;gap:18px">
-          <span style="font-family:'Cormorant Garamond',Georgia,serif;font-size:clamp(64px,8cqw,104px);line-height:.9;color:#9A7F3E">{{ roomNum }}</span>
+          <span style="font-family:'Cormorant Garamond',Georgia,serif;font-size:clamp(64px,8cqw,104px);line-height:.9;color:#967844">{{ roomNum }}</span>
           <h3 style="font-family:'Cormorant Garamond',Georgia,serif;font-weight:500;font-size:clamp(34px,3.6cqw,48px);line-height:1.08;margin:0">{{ roomTitle }}</h3>
-          <p style="font-size:18px;line-height:1.65;color:#4A4F5E;margin:0;max-width:26em">{{ roomText }}</p>
+          <p style="font-size:18px;line-height:1.65;color:#44545D;margin:0;max-width:26em">{{ roomText }}</p>
           <div style="height:2px;background:#E2DCCF;max-width:280px;margin-top:8px;overflow:hidden">{{ roomProgress }}</div>
         </div>
       </div>
     </div>
   </section>
 
-  <section style="background:#2446A8;color:#fff;padding:clamp(72px,9cqw,120px) clamp(20px,5cqw,64px);position:relative;overflow:hidden">
-    {{ pkgOrnament }}
-    <div data-reveal="1" style="max-width:1200px;margin:0 auto;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:clamp(40px,6cqw,88px);align-items:center">
-      <div style="display:flex;flex-direction:column;gap:24px">
-        <div style="display:flex;align-items:center;gap:12px;font-size:12px;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:#fff"><span style="width:28px;height:1px;background:#B59A58"></span>Package</div>
-        <h2 style="font-family:'Cormorant Garamond',Georgia,serif;font-weight:500;font-size:clamp(38px,4.6cqw,62px);line-height:1.04;margin:0;color:#fff">The ALMOND Package</h2>
-        <p style="font-size:17px;line-height:1.7;color:#E6EBF8;margin:0;max-width:30em">Three separate visits, each with a manicure, pedicure, and nail design. Prepaid, and valid for one year.</p>
-        <div style="display:flex;flex-wrap:wrap;gap:12px;align-items:center">
-          <button onClick="{{ openPackage }}" style="height:54px;padding:0 30px;background:#fff;color:#2446A8;border:none;border-radius:2px;font-size:15px;font-weight:700;letter-spacing:.03em;cursor:pointer">Ask about the package</button>
-        </div>
-        <p style="font-size:14px;line-height:1.55;color:#D5DDF3;margin:0">Eligible services and design options will be confirmed before booking opens.</p>
-      </div>
-      <div style="border:1px solid #B59A58;padding:clamp(28px,4cqw,48px);display:flex;flex-direction:column;gap:28px">
-        <div style="display:flex;align-items:baseline;gap:14px;flex-wrap:wrap"><span style="font-family:'Cormorant Garamond',Georgia,serif;font-size:clamp(72px,9cqw,112px);line-height:.9;font-weight:500">$650</span><span style="font-size:14px;letter-spacing:.14em;text-transform:uppercase;font-weight:700">Prepaid · 1 year</span></div>
-        <div style="display:flex;flex-direction:column">
-          <div style="display:flex;justify-content:space-between;gap:16px;padding:14px 0;border-top:1px solid rgba(255,255,255,.28);font-size:15px"><span style="font-weight:700">Visit 1</span><span>Manicure · Pedicure · Design</span></div>
-          <div style="display:flex;justify-content:space-between;gap:16px;padding:14px 0;border-top:1px solid rgba(255,255,255,.28);font-size:15px"><span style="font-weight:700">Visit 2</span><span>Manicure · Pedicure · Design</span></div>
-          <div style="display:flex;justify-content:space-between;gap:16px;padding:14px 0;border-top:1px solid rgba(255,255,255,.28);border-bottom:1px solid rgba(255,255,255,.28);font-size:15px"><span style="font-weight:700">Visit 3</span><span>Manicure · Pedicure · Design</span></div>
-        </div>
+  <section class="almond-packages">
+    <div class="almond-packages-inner" data-reveal="1">
+      <div class="almond-icon-label" style="font-size:12px;font-weight:700;letter-spacing:.16em;text-transform:uppercase">{{ icons.package }}<span>{{ copy.k023 }}</span></div>
+      <h2>{{ copy.k024 }}</h2>
+      <div class="almond-package-grid">
+        <sc-for list="{{ packages }}" as="pack" hint-placeholder-count="3">
+          <article class="almond-package-card">
+            <div class="almond-package-label">{{ icons.package }}<span>{{ pack.visitsLabel }}</span></div>
+            <h3>{{ pack.name }}</h3>
+            <p>{{ pack.description }}</p>
+            <div class="almond-package-price">{{ pack.priceLabel }}</div>
+            <p class="almond-package-terms">{{ pack.validityLabel }}</p>
+            <p class="almond-package-terms">{{ pack.note }}</p>
+            <div style="font-size:12px;font-weight:700;letter-spacing:.12em;text-transform:uppercase">{{ copy.k025 }}</div>
+            <ul><sc-for list="{{ pack.items }}" as="item" hint-placeholder-count="2"><li>{{ icons.check }}<span>{{ item }}</span></li></sc-for></ul>
+            <button onClick="{{ pack.onClick }}">{{ copy.k026 }} {{ icons.arrow }}</button>
+          </article>
+        </sc-for>
       </div>
     </div>
   </section>
@@ -217,38 +220,38 @@
   <section style="padding:clamp(72px,9cqw,128px) 0">
     <div data-reveal="1" style="max-width:1200px;margin:0 auto 40px;padding:0 clamp(20px,5cqw,64px);display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:24px">
       <div style="display:flex;flex-direction:column;gap:18px">
-        <div style="display:flex;align-items:center;gap:12px;font-size:12px;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:#2446A8"><span style="width:28px;height:1px;background:#B59A58"></span>Gallery</div>
-        <h2 style="font-family:'Cormorant Garamond',Georgia,serif;font-weight:500;font-size:clamp(36px,4.4cqw,58px);line-height:1.06;margin:0;text-wrap:balance">Selected nail work</h2>
+        <div style="display:flex;align-items:center;gap:12px;font-size:12px;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:#183549"><span style="width:28px;height:1px;background:#B79A63"></span>{{ copy.k027 }}</div>
+        <h2 style="font-family:'Cormorant Garamond',Georgia,serif;font-weight:500;font-size:clamp(36px,4.4cqw,58px);line-height:1.06;margin:0;text-wrap:balance">{{ copy.k028 }}</h2>
       </div>
       <div style="display:flex;align-items:center;gap:16px">
-        <button onClick="{{ goGallery }}" style="background:none;border:none;border-bottom:1px solid #202431;padding:8px 0;font-size:15px;font-weight:600;color:#202431;cursor:pointer">View the gallery</button>
-        <button onClick="{{ galPrev }}" aria-label="Scroll gallery left" style="width:48px;height:48px;border-radius:50%;border:1px solid #CFC8B9;background:#fff;font-size:18px;cursor:pointer;color:#202431" style-hover="border-color:#202431">‹</button>
-        <button onClick="{{ galNext }}" aria-label="Scroll gallery right" style="width:48px;height:48px;border-radius:50%;border:1px solid #CFC8B9;background:#fff;font-size:18px;cursor:pointer;color:#202431" style-hover="border-color:#202431">›</button>
+        <button onClick="{{ goGallery }}" style="background:none;border:none;border-bottom:1px solid #183549;padding:8px 0;font-size:15px;font-weight:600;color:#183549;cursor:pointer">{{ copy.k029 }}</button>
+        <button onClick="{{ galPrev }}" aria-label="{{ copy.k030 }}" style="width:48px;height:48px;border-radius:50%;border:1px solid #CFC8B9;background:#F7F2E9;font-size:18px;cursor:pointer;color:#183549" style-hover="border-color:#183549">‹</button>
+        <button onClick="{{ galNext }}" aria-label="{{ copy.k031 }}" style="width:48px;height:48px;border-radius:50%;border:1px solid #CFC8B9;background:#F7F2E9;font-size:18px;cursor:pointer;color:#183549" style-hover="border-color:#183549">›</button>
       </div>
     </div>
     <div ref="{{ galRef }}" style="display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding:0 clamp(20px,5cqw,64px);padding:0 clamp(20px,5cqw,64px) 8px;scrollbar-width:none;scroll-behavior:smooth">
       <sc-for list="{{ homeGallery }}" as="g" hint-placeholder-count="6">
         <figure style="margin:0;flex:none;height:clamp(300px,34cqw,460px);aspect-ratio:{{ g.ar }};scroll-snap-align:start;position:relative;overflow:hidden;background:#E9E4D9">
-          <div style="position:absolute;inset:0;background:{{ g.bg }};transition:transform .9s cubic-bezier(.2,.7,.2,1)" style-hover="transform:scale(1.05);box-shadow:inset 0 0 0 1px #B59A58"></div>
-          <figcaption style="position:absolute;left:14px;bottom:14px;right:14px;pointer-events:none"><span style="font-family:ui-monospace,Menlo,monospace;font-size:11px;letter-spacing:.06em;color:#4A4F5E;background:rgba(255,255,255,.88);padding:5px 9px;text-transform:uppercase">{{ g.label }}</span></figcaption>
+          <div style="position:absolute;inset:0;background:{{ g.bg }};transition:transform .9s cubic-bezier(.2,.7,.2,1)" style-hover="transform:scale(1.05);box-shadow:inset 0 0 0 1px #B79A63"></div>
+          <figcaption style="position:absolute;left:14px;bottom:14px;right:14px;pointer-events:none"><span style="font-family:ui-monospace,Menlo,monospace;font-size:11px;letter-spacing:.06em;color:#44545D;background:rgba(247,242,233,.88);padding:5px 9px;text-transform:uppercase">{{ g.label }}</span></figcaption>
         </figure>
       </sc-for>
     </div>
   </section>
 
-  <section style="background:#F7F5F0;padding:clamp(72px,9cqw,128px) clamp(20px,5cqw,64px)">
+  <section style="background:#F1EADF;padding:clamp(72px,9cqw,128px) clamp(20px,5cqw,64px)">
     <div data-reveal="1" style="max-width:1200px;margin:0 auto">
       <div style="display:flex;flex-direction:column;gap:18px;margin-bottom:40px">
-        <div style="display:flex;align-items:center;gap:12px;font-size:12px;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:#2446A8"><span style="width:28px;height:1px;background:#B59A58"></span>The team</div>
-        <h2 style="font-family:'Cormorant Garamond',Georgia,serif;font-weight:500;font-size:clamp(36px,4.4cqw,58px);line-height:1.06;margin:0">Your technicians</h2>
+        <div style="display:flex;align-items:center;gap:12px;font-size:12px;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:#183549"><span style="width:28px;height:1px;background:#B79A63"></span>{{ copy.k032 }}</div>
+        <h2 style="font-family:'Cormorant Garamond',Georgia,serif;font-weight:500;font-size:clamp(36px,4.4cqw,58px);line-height:1.06;margin:0">{{ copy.k033 }}</h2>
       </div>
       <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:clamp(20px,2.5cqw,32px)">
         <sc-for list="{{ team }}" as="m" hint-placeholder-count="3">
-          <article style="background:#fff;display:flex;flex-direction:column;transition:transform .5s cubic-bezier(.2,.7,.2,1),box-shadow .5s" style-hover="transform:translateY(-6px);box-shadow:0 24px 40px -24px rgba(32,36,49,.35),inset 0 -2px 0 #B59A58">
-            <div style="aspect-ratio:4/5;background-color:#ECE6DA;background-image:repeating-linear-gradient(135deg,rgba(36,70,168,.06) 0 1px,transparent 1px 12px),linear-gradient(160deg,#F3EEE4,#DFE4F1);display:flex;align-items:flex-end;padding:14px"><span style="font-family:ui-monospace,Menlo,monospace;font-size:11px;letter-spacing:.06em;color:#4A4F5E;background:rgba(255,255,255,.85);padding:5px 9px;text-transform:uppercase">Portrait · to be supplied</span></div>
+          <article style="background:#F7F2E9;display:flex;flex-direction:column;transition:transform .5s cubic-bezier(.2,.7,.2,1),box-shadow .5s" style-hover="transform:translateY(-6px);box-shadow:0 24px 40px -24px rgba(24,53,73,.35),inset 0 -2px 0 #B79A63">
+            <div style="aspect-ratio:4/5;background-color:#ECE6DA;background-image:repeating-linear-gradient(135deg,rgba(24,53,73,.06) 0 1px,transparent 1px 12px),linear-gradient(160deg,#F3EEE4,#E5E1D7);display:flex;align-items:flex-end;padding:14px"><span style="font-family:ui-monospace,Menlo,monospace;font-size:11px;letter-spacing:.06em;color:#44545D;background:rgba(247,242,233,.85);padding:5px 9px;text-transform:uppercase">{{ copy.k034 }}</span></div>
             <div style="padding:24px;display:flex;flex-direction:column;gap:14px">
-              <div><h3 style="font-family:'Cormorant Garamond',Georgia,serif;font-weight:500;font-size:30px;margin:0;line-height:1.1">{{ m.name }}</h3><div style="font-size:14px;color:#5A5F6E;margin-top:4px">Nail technician</div></div>
-              <div style="border:1px dashed #C9C2B2;padding:12px 14px;font-family:ui-monospace,Menlo,monospace;font-size:11px;line-height:1.5;letter-spacing:.04em;color:#5A5F6E;text-transform:uppercase">Reviews placeholder · Fresha &amp; Google links pending</div>
+              <div><h3 style="font-family:'Cormorant Garamond',Georgia,serif;font-weight:500;font-size:30px;margin:0;line-height:1.1">{{ m.name }}</h3><div style="font-size:14px;color:#52636D;margin-top:4px">{{ copy.k035 }}</div></div>
+              <div style="border:1px dashed #C9C2B2;padding:12px 14px;font-family:ui-monospace,Menlo,monospace;font-size:11px;line-height:1.5;letter-spacing:.04em;color:#52636D;text-transform:uppercase">{{ copy.k036 }}</div>
             </div>
           </article>
         </sc-for>
@@ -258,63 +261,63 @@
 
   <section style="padding:clamp(72px,9cqw,128px) clamp(20px,5cqw,64px)">
     <div data-reveal="1" style="max-width:1200px;margin:0 auto;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:clamp(40px,6cqw,96px);align-items:center">
-      <div style="aspect-ratio:1.6;background:#2446A8;padding:clamp(20px,3cqw,32px);display:flex;box-shadow:0 30px 60px -30px rgba(36,70,168,.55)">
-        <div style="flex:1;border:1px solid #B59A58;display:flex;flex-direction:column;justify-content:space-between;padding:clamp(18px,2.6cqw,28px);color:#fff">
-          <div style="display:flex;flex-direction:column;gap:6px"><span style="font-family:'Cormorant Garamond',Georgia,serif;font-size:clamp(24px,2.6cqw,32px);letter-spacing:.34em;line-height:1">ALMOND</span><span style="font-size:10px;font-weight:700;letter-spacing:.32em;text-transform:uppercase">Beauty Salon</span></div>
-          <div style="display:flex;justify-content:space-between;align-items:flex-end;gap:12px"><span style="font-size:12px;font-weight:700;letter-spacing:.2em;text-transform:uppercase">Gift card</span><span style="font-family:'Cormorant Garamond',Georgia,serif;font-size:clamp(40px,5cqw,60px);line-height:.9">{{ giftDisplay }}</span></div>
+      <div style="aspect-ratio:1.6;background:#183549;padding:clamp(20px,3cqw,32px);display:flex;box-shadow:0 30px 60px -30px rgba(24,53,73,.55)">
+        <div style="flex:1;border:1px solid #B79A63;display:flex;flex-direction:column;justify-content:space-between;padding:clamp(18px,2.6cqw,28px);color:#F7F2E9">
+          <div style="display:flex;flex-direction:column;gap:6px"><span style="font-family:'Cormorant Garamond',Georgia,serif;font-size:clamp(24px,2.6cqw,32px);letter-spacing:.34em;line-height:1">{{ copy.k003 }}</span><span style="font-size:10px;font-weight:700;letter-spacing:.32em;text-transform:uppercase">{{ copy.k004 }}</span></div>
+          <div style="display:flex;justify-content:space-between;align-items:flex-end;gap:12px"><span style="font-size:12px;font-weight:700;letter-spacing:.2em;text-transform:uppercase">{{ copy.k037 }}</span><span style="font-family:'Cormorant Garamond',Georgia,serif;font-size:clamp(40px,5cqw,60px);line-height:.9">{{ giftDisplay }}</span></div>
         </div>
       </div>
       <div style="display:flex;flex-direction:column;gap:22px">
-        <div style="display:flex;align-items:center;gap:12px;font-size:12px;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:#2446A8"><span style="width:28px;height:1px;background:#B59A58"></span>Gift cards</div>
-        <h2 style="font-family:'Cormorant Garamond',Georgia,serif;font-weight:500;font-size:clamp(36px,4.4cqw,58px);line-height:1.06;margin:0;text-wrap:balance">Give someone an hour of their own</h2>
-        <p style="font-size:17px;line-height:1.7;color:#4A4F5E;margin:0">Choose any amount. Gift cards will be available online and in the salon.</p>
-        <div role="group" aria-label="Gift card amount" style="display:flex;flex-wrap:wrap;gap:8px">
+        <div style="display:flex;align-items:center;gap:12px;font-size:12px;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:#183549"><span style="width:28px;height:1px;background:#B79A63"></span>{{ copy.k038 }}</div>
+        <h2 style="font-family:'Cormorant Garamond',Georgia,serif;font-weight:500;font-size:clamp(36px,4.4cqw,58px);line-height:1.06;margin:0;text-wrap:balance">{{ copy.k039 }}</h2>
+        <p style="font-size:17px;line-height:1.7;color:#44545D;margin:0">{{ copy.k040 }}</p>
+        <div role="group" aria-label="{{ copy.k041 }}" style="display:flex;flex-wrap:wrap;gap:8px">
           <sc-for list="{{ giftChips }}" as="c" hint-placeholder-count="5">
             <button onClick="{{ c.onClick }}" style="height:48px;min-width:72px;padding:0 18px;border:1px solid {{ c.border }};background:{{ c.bg }};color:{{ c.fg }};border-radius:2px;font-size:15px;font-weight:600;cursor:pointer">{{ c.label }}</button>
           </sc-for>
         </div>
         <sc-if value="{{ giftIsOther }}" hint-placeholder-val="{{ false }}">
-          <label style="display:flex;align-items:center;gap:10px;border-bottom:1px solid #202431;max-width:240px;padding:6px 0"><span style="font-family:'Cormorant Garamond',Georgia,serif;font-size:28px">$</span><input value="{{ giftCustom }}" onChange="{{ onGiftCustom }}" inputmode="numeric" placeholder="Amount" aria-label="Custom amount" style="border:none;outline:none;font-size:20px;width:100%;background:transparent;color:#202431"></label>
+          <label style="display:flex;align-items:center;gap:10px;border-bottom:1px solid #183549;max-width:240px;padding:6px 0"><span style="font-family:'Cormorant Garamond',Georgia,serif;font-size:28px">$</span><input value="{{ giftCustom }}" onChange="{{ onGiftCustom }}" inputmode="numeric" placeholder="{{ copy.k042 }}" aria-label="{{ copy.k043 }}" style="border:none;outline:none;font-size:20px;width:100%;background:transparent;color:#183549"></label>
         </sc-if>
         <div style="display:flex;flex-wrap:wrap;gap:12px;align-items:center">
-          <button onClick="{{ openGift }}" style="height:54px;padding:0 30px;background:#2446A8;color:#fff;border:none;border-radius:2px;font-size:15px;font-weight:600;letter-spacing:.03em;cursor:pointer" style-hover="background:#1B3786;box-shadow:inset 0 0 0 1px #B59A58,0 12px 26px -14px rgba(181,154,88,.9)">Ask about gift cards</button>
-          <span style="font-size:14px;color:#5A5F6E">Online purchase opens soon.</span>
+          <button onClick="{{ openGift }}" style="height:54px;padding:0 30px;background:#183549;color:#F7F2E9;border:none;border-radius:2px;font-size:15px;font-weight:600;letter-spacing:.03em;cursor:pointer" style-hover="background:#102838;box-shadow:inset 0 0 0 1px #B79A63,0 12px 26px -14px rgba(183,154,99,.9)">{{ icons.gift }} {{ copy.k044 }}</button>
+          <span style="font-size:14px;color:#52636D">{{ copy.k045 }}</span>
         </div>
       </div>
     </div>
   </section>
 
-  <section style="background:#F7F5F0;padding:clamp(72px,9cqw,128px) clamp(20px,5cqw,64px)">
+  <section style="background:#F1EADF;padding:clamp(72px,9cqw,128px) clamp(20px,5cqw,64px)">
     <div data-reveal="1" style="max-width:1200px;margin:0 auto;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:clamp(32px,5cqw,72px)">
       <div style="display:flex;flex-direction:column;gap:22px">
-        <div style="display:flex;align-items:center;gap:12px;font-size:12px;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:#2446A8"><span style="width:28px;height:1px;background:#B59A58"></span>Visit</div>
-        <h2 style="font-family:'Cormorant Garamond',Georgia,serif;font-weight:500;font-size:clamp(36px,4.4cqw,58px);line-height:1.06;margin:0">On Connecticut Avenue, by Woodley Park</h2>
-        <address style="font-style:normal;font-size:18px;line-height:1.6">ALMOND Beauty Salon<br>2639 Connecticut Ave NW<br>Washington, DC 20008</address>
+        <div style="display:flex;align-items:center;gap:12px;font-size:12px;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:#183549"><span style="width:28px;height:1px;background:#B79A63"></span>{{ copy.k046 }}</div>
+        <h2 style="font-family:'Cormorant Garamond',Georgia,serif;font-weight:500;font-size:clamp(36px,4.4cqw,58px);line-height:1.06;margin:0">{{ copy.k047 }}</h2>
+        <address style="font-style:normal;font-size:18px;line-height:1.6">{{ copy.k048 }}<br>{{ copy.k049 }}<br>{{ copy.k050 }}</address>
         <dl style="margin:0;display:grid;grid-template-columns:minmax(0,120px) 1fr;gap:0">
-          <dt style="font-size:13px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:#5A5F6E;padding:14px 0;border-top:1px solid #DFD9CC">Hours</dt><dd style="margin:0;padding:14px 0;border-top:1px solid #DFD9CC;font-size:16px">Daily, 9 a.m.–7 p.m.</dd>
-          <dt style="font-size:13px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:#5A5F6E;padding:14px 0;border-top:1px solid #DFD9CC">Metro</dt><dd style="margin:0;padding:14px 0;border-top:1px solid #DFD9CC;font-size:16px">Right by Woodley Park–Zoo/Adams Morgan, Red Line</dd>
-          <dt style="font-size:13px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:#5A5F6E;padding:14px 0;border-top:1px solid #DFD9CC">Parking</dt><dd style="margin:0;padding:14px 0;border-top:1px solid #DFD9CC;font-size:16px">Street parking nearby</dd>
-          <dt style="font-size:13px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:#5A5F6E;padding:14px 0;border-top:1px solid #DFD9CC;border-bottom:1px solid #DFD9CC">Entrance</dt><dd style="margin:0;padding:14px 0;border-top:1px solid #DFD9CC;border-bottom:1px solid #DFD9CC;font-size:16px">Street-level entrance; salon on the second floor</dd>
+          <dt style="font-size:13px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:#52636D;padding:14px 0;border-top:1px solid #DFD9CC">{{ icons.clock }}{{ copy.k051 }}</dt><dd style="margin:0;padding:14px 0;border-top:1px solid #DFD9CC;font-size:16px">{{ copy.k052 }}</dd>
+          <dt style="font-size:13px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:#52636D;padding:14px 0;border-top:1px solid #DFD9CC">{{ icons.train }}{{ copy.k053 }}</dt><dd style="margin:0;padding:14px 0;border-top:1px solid #DFD9CC;font-size:16px">{{ copy.k054 }}</dd>
+          <dt style="font-size:13px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:#52636D;padding:14px 0;border-top:1px solid #DFD9CC">{{ icons.parking }}{{ copy.k055 }}</dt><dd style="margin:0;padding:14px 0;border-top:1px solid #DFD9CC;font-size:16px">{{ copy.k056 }}</dd>
+          <dt style="font-size:13px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:#52636D;padding:14px 0;border-top:1px solid #DFD9CC;border-bottom:1px solid #DFD9CC">{{ icons.stairs }}{{ copy.k057 }}</dt><dd style="margin:0;padding:14px 0;border-top:1px solid #DFD9CC;border-bottom:1px solid #DFD9CC;font-size:16px">{{ copy.k058 }}</dd>
         </dl>
         <div style="display:flex;flex-wrap:wrap;gap:10px">
-          <a href="https://www.google.com/maps/dir/?api=1&amp;destination=2639+Connecticut+Ave+NW+Washington+DC+20008" target="_blank" rel="noopener" style="height:52px;padding:0 26px;display:inline-flex;align-items:center;background:#2446A8;color:#fff;text-decoration:none;border-radius:2px;font-size:15px;font-weight:600">Get directions</a>
-          <a href="tel:+12023738695" style="height:52px;padding:0 26px;display:inline-flex;align-items:center;border:1px solid #202431;color:#202431;text-decoration:none;border-radius:2px;font-size:15px;font-weight:600">Call 202-373-8695</a>
+          <a href="https://www.google.com/maps/dir/?api=1&amp;destination=2639+Connecticut+Ave+NW+Washington+DC+20008" target="_blank" rel="noopener" style="height:52px;padding:0 26px;display:inline-flex;align-items:center;background:#183549;color:#F7F2E9;text-decoration:none;border-radius:2px;font-size:15px;font-weight:600" class="almond-link-with-icon">{{ icons.pin }}{{ copy.k059 }}</a>
+          <a href="tel:+12023738695" style="height:52px;padding:0 26px;display:inline-flex;align-items:center;border:1px solid #183549;color:#183549;text-decoration:none;border-radius:2px;font-size:15px;font-weight:600" class="almond-link-with-icon">{{ icons.phone }}{{ copy.k060 }}</a>
         </div>
-        <p style="font-size:15px;line-height:1.6;color:#4A4F5E;margin:0">Call, text, or WhatsApp 202-373-8695, or email <a href="mailto:almondubs@gmail.com">almondubs@gmail.com</a>.</p>
+        <p style="font-size:15px;line-height:1.6;color:#44545D;margin:0">{{ copy.k061 }} <a href="mailto:almondubs@gmail.com" class="almond-link-with-icon">{{ icons.email }}{{ copy.k062 }}</a>.</p>
       </div>
       <div style="min-height:440px;background:#E8E3D8;position:relative;overflow:hidden">
-        <iframe title="Map of ALMOND Beauty Salon, 2639 Connecticut Ave NW" src="https://www.openstreetmap.org/export/embed.html?bbox=-77.0590%2C38.9205%2C-77.0465%2C38.9285&amp;layer=mapnik&amp;marker=38.9244%2C-77.0527" style="position:absolute;inset:0;width:100%;height:100%;border:0;filter:grayscale(1) contrast(1.02) brightness(1.04)" loading="lazy"></iframe>
+        <iframe title="{{ copy.k063 }}" src="{{ mapUrl }}" style="position:absolute;inset:0;width:100%;height:100%;border:0" loading="lazy"></iframe>
       </div>
     </div>
   </section>
 </sc-if>
 
 <sc-if value="{{ isServices }}" hint-placeholder-val="{{ false }}">
-  <section style="background:#F7F5F0;padding:clamp(56px,8cqw,104px) clamp(20px,5cqw,64px) clamp(40px,5cqw,64px)">
+  <section style="background:#F1EADF;padding:clamp(56px,8cqw,104px) clamp(20px,5cqw,64px) clamp(40px,5cqw,64px)">
     <div data-reveal="1" style="max-width:1200px;margin:0 auto;display:flex;flex-direction:column;gap:20px">
-      <div style="display:flex;align-items:center;gap:12px;font-size:12px;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:#2446A8"><span style="width:28px;height:1px;background:#B59A58"></span>Services &amp; Prices</div>
-      <h1 style="font-family:'Cormorant Garamond',Georgia,serif;font-weight:500;font-size:clamp(44px,5.6cqw,76px);line-height:1.02;margin:0;max-width:16ch;text-wrap:balance">Manicure and pedicure menu</h1>
-      <p style="font-size:17px;line-height:1.7;color:#4A4F5E;margin:0;max-width:36em">One menu for every room. All prices in USD.</p>
+      <div style="display:flex;align-items:center;gap:12px;font-size:12px;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:#183549"><span style="width:28px;height:1px;background:#B79A63"></span>{{ copy.k064 }}</div>
+      <h1 style="font-family:'Cormorant Garamond',Georgia,serif;font-weight:500;font-size:clamp(44px,5.6cqw,76px);line-height:1.02;margin:0;max-width:16ch;text-wrap:balance">{{ copy.k065 }}</h1>
+      <p style="font-size:17px;line-height:1.7;color:#44545D;margin:0;max-width:36em">{{ copy.k066 }}</p>
       <div role="tablist" style="display:flex;flex-wrap:wrap;gap:8px;margin-top:12px">
         <sc-for list="{{ catChips }}" as="c" hint-placeholder-count="4">
           <button onClick="{{ c.onClick }}" style="height:46px;padding:0 20px;border:1px solid {{ c.border }};background:{{ c.bg }};color:{{ c.fg }};border-radius:999px;font-size:14px;font-weight:600;cursor:pointer">{{ c.label }}</button>
@@ -327,77 +330,93 @@
       <div data-reveal="1" style="max-width:1200px;margin:0 auto;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:clamp(32px,5cqw,80px)">
         <div style="display:flex;flex-direction:column;gap:18px">
           <h2 style="font-family:'Cormorant Garamond',Georgia,serif;font-weight:500;font-size:clamp(36px,4cqw,52px);line-height:1.06;margin:0">{{ cat.title }}</h2>
-          <p style="font-size:16px;line-height:1.65;color:#4A4F5E;margin:0">{{ cat.intro }}</p>
-          <div style="aspect-ratio:4/3;margin-top:8px;background-color:#ECE6DA;background-image:repeating-linear-gradient(135deg,rgba(36,70,168,.06) 0 1px,transparent 1px 12px),linear-gradient(160deg,#F3EEE4,#DFE4F1);display:flex;align-items:flex-end;padding:14px"><span style="font-family:ui-monospace,Menlo,monospace;font-size:11px;letter-spacing:.06em;color:#4A4F5E;background:rgba(255,255,255,.85);padding:5px 9px;text-transform:uppercase">{{ cat.img }}</span></div>
+          <p style="font-size:16px;line-height:1.65;color:#44545D;margin:0">{{ cat.intro }}</p>
+          <div style="aspect-ratio:4/3;margin-top:8px;background-color:#ECE6DA;background-image:repeating-linear-gradient(135deg,rgba(24,53,73,.06) 0 1px,transparent 1px 12px),linear-gradient(160deg,#F3EEE4,#E5E1D7);display:flex;align-items:flex-end;padding:14px"><span style="font-family:ui-monospace,Menlo,monospace;font-size:11px;letter-spacing:.06em;color:#44545D;background:rgba(247,242,233,.85);padding:5px 9px;text-transform:uppercase">{{ cat.img }}</span></div>
         </div>
         <div style="grid-column:span 1;display:flex;flex-direction:column">
           <sc-for list="{{ cat.items }}" as="it" hint-placeholder-count="5">
             <div style="display:grid;grid-template-columns:minmax(0,1fr) auto;gap:6px 24px;padding:20px 0;border-top:1px solid #E6E2D8;align-items:baseline">
               <div style="font-size:17px;font-weight:600;line-height:1.4">{{ it.name }}</div>
-              <div style="display:flex;align-items:baseline;gap:6px;white-space:nowrap"><sc-if value="{{ it.from }}" hint-placeholder-val="{{ false }}"><span style="font-size:13px;color:#5A5F6E;font-weight:600">from</span></sc-if><span style="font-family:'Cormorant Garamond',Georgia,serif;font-size:28px;font-weight:600;line-height:1">{{ it.price }}</span></div>
-              <sc-if value="{{ it.desc }}" hint-placeholder-val="{{ false }}"><div style="font-size:15px;line-height:1.6;color:#5A5F6E;grid-column:1 / -1;max-width:34em">{{ it.desc }}</div></sc-if>
+              <div style="display:flex;align-items:baseline;gap:6px;white-space:nowrap"><sc-if value="{{ it.from }}" hint-placeholder-val="{{ false }}"><span style="font-size:13px;color:#52636D;font-weight:600">{{ copy.k016 }}</span></sc-if><span style="font-family:'Cormorant Garamond',Georgia,serif;font-size:28px;font-weight:600;line-height:1">{{ it.price }}</span></div>
+              <sc-if value="{{ it.desc }}" hint-placeholder-val="{{ false }}"><div style="font-size:15px;line-height:1.6;color:#52636D;grid-column:1 / -1;max-width:34em">{{ it.desc }}</div></sc-if>
             </div>
           </sc-for>
         </div>
       </div>
     </section>
   </sc-for>
+  <section class="almond-packages">
+    <div class="almond-packages-inner" data-reveal="1">
+      <div class="almond-icon-label" style="font-size:12px;font-weight:700;letter-spacing:.16em;text-transform:uppercase">{{ icons.package }}<span>{{ copy.k023 }}</span></div>
+      <h2>{{ copy.k024 }}</h2>
+      <div class="almond-package-grid">
+        <sc-for list="{{ packages }}" as="pack" hint-placeholder-count="3">
+          <article class="almond-package-card">
+            <div class="almond-package-label">{{ icons.package }}<span>{{ pack.visitsLabel }}</span></div>
+            <h3>{{ pack.name }}</h3>
+            <p>{{ pack.description }}</p>
+            <div class="almond-package-price">{{ pack.priceLabel }}</div>
+            <p class="almond-package-terms">{{ pack.validityLabel }}</p>
+            <p class="almond-package-terms">{{ pack.note }}</p>
+            <div style="font-size:12px;font-weight:700;letter-spacing:.12em;text-transform:uppercase">{{ copy.k025 }}</div>
+            <ul><sc-for list="{{ pack.items }}" as="item" hint-placeholder-count="2"><li>{{ icons.check }}<span>{{ item }}</span></li></sc-for></ul>
+            <button onClick="{{ pack.onClick }}">{{ copy.k026 }} {{ icons.arrow }}</button>
+          </article>
+        </sc-for>
+      </div>
+    </div>
+  </section>
+
   <section style="padding:clamp(56px,7cqw,96px) clamp(20px,5cqw,64px)">
     <div data-reveal="1" style="max-width:1200px;margin:0 auto;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:20px">
-      <div style="background:#2446A8;color:#fff;padding:36px;display:flex;flex-direction:column;gap:16px">
-        <div style="font-size:12px;font-weight:700;letter-spacing:.2em;text-transform:uppercase">Package</div>
-        <div style="display:flex;justify-content:space-between;align-items:baseline;gap:12px;flex-wrap:wrap"><h3 style="font-family:'Cormorant Garamond',Georgia,serif;font-weight:500;font-size:34px;margin:0">The ALMOND Package</h3><span style="font-family:'Cormorant Garamond',Georgia,serif;font-size:40px">$650</span></div>
-        <p style="font-size:16px;line-height:1.65;margin:0;color:#E6EBF8">Three separate visits, each with a manicure, pedicure, and design. Prepaid, valid for one year.</p>
-        <button onClick="{{ openPackage }}" style="align-self:flex-start;height:50px;padding:0 24px;background:#fff;color:#2446A8;border:none;border-radius:2px;font-size:15px;font-weight:700;cursor:pointer">Ask about the package</button>
-      </div>
-      <div style="background:#F7F5F0;padding:36px;display:flex;flex-direction:column;gap:16px">
-        <div style="font-size:12px;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:#2446A8">Gift cards</div>
-        <h3 style="font-family:'Cormorant Garamond',Georgia,serif;font-weight:500;font-size:34px;margin:0">Any amount you choose</h3>
-        <p style="font-size:16px;line-height:1.65;margin:0;color:#4A4F5E">Available online and in the salon once we open.</p>
-        <button onClick="{{ openGift }}" style="align-self:flex-start;height:50px;padding:0 24px;background:transparent;color:#202431;border:1px solid #202431;border-radius:2px;font-size:15px;font-weight:600;cursor:pointer">Ask about gift cards</button>
+      <div style="background:#F1EADF;padding:36px;display:flex;flex-direction:column;gap:16px">
+        <div style="font-size:12px;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:#183549">{{ copy.k038 }}</div>
+        <h3 style="font-family:'Cormorant Garamond',Georgia,serif;font-weight:500;font-size:34px;margin:0">{{ copy.k067 }}</h3>
+        <p style="font-size:16px;line-height:1.65;margin:0;color:#44545D">{{ copy.k068 }}</p>
+        <button onClick="{{ openGift }}" style="align-self:flex-start;height:50px;padding:0 24px;background:transparent;color:#183549;border:1px solid #183549;border-radius:2px;font-size:15px;font-weight:600;cursor:pointer">{{ icons.gift }} {{ copy.k044 }}</button>
       </div>
     </div>
     <div style="max-width:1200px;margin:56px auto 0;display:flex;flex-direction:column;gap:20px">
-      <h3 style="font-family:'Cormorant Garamond',Georgia,serif;font-weight:500;font-size:32px;margin:0">Booking policies at a glance</h3>
-      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));border-top:1px solid #202431">
-        <div style="padding:20px 20px 20px 0;display:flex;flex-direction:column;gap:6px"><span style="font-family:'Cormorant Garamond',Georgia,serif;font-size:36px;line-height:1">24 hours</span><span style="font-size:15px;line-height:1.55;color:#4A4F5E">Notice to cancel or reschedule</span></div>
-        <div style="padding:20px 20px 20px 0;display:flex;flex-direction:column;gap:6px"><span style="font-family:'Cormorant Garamond',Georgia,serif;font-size:36px;line-height:1">50%</span><span style="font-size:15px;line-height:1.55;color:#4A4F5E">Service charge for changes within 24 hours</span></div>
-        <div style="padding:20px 20px 20px 0;display:flex;flex-direction:column;gap:6px"><span style="font-family:'Cormorant Garamond',Georgia,serif;font-size:36px;line-height:1">100%</span><span style="font-size:15px;line-height:1.55;color:#4A4F5E">Service charge for a no-show</span></div>
-        <div style="padding:20px 20px 20px 0;display:flex;flex-direction:column;gap:6px"><span style="font-family:'Cormorant Garamond',Georgia,serif;font-size:36px;line-height:1">15 min</span><span style="font-size:15px;line-height:1.55;color:#4A4F5E">Late arrivals beyond this may affect your service</span></div>
+      <h3 style="font-family:'Cormorant Garamond',Georgia,serif;font-weight:500;font-size:32px;margin:0">{{ copy.k069 }}</h3>
+      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));border-top:1px solid #183549">
+        <div style="padding:20px 20px 20px 0;display:flex;flex-direction:column;gap:6px"><span style="font-family:'Cormorant Garamond',Georgia,serif;font-size:36px;line-height:1">{{ copy.k070 }}</span><span style="font-size:15px;line-height:1.55;color:#44545D">{{ copy.k071 }}</span></div>
+        <div style="padding:20px 20px 20px 0;display:flex;flex-direction:column;gap:6px"><span style="font-family:'Cormorant Garamond',Georgia,serif;font-size:36px;line-height:1">50%</span><span style="font-size:15px;line-height:1.55;color:#44545D">{{ copy.k072 }}</span></div>
+        <div style="padding:20px 20px 20px 0;display:flex;flex-direction:column;gap:6px"><span style="font-family:'Cormorant Garamond',Georgia,serif;font-size:36px;line-height:1">100%</span><span style="font-size:15px;line-height:1.55;color:#44545D">{{ copy.k073 }}</span></div>
+        <div style="padding:20px 20px 20px 0;display:flex;flex-direction:column;gap:6px"><span style="font-family:'Cormorant Garamond',Georgia,serif;font-size:36px;line-height:1">{{ copy.k074 }}</span><span style="font-size:15px;line-height:1.55;color:#44545D">{{ copy.k075 }}</span></div>
       </div>
-      <button onClick="{{ goPolicies }}" style="align-self:flex-start;background:none;border:none;border-bottom:1px solid #202431;padding:8px 0;font-size:15px;font-weight:600;color:#202431;cursor:pointer">Read the full policies</button>
+      <button onClick="{{ goPolicies }}" style="align-self:flex-start;background:none;border:none;border-bottom:1px solid #183549;padding:8px 0;font-size:15px;font-weight:600;color:#183549;cursor:pointer">{{ copy.k076 }}</button>
     </div>
   </section>
 </sc-if>
 
 <sc-if value="{{ isAbout }}" hint-placeholder-val="{{ false }}">
-  <section style="background:#F7F5F0;padding:clamp(56px,8cqw,104px) clamp(20px,5cqw,64px)">
+  <section style="background:#F1EADF;padding:clamp(56px,8cqw,104px) clamp(20px,5cqw,64px)">
     <div data-reveal="1" style="max-width:1200px;margin:0 auto;display:flex;flex-direction:column;gap:20px">
-      <div style="display:flex;align-items:center;gap:12px;font-size:12px;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:#2446A8"><span style="width:28px;height:1px;background:#B59A58"></span>About ALMOND</div>
-      <h1 style="font-family:'Cormorant Garamond',Georgia,serif;font-weight:500;font-size:clamp(44px,5.6cqw,76px);line-height:1.02;margin:0;max-width:16ch;text-wrap:balance">A quieter way to have your nails done</h1>
+      <div style="display:flex;align-items:center;gap:12px;font-size:12px;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:#183549"><span style="width:28px;height:1px;background:#B79A63"></span>{{ copy.k077 }}</div>
+      <h1 style="font-family:'Cormorant Garamond',Georgia,serif;font-weight:500;font-size:clamp(44px,5.6cqw,76px);line-height:1.02;margin:0;max-width:16ch;text-wrap:balance">{{ copy.k078 }}</h1>
     </div>
   </section>
   <section style="padding:clamp(64px,8cqw,112px) clamp(20px,5cqw,64px)">
     <div data-reveal="1" style="max-width:1200px;margin:0 auto;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:clamp(40px,6cqw,96px);align-items:start">
       <div style="display:flex;flex-direction:column;gap:22px">
-        <p style="font-family:'Cormorant Garamond',Georgia,serif;font-size:clamp(26px,2.6cqw,34px);line-height:1.35;margin:0;text-wrap:pretty">ALMOND is a nail salon on Connecticut Avenue built around a simple idea: every client has a private, fully equipped room.</p>
-        <p style="font-size:17px;line-height:1.7;color:#4A4F5E;margin:0">The experience adapts to you. Relax, work, watch a film, enjoy refreshments, talk with your technician, or enjoy the quiet while you have a manicure or pedicure.</p>
-        <p style="font-size:17px;line-height:1.7;color:#4A4F5E;margin:0">We made ALMOND for people in Washington and the wider DMV who care about good nail work and value their privacy, their comfort, and their time.</p>
-        <button onClick="{{ goServices }}" style="align-self:flex-start;height:52px;padding:0 28px;background:#2446A8;color:#fff;border:none;border-radius:2px;font-size:15px;font-weight:600;cursor:pointer;margin-top:8px">See services and prices</button>
+        <p style="font-family:'Cormorant Garamond',Georgia,serif;font-size:clamp(26px,2.6cqw,34px);line-height:1.35;margin:0;text-wrap:pretty">{{ copy.k079 }}</p>
+        <p style="font-size:17px;line-height:1.7;color:#44545D;margin:0">{{ copy.k080 }}</p>
+        <p style="font-size:17px;line-height:1.7;color:#44545D;margin:0">{{ copy.k081 }}</p>
+        <button onClick="{{ goServices }}" style="align-self:flex-start;height:52px;padding:0 28px;background:#183549;color:#F7F2E9;border:none;border-radius:2px;font-size:15px;font-weight:600;cursor:pointer;margin-top:8px">{{ copy.k082 }}</button>
       </div>
-      <div style="aspect-ratio:4/5;background-color:#ECE6DA;background-image:repeating-linear-gradient(135deg,rgba(36,70,168,.06) 0 1px,transparent 1px 12px),linear-gradient(160deg,#F3EEE4,#DFE4F1);display:flex;align-items:flex-end;padding:16px"><span style="font-family:ui-monospace,Menlo,monospace;font-size:11px;letter-spacing:.06em;color:#4A4F5E;background:rgba(255,255,255,.85);padding:5px 9px;text-transform:uppercase">Salon photograph · to be supplied</span></div>
+      <div style="aspect-ratio:4/5;background-color:#ECE6DA;background-image:repeating-linear-gradient(135deg,rgba(24,53,73,.06) 0 1px,transparent 1px 12px),linear-gradient(160deg,#F3EEE4,#E5E1D7);display:flex;align-items:flex-end;padding:16px"><span style="font-family:ui-monospace,Menlo,monospace;font-size:11px;letter-spacing:.06em;color:#44545D;background:rgba(247,242,233,.85);padding:5px 9px;text-transform:uppercase">{{ copy.k083 }}</span></div>
     </div>
   </section>
-  <section style="background:#F7F5F0;padding:clamp(64px,8cqw,112px) clamp(20px,5cqw,64px)">
+  <section style="background:#F1EADF;padding:clamp(64px,8cqw,112px) clamp(20px,5cqw,64px)">
     <div data-reveal="1" style="max-width:1200px;margin:0 auto">
-      <h2 style="font-family:'Cormorant Garamond',Georgia,serif;font-weight:500;font-size:clamp(36px,4.4cqw,58px);line-height:1.06;margin:0 0 40px">The team</h2>
+      <h2 style="font-family:'Cormorant Garamond',Georgia,serif;font-weight:500;font-size:clamp(36px,4.4cqw,58px);line-height:1.06;margin:0 0 40px">{{ copy.k032 }}</h2>
       <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:clamp(20px,2.5cqw,32px)">
         <sc-for list="{{ team }}" as="m" hint-placeholder-count="3">
-          <article style="background:#fff;display:flex;flex-direction:column;transition:transform .5s cubic-bezier(.2,.7,.2,1),box-shadow .5s" style-hover="transform:translateY(-6px);box-shadow:0 24px 40px -24px rgba(32,36,49,.35),inset 0 -2px 0 #B59A58">
-            <div style="aspect-ratio:4/5;background-color:#ECE6DA;background-image:repeating-linear-gradient(135deg,rgba(36,70,168,.06) 0 1px,transparent 1px 12px),linear-gradient(160deg,#F3EEE4,#DFE4F1);display:flex;align-items:flex-end;padding:14px"><span style="font-family:ui-monospace,Menlo,monospace;font-size:11px;letter-spacing:.06em;color:#4A4F5E;background:rgba(255,255,255,.85);padding:5px 9px;text-transform:uppercase">Portrait · to be supplied</span></div>
+          <article style="background:#F7F2E9;display:flex;flex-direction:column;transition:transform .5s cubic-bezier(.2,.7,.2,1),box-shadow .5s" style-hover="transform:translateY(-6px);box-shadow:0 24px 40px -24px rgba(24,53,73,.35),inset 0 -2px 0 #B79A63">
+            <div style="aspect-ratio:4/5;background-color:#ECE6DA;background-image:repeating-linear-gradient(135deg,rgba(24,53,73,.06) 0 1px,transparent 1px 12px),linear-gradient(160deg,#F3EEE4,#E5E1D7);display:flex;align-items:flex-end;padding:14px"><span style="font-family:ui-monospace,Menlo,monospace;font-size:11px;letter-spacing:.06em;color:#44545D;background:rgba(247,242,233,.85);padding:5px 9px;text-transform:uppercase">{{ copy.k034 }}</span></div>
             <div style="padding:24px;display:flex;flex-direction:column;gap:14px">
-              <div><h3 style="font-family:'Cormorant Garamond',Georgia,serif;font-weight:500;font-size:30px;margin:0;line-height:1.1">{{ m.name }}</h3><div style="font-size:14px;color:#5A5F6E;margin-top:4px">Nail technician</div></div>
-              <div style="border:1px dashed #C9C2B2;padding:12px 14px;font-family:ui-monospace,Menlo,monospace;font-size:11px;line-height:1.5;letter-spacing:.04em;color:#5A5F6E;text-transform:uppercase">Reviews placeholder · Fresha &amp; Google links pending</div>
+              <div><h3 style="font-family:'Cormorant Garamond',Georgia,serif;font-weight:500;font-size:30px;margin:0;line-height:1.1">{{ m.name }}</h3><div style="font-size:14px;color:#52636D;margin-top:4px">{{ copy.k035 }}</div></div>
+              <div style="border:1px dashed #C9C2B2;padding:12px 14px;font-family:ui-monospace,Menlo,monospace;font-size:11px;line-height:1.5;letter-spacing:.04em;color:#52636D;text-transform:uppercase">{{ copy.k036 }}</div>
             </div>
           </article>
         </sc-for>
@@ -407,11 +426,11 @@
 </sc-if>
 
 <sc-if value="{{ isGallery }}" hint-placeholder-val="{{ false }}">
-  <section style="background:#F7F5F0;padding:clamp(56px,8cqw,104px) clamp(20px,5cqw,64px) clamp(40px,5cqw,64px)">
+  <section style="background:#F1EADF;padding:clamp(56px,8cqw,104px) clamp(20px,5cqw,64px) clamp(40px,5cqw,64px)">
     <div data-reveal="1" style="max-width:1200px;margin:0 auto;display:flex;flex-direction:column;gap:20px">
-      <div style="display:flex;align-items:center;gap:12px;font-size:12px;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:#2446A8"><span style="width:28px;height:1px;background:#B59A58"></span>Gallery</div>
-      <h1 style="font-family:'Cormorant Garamond',Georgia,serif;font-weight:500;font-size:clamp(44px,5.6cqw,76px);line-height:1.02;margin:0">Nail work</h1>
-      <p style="font-size:17px;line-height:1.7;color:#4A4F5E;margin:0;max-width:36em">Manicures, pedicures, and nail design by the ALMOND team.</p>
+      <div style="display:flex;align-items:center;gap:12px;font-size:12px;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:#183549"><span style="width:28px;height:1px;background:#B79A63"></span>{{ copy.k027 }}</div>
+      <h1 style="font-family:'Cormorant Garamond',Georgia,serif;font-weight:500;font-size:clamp(44px,5.6cqw,76px);line-height:1.02;margin:0">{{ copy.k084 }}</h1>
+      <p style="font-size:17px;line-height:1.7;color:#44545D;margin:0;max-width:36em">{{ copy.k085 }}</p>
       <div style="display:flex;flex-wrap:wrap;gap:8px;margin-top:12px">
         <sc-for list="{{ galChips }}" as="c" hint-placeholder-count="4">
           <button onClick="{{ c.onClick }}" style="height:46px;padding:0 20px;border:1px solid {{ c.border }};background:{{ c.bg }};color:{{ c.fg }};border-radius:999px;font-size:14px;font-weight:600;cursor:pointer">{{ c.label }}</button>
@@ -423,8 +442,8 @@
     <div data-reveal="1" style="max-width:1200px;margin:0 auto;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,260px),1fr));gap:16px">
       <sc-for list="{{ galleryItems }}" as="g" hint-placeholder-count="9">
         <figure style="margin:0;display:flex;flex-direction:column;gap:10px">
-          <div style="aspect-ratio:4/5;background-color:#ECE6DA;background-image:repeating-linear-gradient(135deg,rgba(36,70,168,.06) 0 1px,transparent 1px 12px),linear-gradient(160deg,#F3EEE4,#DFE4F1);display:flex;align-items:flex-end;padding:14px"><span style="font-family:ui-monospace,Menlo,monospace;font-size:11px;letter-spacing:.06em;color:#4A4F5E;background:rgba(255,255,255,.85);padding:5px 9px;text-transform:uppercase">Photo pending</span></div>
-          <figcaption style="font-size:14px;color:#4A4F5E">{{ g.caption }}</figcaption>
+          <div style="aspect-ratio:4/5;background-color:#ECE6DA;background-image:repeating-linear-gradient(135deg,rgba(24,53,73,.06) 0 1px,transparent 1px 12px),linear-gradient(160deg,#F3EEE4,#E5E1D7);display:flex;align-items:flex-end;padding:14px"><span style="font-family:ui-monospace,Menlo,monospace;font-size:11px;letter-spacing:.06em;color:#44545D;background:rgba(247,242,233,.85);padding:5px 9px;text-transform:uppercase">{{ copy.k086 }}</span></div>
+          <figcaption style="font-size:14px;color:#44545D">{{ g.caption }}</figcaption>
         </figure>
       </sc-for>
     </div>
@@ -432,51 +451,51 @@
 </sc-if>
 
 <sc-if value="{{ isLocation }}" hint-placeholder-val="{{ false }}">
-  <section style="background:#F7F5F0;padding:clamp(56px,8cqw,104px) clamp(20px,5cqw,64px)">
+  <section style="background:#F1EADF;padding:clamp(56px,8cqw,104px) clamp(20px,5cqw,64px)">
     <div data-reveal="1" style="max-width:1200px;margin:0 auto;display:flex;flex-direction:column;gap:20px">
-      <div style="display:flex;align-items:center;gap:12px;font-size:12px;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:#2446A8"><span style="width:28px;height:1px;background:#B59A58"></span>Location &amp; Contact</div>
-      <h1 style="font-family:'Cormorant Garamond',Georgia,serif;font-weight:500;font-size:clamp(44px,5.6cqw,76px);line-height:1.02;margin:0;max-width:18ch;text-wrap:balance">Nail salon in Woodley Park, Washington, DC</h1>
+      <div style="display:flex;align-items:center;gap:12px;font-size:12px;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:#183549"><span style="width:28px;height:1px;background:#B79A63"></span>{{ copy.k087 }}</div>
+      <h1 style="font-family:'Cormorant Garamond',Georgia,serif;font-weight:500;font-size:clamp(44px,5.6cqw,76px);line-height:1.02;margin:0;max-width:18ch;text-wrap:balance">{{ copy.k088 }}</h1>
     </div>
   </section>
   <div style="height:clamp(320px,40cqw,520px);background:#E8E3D8;position:relative">
-    <iframe title="Map of ALMOND Beauty Salon, 2639 Connecticut Ave NW" src="https://www.openstreetmap.org/export/embed.html?bbox=-77.0620%2C38.9195%2C-77.0435%2C38.9295&amp;layer=mapnik&amp;marker=38.9244%2C-77.0527" style="position:absolute;inset:0;width:100%;height:100%;border:0;filter:grayscale(1) contrast(1.02) brightness(1.04)" loading="lazy"></iframe>
+    <iframe title="{{ copy.k063 }}" src="{{ mapUrl }}" style="position:absolute;inset:0;width:100%;height:100%;border:0" loading="lazy"></iframe>
   </div>
   <section style="padding:clamp(56px,7cqw,96px) clamp(20px,5cqw,64px)">
     <div data-reveal="1" style="max-width:1200px;margin:0 auto;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,360px),1fr));gap:clamp(40px,6cqw,88px)">
       <div style="display:flex;flex-direction:column;gap:28px">
-        <div><h2 style="font-family:'Cormorant Garamond',Georgia,serif;font-weight:500;font-size:34px;margin:0 0 12px">Address</h2><address style="font-style:normal;font-size:18px;line-height:1.6">ALMOND Beauty Salon<br>2639 Connecticut Ave NW<br>Washington, DC 20008</address></div>
-        <div><h2 style="font-family:'Cormorant Garamond',Georgia,serif;font-weight:500;font-size:34px;margin:0 0 12px">Hours</h2><p style="font-size:18px;line-height:1.6;margin:0">Monday–Sunday<br>9 a.m.–7 p.m.</p></div>
+        <div><h2 style="font-family:'Cormorant Garamond',Georgia,serif;font-weight:500;font-size:34px;margin:0 0 12px">{{ icons.pin }} {{ copy.k089 }}</h2><address style="font-style:normal;font-size:18px;line-height:1.6">{{ copy.k048 }}<br>{{ copy.k049 }}<br>{{ copy.k050 }}</address></div>
+        <div><h2 style="font-family:'Cormorant Garamond',Georgia,serif;font-weight:500;font-size:34px;margin:0 0 12px">{{ icons.clock }} {{ copy.k051 }}</h2><p style="font-size:18px;line-height:1.6;margin:0">{{ copy.k090 }}<br>{{ copy.k091 }}</p></div>
         <div style="display:flex;flex-direction:column">
-          <div style="padding:18px 0;border-top:1px solid #E6E2D8"><div style="font-weight:700;font-size:16px;margin-bottom:4px">Metro</div><div style="font-size:15px;line-height:1.6;color:#4A4F5E">Right by Woodley Park–Zoo/Adams Morgan station on the Red Line.</div></div>
-          <div style="padding:18px 0;border-top:1px solid #E6E2D8"><div style="font-weight:700;font-size:16px;margin-bottom:4px">Parking</div><div style="font-size:15px;line-height:1.6;color:#4A4F5E">Street parking is available nearby.</div></div>
-          <div style="padding:18px 0;border-top:1px solid #E6E2D8;border-bottom:1px solid #E6E2D8"><div style="font-weight:700;font-size:16px;margin-bottom:4px">Entrance</div><div style="font-size:15px;line-height:1.6;color:#4A4F5E">Enter at street level. The salon is on the second floor.</div></div>
+          <div style="padding:18px 0;border-top:1px solid #E6E2D8"><div style="font-weight:700;font-size:16px;margin-bottom:4px">{{ copy.k053 }}</div><div style="font-size:15px;line-height:1.6;color:#44545D">{{ copy.k092 }}</div></div>
+          <div style="padding:18px 0;border-top:1px solid #E6E2D8"><div style="font-weight:700;font-size:16px;margin-bottom:4px">{{ copy.k055 }}</div><div style="font-size:15px;line-height:1.6;color:#44545D">{{ copy.k093 }}</div></div>
+          <div style="padding:18px 0;border-top:1px solid #E6E2D8;border-bottom:1px solid #E6E2D8"><div style="font-weight:700;font-size:16px;margin-bottom:4px">{{ copy.k057 }}</div><div style="font-size:15px;line-height:1.6;color:#44545D">{{ copy.k094 }}</div></div>
         </div>
-        <a href="https://www.google.com/maps/dir/?api=1&amp;destination=2639+Connecticut+Ave+NW+Washington+DC+20008" target="_blank" rel="noopener" style="align-self:flex-start;height:52px;padding:0 26px;display:inline-flex;align-items:center;background:#2446A8;color:#fff;text-decoration:none;border-radius:2px;font-size:15px;font-weight:600">Get directions</a>
+        <a href="https://www.google.com/maps/dir/?api=1&amp;destination=2639+Connecticut+Ave+NW+Washington+DC+20008" target="_blank" rel="noopener" style="align-self:flex-start;height:52px;padding:0 26px;display:inline-flex;align-items:center;background:#183549;color:#F7F2E9;text-decoration:none;border-radius:2px;font-size:15px;font-weight:600" class="almond-link-with-icon">{{ icons.pin }}{{ copy.k059 }}</a>
       </div>
       <div style="display:flex;flex-direction:column;gap:28px">
         <div>
-          <h2 style="font-family:'Cormorant Garamond',Georgia,serif;font-weight:500;font-size:34px;margin:0 0 6px">Contact</h2>
-          <p style="font-size:15px;color:#4A4F5E;margin:0 0 18px">Call, text, or WhatsApp. Online booking opens soon.</p>
-          <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:8px">
-            <a href="tel:+12023738695" style="min-height:64px;padding:12px 16px;display:flex;flex-direction:column;justify-content:center;border:1px solid #D9D4C8;color:#202431;text-decoration:none"><span style="font-weight:700;font-size:15px">Call</span><span style="font-size:14px;color:#4A4F5E">202-373-8695</span></a>
-            <a href="sms:+12023738695" style="min-height:64px;padding:12px 16px;display:flex;flex-direction:column;justify-content:center;border:1px solid #D9D4C8;color:#202431;text-decoration:none"><span style="font-weight:700;font-size:15px">Text</span><span style="font-size:14px;color:#4A4F5E">202-373-8695</span></a>
-            <a href="https://wa.me/12023738695" target="_blank" rel="noopener" style="min-height:64px;padding:12px 16px;display:flex;flex-direction:column;justify-content:center;border:1px solid #D9D4C8;color:#202431;text-decoration:none"><span style="font-weight:700;font-size:15px">WhatsApp</span><span style="font-size:14px;color:#4A4F5E">202-373-8695</span></a>
-            <a href="mailto:almondubs@gmail.com" style="min-height:64px;padding:12px 16px;display:flex;flex-direction:column;justify-content:center;border:1px solid #D9D4C8;color:#202431;text-decoration:none"><span style="font-weight:700;font-size:15px">Email</span><span style="font-size:14px;color:#4A4F5E;word-break:break-all">almondubs@gmail.com</span></a>
+          <h2 style="font-family:'Cormorant Garamond',Georgia,serif;font-weight:500;font-size:34px;margin:0 0 6px">{{ icons.phone }} {{ copy.k095 }}</h2>
+          <p style="font-size:15px;color:#44545D;margin:0 0 18px">{{ copy.k096 }}</p>
+          <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:8px">
+            <a href="tel:+12023738695" style="min-height:64px;padding:12px 16px;display:flex;flex-direction:column;justify-content:center;border:1px solid #D9D4C8;color:#183549;text-decoration:none" class="almond-contact-card">{{ icons.phone }}<span style="font-weight:700;font-size:15px">{{ copy.k006 }}</span><span style="font-size:14px;color:#44545D">202-373-8695</span></a>
+            <a href="sms:+12023738695" style="min-height:64px;padding:12px 16px;display:flex;flex-direction:column;justify-content:center;border:1px solid #D9D4C8;color:#183549;text-decoration:none" class="almond-contact-card">{{ icons.message }}<span style="font-weight:700;font-size:15px">{{ copy.k007 }}</span><span style="font-size:14px;color:#44545D">202-373-8695</span></a>
+            <a href="https://wa.me/12023738695" target="_blank" rel="noopener" style="min-height:64px;padding:12px 16px;display:flex;flex-direction:column;justify-content:center;border:1px solid #D9D4C8;color:#183549;text-decoration:none" class="almond-contact-card">{{ icons.message }}<span style="font-weight:700;font-size:15px">{{ copy.k097 }}</span><span style="font-size:14px;color:#44545D">202-373-8695</span></a>
+            <a href="mailto:almondubs@gmail.com" style="min-height:64px;padding:12px 16px;display:flex;flex-direction:column;justify-content:center;border:1px solid #D9D4C8;color:#183549;text-decoration:none" class="almond-contact-card">{{ icons.email }}<span style="font-weight:700;font-size:15px">{{ copy.k098 }}</span><span style="font-size:14px;color:#44545D;word-break:break-all">{{ copy.k062 }}</span></a>
           </div>
         </div>
-        <div style="background:#F7F5F0;padding:clamp(24px,3cqw,36px)">
-          <h3 style="font-family:'Cormorant Garamond',Georgia,serif;font-weight:500;font-size:28px;margin:0 0 12px">Message form preview</h3>
-          <p style="font-size:14px;line-height:1.65;color:#4A4F5E;margin:0 0 18px">This demo does not deliver messages. To contact the salon, <a href="mailto:almondubs@gmail.com">send an email</a>.</p>
+        <div style="background:#F1EADF;padding:clamp(24px,3cqw,36px)">
+          <h3 style="font-family:'Cormorant Garamond',Georgia,serif;font-weight:500;font-size:28px;margin:0 0 12px">{{ copy.k099 }}</h3>
+          <p style="font-size:14px;line-height:1.65;color:#44545D;margin:0 0 18px">{{ copy.k100 }} <a href="mailto:almondubs@gmail.com" class="almond-link-with-icon">{{ icons.email }}{{ copy.k101 }}</a>.</p>
           <sc-if value="{{ formNotSent }}" hint-placeholder-val="{{ true }}">
             <div style="display:flex;flex-direction:column;gap:14px">
-              <label style="display:flex;flex-direction:column;gap:6px;font-size:14px;font-weight:600">Name<input value="{{ fName }}" onChange="{{ onFName }}" style="height:50px;border:1px solid #D9D4C8;background:#fff;padding:0 14px;font-size:16px;color:#202431"></label>
-              <label style="display:flex;flex-direction:column;gap:6px;font-size:14px;font-weight:600">Email or phone<input value="{{ fContact }}" onChange="{{ onFContact }}" style="height:50px;border:1px solid #D9D4C8;background:#fff;padding:0 14px;font-size:16px;color:#202431"></label>
-              <label style="display:flex;flex-direction:column;gap:6px;font-size:14px;font-weight:600">Message<textarea value="{{ fMsg }}" onChange="{{ onFMsg }}" rows="4" style="border:1px solid #D9D4C8;background:#fff;padding:12px 14px;font-size:16px;color:#202431;resize:vertical"></textarea></label>
-              <button onClick="{{ submitForm }}" style="align-self:flex-start;height:52px;padding:0 28px;background:#2446A8;color:#fff;border:none;border-radius:2px;font-size:15px;font-weight:600;cursor:pointer">Test form preview</button>
+              <label style="display:flex;flex-direction:column;gap:6px;font-size:14px;font-weight:600">{{ copy.k102 }}<input value="{{ fName }}" onChange="{{ onFName }}" style="height:50px;border:1px solid #D9D4C8;background:#F7F2E9;padding:0 14px;font-size:16px;color:#183549"></label>
+              <label style="display:flex;flex-direction:column;gap:6px;font-size:14px;font-weight:600">{{ copy.k103 }}<input value="{{ fContact }}" onChange="{{ onFContact }}" style="height:50px;border:1px solid #D9D4C8;background:#F7F2E9;padding:0 14px;font-size:16px;color:#183549"></label>
+              <label style="display:flex;flex-direction:column;gap:6px;font-size:14px;font-weight:600">{{ copy.k104 }}<textarea value="{{ fMsg }}" onChange="{{ onFMsg }}" rows="4" style="border:1px solid #D9D4C8;background:#F7F2E9;padding:12px 14px;font-size:16px;color:#183549;resize:vertical"></textarea></label>
+              <button onClick="{{ submitForm }}" style="align-self:flex-start;height:52px;padding:0 28px;background:#183549;color:#F7F2E9;border:none;border-radius:2px;font-size:15px;font-weight:600;cursor:pointer">{{ copy.k105 }}</button>
             </div>
           </sc-if>
           <sc-if value="{{ formSent }}" hint-placeholder-val="{{ false }}">
-            <p role="status" style="font-size:16px;line-height:1.65;margin:0">Preview complete. Nothing was sent or saved. For a real inquiry, <a href="mailto:almondubs@gmail.com">email the salon</a>.</p>
+            <p role="status" style="font-size:16px;line-height:1.65;margin:0">{{ copy.k106 }} <a href="mailto:almondubs@gmail.com" class="almond-link-with-icon">{{ icons.email }}{{ copy.k107 }}</a>.</p>
           </sc-if>
         </div>
       </div>
@@ -485,75 +504,75 @@
 </sc-if>
 
 <sc-if value="{{ isPolicies }}" hint-placeholder-val="{{ false }}">
-  <section style="background:#F7F5F0;padding:clamp(56px,8cqw,104px) clamp(20px,5cqw,64px)">
+  <section style="background:#F1EADF;padding:clamp(56px,8cqw,104px) clamp(20px,5cqw,64px)">
     <div style="max-width:880px;margin:0 auto;display:flex;flex-direction:column;gap:20px">
-      <div style="display:flex;align-items:center;gap:12px;font-size:12px;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:#2446A8"><span style="width:28px;height:1px;background:#B59A58"></span>Policies</div>
-      <h1 style="font-family:'Cormorant Garamond',Georgia,serif;font-weight:500;font-size:clamp(44px,5.6cqw,76px);line-height:1.02;margin:0">Appointment policies</h1>
-      <p style="font-size:17px;line-height:1.7;color:#4A4F5E;margin:0">Each appointment reserves a private room and a technician’s time. Please keep the following in mind.</p>
+      <div style="display:flex;align-items:center;gap:12px;font-size:12px;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:#183549"><span style="width:28px;height:1px;background:#B79A63"></span>{{ copy.k108 }}</div>
+      <h1 style="font-family:'Cormorant Garamond',Georgia,serif;font-weight:500;font-size:clamp(44px,5.6cqw,76px);line-height:1.02;margin:0">{{ copy.k109 }}</h1>
+      <p style="font-size:17px;line-height:1.7;color:#44545D;margin:0">{{ copy.k110 }}</p>
     </div>
   </section>
   <section style="padding:clamp(48px,6cqw,88px) clamp(20px,5cqw,64px) clamp(72px,9cqw,120px)">
     <ol style="max-width:880px;margin:0 auto;padding:0;list-style:none">
-      <li style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:8px 40px;padding:28px 0;border-top:1px solid #E6E2D8"><h2 style="font-family:'Cormorant Garamond',Georgia,serif;font-weight:500;font-size:28px;margin:0;line-height:1.2">Cancelling or rescheduling</h2><p style="font-size:16px;line-height:1.7;color:#4A4F5E;margin:0">Please cancel or reschedule at least 24 hours before your appointment.</p></li>
-      <li style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:8px 40px;padding:28px 0;border-top:1px solid #E6E2D8"><h2 style="font-family:'Cormorant Garamond',Georgia,serif;font-weight:500;font-size:28px;margin:0;line-height:1.2">Changes within 24 hours</h2><p style="font-size:16px;line-height:1.7;color:#4A4F5E;margin:0">Cancelling or rescheduling within 24 hours of your appointment carries a 50% service charge.</p></li>
-      <li style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:8px 40px;padding:28px 0;border-top:1px solid #E6E2D8"><h2 style="font-family:'Cormorant Garamond',Georgia,serif;font-weight:500;font-size:28px;margin:0;line-height:1.2">No-shows</h2><p style="font-size:16px;line-height:1.7;color:#4A4F5E;margin:0">Missed appointments carry a 100% service charge.</p></li>
-      <li style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:8px 40px;padding:28px 0;border-top:1px solid #E6E2D8"><h2 style="font-family:'Cormorant Garamond',Georgia,serif;font-weight:500;font-size:28px;margin:0;line-height:1.2">Late arrivals</h2><p style="font-size:16px;line-height:1.7;color:#4A4F5E;margin:0">Arriving more than 15 minutes late may mean reduced services, rescheduling, or a 100% service charge. Rescheduling charges are considered case by case.</p></li>
-      <li style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:8px 40px;padding:28px 0;border-top:1px solid #E6E2D8;border-bottom:1px solid #E6E2D8"><h2 style="font-family:'Cormorant Garamond',Georgia,serif;font-weight:500;font-size:28px;margin:0;line-height:1.2">Making changes</h2><p style="font-size:16px;line-height:1.7;color:#4A4F5E;margin:0">You can change an appointment through Fresha or by contacting the salon at 202-373-8695 or <a href="mailto:almondubs@gmail.com">almondubs@gmail.com</a>.</p></li>
+      <li style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:8px 40px;padding:28px 0;border-top:1px solid #E6E2D8"><h2 style="font-family:'Cormorant Garamond',Georgia,serif;font-weight:500;font-size:28px;margin:0;line-height:1.2">{{ copy.k111 }}</h2><p style="font-size:16px;line-height:1.7;color:#44545D;margin:0">{{ copy.k112 }}</p></li>
+      <li style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:8px 40px;padding:28px 0;border-top:1px solid #E6E2D8"><h2 style="font-family:'Cormorant Garamond',Georgia,serif;font-weight:500;font-size:28px;margin:0;line-height:1.2">{{ copy.k113 }}</h2><p style="font-size:16px;line-height:1.7;color:#44545D;margin:0">{{ copy.k114 }}</p></li>
+      <li style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:8px 40px;padding:28px 0;border-top:1px solid #E6E2D8"><h2 style="font-family:'Cormorant Garamond',Georgia,serif;font-weight:500;font-size:28px;margin:0;line-height:1.2">{{ copy.k115 }}</h2><p style="font-size:16px;line-height:1.7;color:#44545D;margin:0">{{ copy.k116 }}</p></li>
+      <li style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:8px 40px;padding:28px 0;border-top:1px solid #E6E2D8"><h2 style="font-family:'Cormorant Garamond',Georgia,serif;font-weight:500;font-size:28px;margin:0;line-height:1.2">{{ copy.k117 }}</h2><p style="font-size:16px;line-height:1.7;color:#44545D;margin:0">{{ copy.k118 }}</p></li>
+      <li style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:8px 40px;padding:28px 0;border-top:1px solid #E6E2D8;border-bottom:1px solid #E6E2D8"><h2 style="font-family:'Cormorant Garamond',Georgia,serif;font-weight:500;font-size:28px;margin:0;line-height:1.2">{{ copy.k119 }}</h2><p style="font-size:16px;line-height:1.7;color:#44545D;margin:0">{{ copy.k120 }} <a href="mailto:almondubs@gmail.com" class="almond-link-with-icon">{{ icons.email }}{{ copy.k062 }}</a>.</p></li>
     </ol>
   </section>
 </sc-if>
 
 <sc-if value="{{ isNotes }}" hint-placeholder-val="{{ false }}">
-  <section style="padding:clamp(56px,8cqw,96px) clamp(20px,5cqw,64px);background:#FBFAF7">
+  <section style="padding:clamp(56px,8cqw,96px) clamp(20px,5cqw,64px);background:#F7F2E9">
     <div style="max-width:960px;margin:0 auto;display:flex;flex-direction:column;gap:40px">
       <div style="display:flex;flex-direction:column;gap:14px">
-        <div style="font-family:ui-monospace,Menlo,monospace;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:#5A5F6E">Draft review notes · removed before launch</div>
-        <h1 style="font-family:'Cormorant Garamond',Georgia,serif;font-weight:500;font-size:clamp(40px,5cqw,64px);line-height:1.04;margin:0">Design notes</h1>
-        <p style="font-size:16px;line-height:1.7;color:#4A4F5E;margin:0;max-width:44em">Review draft: pre-opening. Explore the pages, service filters, language options, package and gift-card previews on your phone or computer. Booking and payment are not connected; form and chat interactions are demonstrations only. Phone, text, WhatsApp, and email links open your device’s usual apps.</p>
+        <div style="font-family:ui-monospace,Menlo,monospace;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:#52636D">{{ copy.k121 }}</div>
+        <h1 style="font-family:'Cormorant Garamond',Georgia,serif;font-weight:500;font-size:clamp(40px,5cqw,64px);line-height:1.04;margin:0">{{ copy.k122 }}</h1>
+        <p style="font-size:16px;line-height:1.7;color:#44545D;margin:0;max-width:44em">{{ copy.k123 }}</p>
       </div>
       <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,400px),1fr));gap:40px 56px">
         <div>
-          <h2 style="font-size:13px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:#2446A8;margin:0 0 14px">Pending materials</h2>
-          <ul style="margin:0;padding:0 0 0 18px;font-size:15px;line-height:1.75;color:#202431">
-            <li>Salon, nail-work, and technician photos from Lillia (timing TBD). All striped boxes are placeholders; no generated interior is used.</li>
-            <li>Nataliia’s surname (first name only for now).</li>
-            <li>Fresha and Google review source links for each technician; review boxes are placeholders.</li>
-            <li>Owner approval of the provisional service menu and prices.</li>
-            <li>Package: eligible service variants and design tiers.</li>
-            <li>Gift cards: payment links, limits, and terms.</li>
-            <li>Ukrainian and Russian translations (header, hero, and promo bar are drafted for layout testing; Lillia to approve).</li>
-            <li>Final hours (9 a.m.–7 p.m. daily is provisional).</li>
-            <li>Elevator / step-free access: unconfirmed. No accessibility claim is made.</li>
-            <li>Final wording of the late-arrival policy.</li>
+          <h2 style="font-size:13px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:#183549;margin:0 0 14px">{{ copy.k124 }}</h2>
+          <ul style="margin:0;padding:0 0 0 18px;font-size:15px;line-height:1.75;color:#183549">
+            <li>{{ copy.k125 }}</li>
+            <li>{{ copy.k126 }}</li>
+            <li>{{ copy.k127 }}</li>
+            <li>{{ copy.k128 }}</li>
+            <li>{{ copy.k129 }}</li>
+            <li>{{ copy.k130 }}</li>
+            <li>{{ copy.k131 }}</li>
+            <li>{{ copy.k132 }}</li>
+            <li>{{ copy.k133 }}</li>
+            <li>{{ copy.k134 }}</li>
           </ul>
         </div>
         <div>
-          <h2 style="font-size:13px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:#2446A8;margin:0 0 14px">Integration placeholders</h2>
-          <ul style="margin:0;padding:0 0 0 18px;font-size:15px;line-height:1.75;color:#202431">
-            <li><strong>Booking:</strong> primary action reads “Contact us” and opens contact options. After the opening date is confirmed, it becomes “Book now” and links to ALMOND’s own Fresha page (profile not yet created). Never link to Nail Expert.</li>
-            <li><strong>Live chat:</strong> staff-operated, 9 a.m.–7 p.m. Eastern; after hours it asks visitors to email. Provider TBD. No response-time promise.</li>
-            <li><strong>Gift cards &amp; package:</strong> buttons open contact options; checkout to be connected later.</li>
-            <li><strong>Map:</strong> OpenStreetMap embed for the mockup; swap for Google Maps once the Business Profile exists.</li>
-            <li><strong>Social:</strong> Instagram, Facebook, Google Business Profile not created; no links shown.</li>
-            <li><strong>Domain:</strong> almondbeautydc.com selected, not purchased. Branded email not configured; site uses almondubs@gmail.com.</li>
-            <li><strong>Contact form:</strong> simulated; no messages are sent or stored. A delivery service must be connected before launch.</li>
-            <li><strong>Gold press effect:</strong> every button and link gets a soft gold ripple and a small burst of gold diamonds on press; off for reduced-motion users.</li>
+          <h2 style="font-size:13px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:#183549;margin:0 0 14px">{{ copy.k135 }}</h2>
+          <ul style="margin:0;padding:0 0 0 18px;font-size:15px;line-height:1.75;color:#183549">
+            <li><strong>{{ copy.k136 }}</strong> {{ copy.k137 }}</li>
+            <li><strong>{{ copy.k138 }}</strong> {{ copy.k139 }}</li>
+            <li><strong>{{ copy.k140 }}</strong> {{ copy.k141 }}</li>
+            <li><strong>{{ copy.k142 }}</strong> {{ copy.k143 }}</li>
+            <li><strong>{{ copy.k144 }}</strong> {{ copy.k145 }}</li>
+            <li><strong>{{ copy.k146 }}</strong> {{ copy.k147 }}</li>
+            <li><strong>{{ copy.k148 }}</strong> {{ copy.k149 }}</li>
+            <li><strong>{{ copy.k150 }}</strong> {{ copy.k151 }}</li>
           </ul>
         </div>
         <div>
-          <h2 style="font-size:13px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:#2446A8;margin:0 0 14px">Opening</h2>
-          <ul style="margin:0;padding:0 0 0 18px;font-size:15px;line-height:1.75;color:#202431">
-            <li>Internal target: December 1, 2026, subject to inspections. Public copy says “Opening soon” only.</li>
-            <li>Package savings figure ($105) is intentionally omitted until verified.</li>
+          <h2 style="font-size:13px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:#183549;margin:0 0 14px">{{ copy.k152 }}</h2>
+          <ul style="margin:0;padding:0 0 0 18px;font-size:15px;line-height:1.75;color:#183549">
+            <li>{{ copy.k153 }}</li>
+            <li>{{ copy.k154 }}</li>
           </ul>
         </div>
         <div>
-          <h2 style="font-size:13px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:#2446A8;margin:0 0 14px">System</h2>
-          <ul style="margin:0;padding:0 0 0 18px;font-size:15px;line-height:1.75;color:#202431">
-            <li>Type: Cormorant Garamond (display) + Manrope (text); both include Cyrillic for UA/RU.</li>
-            <li>Color: royal blue #2446A8 for actions, ivory #F7F5F0 for alternating sections, gold #B59A58 for rules and ornaments only (not body text).</li>
-            <li>Wordmark: typographic placeholder, pending a proper logo.</li>
-            <li>Mobile: sticky bottom bar with Call, Text, and the primary action; tap targets 44px or larger.</li>
+          <h2 style="font-size:13px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:#183549;margin:0 0 14px">{{ copy.k155 }}</h2>
+          <ul style="margin:0;padding:0 0 0 18px;font-size:15px;line-height:1.75;color:#183549">
+            <li>{{ copy.k156 }}</li>
+            <li>{{ copy.k157 }}</li>
+            <li>{{ copy.k158 }}</li>
+            <li>{{ copy.k159 }}</li>
           </ul>
         </div>
       </div>
@@ -562,98 +581,104 @@
 </sc-if>
 </main>
 
-<footer style="background:#202431;color:#fff;border-top:2px solid #B59A58;padding:clamp(56px,7cqw,88px) clamp(20px,5cqw,64px) 32px">
+<footer style="background:#183549;color:#F7F2E9;border-top:2px solid #B79A63;padding:clamp(56px,7cqw,88px) clamp(20px,5cqw,64px) 32px">
   <div data-reveal="1" style="max-width:1200px;margin:0 auto;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:40px">
     <div style="display:flex;flex-direction:column;gap:18px">
-      <div style="display:flex;flex-direction:column;gap:6px;align-items:flex-start"><span style="font-family:'Cormorant Garamond',Georgia,serif;font-weight:500;font-size:28px;letter-spacing:.34em;line-height:1">ALMOND</span><span style="font-size:10px;font-weight:700;letter-spacing:.32em;text-transform:uppercase;color:#C9D3F0">Beauty Salon</span></div>
-      <p style="font-size:14px;line-height:1.65;color:#C4C7D1;margin:0">Private-room manicures and pedicures in Woodley Park, Washington, DC. Opening soon.</p>
+      <div style="display:flex;flex-direction:column;gap:6px;align-items:flex-start"><span style="font-family:'Cormorant Garamond',Georgia,serif;font-weight:500;font-size:28px;letter-spacing:.34em;line-height:1">{{ copy.k003 }}</span><span style="font-size:10px;font-weight:700;letter-spacing:.32em;text-transform:uppercase;color:#C9D3F0">{{ copy.k004 }}</span></div>
+      <p style="font-size:14px;line-height:1.65;color:#D4CDC0;margin:0">{{ copy.k160 }}</p>
     </div>
     <div style="display:flex;flex-direction:column;gap:10px;font-size:14px;line-height:1.6;color:#E3E5EB">
-      <div style="font-size:12px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:#C4C7D1;margin-bottom:4px">Visit</div>
-      <span>2639 Connecticut Ave NW<br>Washington, DC 20008</span>
-      <span>Daily, 9 a.m.–7 p.m.</span>
+      <div style="font-size:12px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:#D4CDC0;margin-bottom:4px">{{ icons.pin }} {{ copy.k046 }}</div>
+      <span>{{ copy.k049 }}<br>{{ copy.k050 }}</span>
+      <span>{{ copy.k052 }}</span>
     </div>
     <div style="display:flex;flex-direction:column;gap:10px;font-size:14px">
-      <div style="font-size:12px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:#C4C7D1;margin-bottom:4px">Contact</div>
-      <a href="tel:+12023738695" style="color:#fff;text-decoration:none">202-373-8695</a>
-      <a href="https://wa.me/12023738695" target="_blank" rel="noopener" style="color:#fff;text-decoration:none">WhatsApp</a>
-      <a href="mailto:almondubs@gmail.com" style="color:#fff;text-decoration:none">almondubs@gmail.com</a>
+      <div style="font-size:12px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:#D4CDC0;margin-bottom:4px">{{ icons.phone }} {{ copy.k095 }}</div>
+      <a href="tel:+12023738695" style="color:#F7F2E9;text-decoration:none" class="almond-link-with-icon">{{ icons.phone }}202-373-8695</a>
+      <a href="https://wa.me/12023738695" target="_blank" rel="noopener" style="color:#F7F2E9;text-decoration:none" class="almond-link-with-icon">{{ icons.message }}{{ copy.k097 }}</a>
+      <a href="mailto:almondubs@gmail.com" style="color:#F7F2E9;text-decoration:none" class="almond-link-with-icon">{{ icons.email }}{{ copy.k062 }}</a>
     </div>
     <div style="display:flex;flex-direction:column;gap:4px;font-size:14px">
-      <div style="font-size:12px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:#C4C7D1;margin-bottom:8px">Explore</div>
+      <div style="font-size:12px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:#D4CDC0;margin-bottom:8px">{{ copy.k161 }}</div>
       <sc-for list="{{ navItems }}" as="n" hint-placeholder-count="5">
-        <button onClick="{{ n.onClick }}" style="background:none;border:none;color:#fff;text-align:left;padding:6px 0;font-size:14px;cursor:pointer">{{ n.label }}</button>
+        <button onClick="{{ n.onClick }}" style="background:none;border:none;color:#F7F2E9;text-align:left;padding:6px 0;font-size:14px;cursor:pointer">{{ n.label }}</button>
       </sc-for>
     </div>
     <div style="display:flex;flex-direction:column;gap:4px;font-size:14px">
-      <div style="font-size:12px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:#C4C7D1;margin-bottom:8px">Language</div>
+      <div style="font-size:12px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:#D4CDC0;margin-bottom:8px">{{ icons.globe }} {{ copy.k005 }}</div>
       <sc-for list="{{ langs }}" as="l" hint-placeholder-count="3">
-        <button onClick="{{ l.onClick }}" style="background:none;border:none;color:#fff;text-align:left;padding:6px 0;font-size:14px;cursor:pointer;font-weight:{{ l.weight }}">{{ l.name }}</button>
+        <button onClick="{{ l.onClick }}" style="background:none;border:none;color:#F7F2E9;text-align:left;padding:6px 0;font-size:14px;cursor:pointer;font-weight:{{ l.weight }}">{{ l.name }}</button>
       </sc-for>
     </div>
   </div>
-  <div style="max-width:1200px;margin:48px auto 0;padding-top:24px;border-top:1px solid rgba(255,255,255,.14);display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px 24px;font-size:13px;color:#C4C7D1">
-    <span>© 2026 ALMOND Beauty Salon</span>
+  <div style="max-width:1200px;margin:48px auto 0;padding-top:24px;border-top:1px solid rgba(247,242,233,.14);display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px 24px;font-size:13px;color:#D4CDC0">
+    <span>{{ copy.k162 }}</span>
     <div style="display:flex;gap:20px;flex-wrap:wrap">
-      <button onClick="{{ goPolicies }}" style="background:none;border:none;color:#C4C7D1;padding:4px 0;font-size:13px;cursor:pointer">Policies</button>
-      <button onClick="{{ goNotes }}" style="background:none;border:none;color:#C4C7D1;padding:4px 0;font-size:13px;cursor:pointer;font-family:ui-monospace,Menlo,monospace">Design notes</button>
+      <button onClick="{{ goPolicies }}" style="background:none;border:none;color:#D4CDC0;padding:4px 0;font-size:13px;cursor:pointer">{{ copy.k108 }}</button>
+      <button onClick="{{ goNotes }}" style="background:none;border:none;color:#D4CDC0;padding:4px 0;font-size:13px;cursor:pointer;font-family:ui-monospace,Menlo,monospace">{{ copy.k122 }}</button>
     </div>
   </div>
 </footer>
 
 <div style="position:sticky;bottom:0;z-index:30">
   <sc-if value="{{ chatOpen }}" hint-placeholder-val="{{ false }}">
-    <div role="dialog" aria-label="Chat preview" style="position:absolute;right:16px;bottom:{{ chatPanelBottom }};width:min(360px,calc(100cqw - 32px));background:#fff;border:1px solid #E1DCD1;box-shadow:0 24px 48px -16px rgba(32,36,49,.28);display:flex;flex-direction:column">
+    <div role="dialog" aria-label="{{ copy.k163 }}" style="position:absolute;right:16px;bottom:{{ chatPanelBottom }};width:min(360px,calc(100cqw - 32px));background:#F7F2E9;border:1px solid #E1DCD1;box-shadow:0 24px 48px -16px rgba(24,53,73,.28);display:flex;flex-direction:column">
       <div style="padding:16px 18px;border-bottom:1px solid #ECE8DF;display:flex;justify-content:space-between;align-items:flex-start;gap:12px">
-        <div><div style="font-weight:700;font-size:15px">ALMOND chat preview</div><div style="display:flex;align-items:center;gap:6px;font-size:13px;color:#5A5F6E;margin-top:2px"><span style="width:7px;height:7px;border-radius:50%;background:{{ chatDot }}"></span>{{ chatStatus }}</div></div>
-        <button onClick="{{ toggleChat }}" aria-label="Close chat" style="width:44px;height:44px;margin:-10px -10px 0 0;background:none;border:none;font-size:22px;cursor:pointer;color:#202431">×</button>
+        <div><div style="font-weight:700;font-size:15px">{{ copy.k164 }}</div><div style="display:flex;align-items:center;gap:6px;font-size:13px;color:#52636D;margin-top:2px"><span style="width:7px;height:7px;border-radius:50%;background:{{ chatDot }}"></span>{{ chatStatus }}</div></div>
+        <button onClick="{{ toggleChat }}" aria-label="{{ copy.k165 }}" style="width:44px;height:44px;margin:-10px -10px 0 0;background:none;border:none;font-size:22px;cursor:pointer;color:#183549">×</button>
       </div>
       <sc-if value="{{ chatOnline }}" hint-placeholder-val="{{ true }}">
         <div style="padding:16px 18px;display:flex;flex-direction:column;gap:10px;max-height:280px;overflow:auto">
-          <div style="align-self:flex-start;background:#F7F5F0;padding:10px 14px;font-size:15px;line-height:1.5;max-width:85%">This is a chat demo. Messages stay in this page and are not delivered. For a real inquiry, <a href="mailto:almondubs@gmail.com">email the salon</a>.</div>
+          <div style="align-self:flex-start;background:#F1EADF;padding:10px 14px;font-size:15px;line-height:1.5;max-width:85%">{{ copy.k166 }} <a href="mailto:almondubs@gmail.com" class="almond-link-with-icon">{{ icons.email }}{{ copy.k107 }}</a>.</div>
           <sc-for list="{{ chatLog }}" as="m" hint-placeholder-count="0">
-            <div style="align-self:flex-end;background:#2446A8;color:#fff;padding:10px 14px;font-size:15px;line-height:1.5;max-width:85%">{{ m.text }}</div>
+            <div style="align-self:flex-end;background:#183549;color:#F7F2E9;padding:10px 14px;font-size:15px;line-height:1.5;max-width:85%">{{ m.text }}</div>
           </sc-for>
-          <sc-if value="{{ chatHasLog }}" hint-placeholder-val="{{ false }}"><div role="status" style="font-size:12px;color:#5A5F6E;text-align:right">Demo only · not sent</div></sc-if>
+          <sc-if value="{{ chatHasLog }}" hint-placeholder-val="{{ false }}"><div role="status" style="font-size:12px;color:#52636D;text-align:right">{{ copy.k167 }}</div></sc-if>
         </div>
         <div style="display:flex;border-top:1px solid #ECE8DF">
-          <input value="{{ chatMsg }}" onChange="{{ onChatInput }}" onKeyDown="{{ onChatKey }}" placeholder="Try a demo message" aria-label="Demo chat message" style="flex:1;min-width:0;height:54px;border:none;outline:none;padding:0 18px;font-size:16px;color:#202431">
-          <button onClick="{{ sendChat }}" style="height:54px;padding:0 18px;background:#2446A8;color:#fff;border:none;font-size:14px;font-weight:600;cursor:pointer">Send</button>
+          <input value="{{ chatMsg }}" onChange="{{ onChatInput }}" onKeyDown="{{ onChatKey }}" placeholder="{{ copy.k168 }}" aria-label="{{ copy.k169 }}" style="flex:1;min-width:0;height:54px;border:none;outline:none;padding:0 18px;font-size:16px;color:#183549">
+          <button onClick="{{ sendChat }}" style="height:54px;padding:0 18px;background:#183549;color:#F7F2E9;border:none;font-size:14px;font-weight:600;cursor:pointer">{{ copy.k170 }}</button>
         </div>
       </sc-if>
       <sc-if value="{{ chatOffline }}" hint-placeholder-val="{{ false }}">
         <div style="padding:18px;display:flex;flex-direction:column;gap:14px">
-          <p style="font-size:15px;line-height:1.6;margin:0">After-hours chat preview. The planned staff chat hours are 9 a.m.–7 p.m. Eastern. Chat is not connected in this draft; please email us for a real inquiry.</p>
-          <a href="mailto:almondubs@gmail.com" style="height:50px;display:flex;align-items:center;justify-content:center;background:#2446A8;color:#fff;text-decoration:none;font-size:15px;font-weight:600">Email almondubs@gmail.com</a>
+          <p style="font-size:15px;line-height:1.6;margin:0">{{ copy.k171 }}</p>
+          <a href="mailto:almondubs@gmail.com" style="height:50px;display:flex;align-items:center;justify-content:center;background:#183549;color:#F7F2E9;text-decoration:none;font-size:15px;font-weight:600" class="almond-link-with-icon">{{ icons.email }}{{ copy.k172 }}</a>
         </div>
       </sc-if>
     </div>
   </sc-if>
-  <button onClick="{{ toggleChat }}" style="position:absolute;right:16px;bottom:{{ chatBtnBottom }};height:48px;padding:0 18px;display:flex;align-items:center;gap:10px;background:#fff;color:#202431;border:1px solid #D9D4C8;border-radius:999px;box-shadow:0 8px 24px -10px rgba(32,36,49,.3);font-size:14px;font-weight:600;cursor:pointer"><span style="width:8px;height:8px;border-radius:50%;background:{{ chatDot }}"></span>Chat preview</button>
+  <button onClick="{{ toggleChat }}" style="position:absolute;right:16px;bottom:{{ chatBtnBottom }};height:48px;padding:0 18px;display:flex;align-items:center;gap:10px;background:#F7F2E9;color:#183549;border:1px solid #D9D4C8;border-radius:999px;box-shadow:0 8px 24px -10px rgba(24,53,73,.3);font-size:14px;font-weight:600;cursor:pointer"><span style="width:8px;height:8px;border-radius:50%;background:{{ chatDot }}"></span>{{ icons.message }} {{ copy.k163 }}</button>
   <sc-if value="{{ isMobile }}" hint-placeholder-val="{{ false }}">
-    <div style="display:grid;grid-template-columns:1fr 1fr 1.6fr;gap:8px;padding:8px 12px calc(8px + env(safe-area-inset-bottom));background:#fff;border-top:1px solid #E1DCD1">
-      <a href="tel:+12023738695" style="height:48px;display:flex;align-items:center;justify-content:center;border:1px solid #D9D4C8;color:#202431;text-decoration:none;font-size:15px;font-weight:600">Call</a>
-      <a href="sms:+12023738695" style="height:48px;display:flex;align-items:center;justify-content:center;border:1px solid #D9D4C8;color:#202431;text-decoration:none;font-size:15px;font-weight:600">Text</a>
-      <button onClick="{{ primaryAction }}" style="height:48px;background:#2446A8;color:#fff;border:none;font-size:15px;font-weight:600;cursor:pointer">{{ ctaLabel }}</button>
+    <div class="almond-mobile-actions" style="display:grid;grid-template-columns:1fr 1fr 1.6fr;gap:8px;padding:8px 12px calc(8px + env(safe-area-inset-bottom));background:#F7F2E9;border-top:1px solid #E1DCD1">
+      <a href="tel:+12023738695" style="height:48px;display:flex;align-items:center;justify-content:center;border:1px solid #D9D4C8;color:#183549;text-decoration:none;font-size:15px;font-weight:600" class="almond-link-with-icon">{{ icons.phone }}{{ mobileCall }}</a>
+      <a href="sms:+12023738695" style="height:48px;display:flex;align-items:center;justify-content:center;border:1px solid #D9D4C8;color:#183549;text-decoration:none;font-size:15px;font-weight:600" class="almond-link-with-icon">{{ icons.message }}{{ mobileText }}</a>
+      <button onClick="{{ primaryAction }}" style="height:48px;background:#183549;color:#F7F2E9;border:none;font-size:15px;font-weight:600;cursor:pointer">{{ ctaLabel }}</button>
     </div>
   </sc-if>
 </div>
 
 <sc-if value="{{ modalOpen }}" hint-placeholder-val="{{ false }}">
-  <div onClick="{{ closeModal }}" style="position:fixed;inset:0;z-index:50;background:rgba(32,36,49,.5);display:flex;align-items:center;justify-content:center;padding:16px">
-    <div onClick="{{ stop }}" role="dialog" aria-modal="true" style="background:#fff;width:100%;max-width:500px;border-top:3px solid #B59A58;padding:clamp(28px,4vw,44px);position:relative;display:flex;flex-direction:column;gap:18px;max-height:calc(100vh - 32px);overflow:auto">
-      <button onClick="{{ closeModal }}" aria-label="Close" style="position:absolute;top:8px;right:8px;width:44px;height:44px;background:none;border:none;font-size:24px;cursor:pointer;color:#202431">×</button>
-      <div style="display:flex;align-items:center;gap:12px;font-size:12px;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:#2446A8"><span style="width:28px;height:1px;background:#B59A58"></span>{{ modalEyebrow }}</div>
+  <div onClick="{{ closeModal }}" style="position:fixed;inset:0;z-index:50;background:rgba(24,53,73,.5);display:flex;align-items:center;justify-content:center;padding:16px">
+    <div onClick="{{ stop }}" role="dialog" aria-modal="true" style="background:#F7F2E9;width:100%;max-width:500px;border-top:3px solid #B79A63;padding:clamp(28px,4vw,44px);position:relative;display:flex;flex-direction:column;gap:18px;max-height:calc(100vh - 32px);overflow:auto">
+      <button onClick="{{ closeModal }}" aria-label="{{ copy.k173 }}" style="position:absolute;top:8px;right:8px;width:44px;height:44px;background:none;border:none;font-size:24px;cursor:pointer;color:#183549">×</button>
+      <div style="display:flex;align-items:center;gap:12px;font-size:12px;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:#183549"><span style="width:28px;height:1px;background:#B79A63"></span>{{ modalEyebrow }}</div>
       <h2 style="font-family:'Cormorant Garamond',Georgia,serif;font-weight:500;font-size:36px;line-height:1.1;margin:0">{{ modalTitle }}</h2>
-      <p style="font-size:16px;line-height:1.65;color:#4A4F5E;margin:0">{{ modalBody }}</p>
+      <p style="font-size:16px;line-height:1.65;color:#44545D;margin:0">{{ modalBody }}</p>
+      <sc-if value="{{ modalIsPackage }}" hint-placeholder-val="{{ false }}">
+        <div style="border:1px solid #B79A63;border-radius:14px;padding:18px;display:flex;flex-direction:column;gap:10px">
+          <strong style="font-family:'Cormorant Garamond',Georgia,serif;font-size:42px;font-weight:500">{{ selectedPackage.priceLabel }}</strong>
+          <span>{{ selectedPackage.validityLabel }}</span><span>{{ selectedPackage.note }}</span>
+        </div>
+      </sc-if>
       <sc-if value="{{ modalIsBook }}" hint-placeholder-val="{{ false }}">
-        <a href="#fresha-pending" onClick="{{ stopNav }}" style="height:52px;display:flex;align-items:center;justify-content:center;background:#2446A8;color:#fff;text-decoration:none;font-size:15px;font-weight:600">Continue to Fresha</a>
+        <a href="#fresha-pending" onClick="{{ stopNav }}" style="height:52px;display:flex;align-items:center;justify-content:center;background:#183549;color:#F7F2E9;text-decoration:none;font-size:15px;font-weight:600">{{ copy.k174 }}</a>
       </sc-if>
       <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:8px">
-        <a href="tel:+12023738695" style="min-height:60px;padding:10px 14px;display:flex;flex-direction:column;justify-content:center;border:1px solid #D9D4C8;color:#202431;text-decoration:none"><span style="font-weight:700;font-size:15px">Call</span><span style="font-size:13px;color:#4A4F5E">202-373-8695</span></a>
-        <a href="sms:+12023738695" style="min-height:60px;padding:10px 14px;display:flex;flex-direction:column;justify-content:center;border:1px solid #D9D4C8;color:#202431;text-decoration:none"><span style="font-weight:700;font-size:15px">Text</span><span style="font-size:13px;color:#4A4F5E">202-373-8695</span></a>
-        <a href="https://wa.me/12023738695" target="_blank" rel="noopener" style="min-height:60px;padding:10px 14px;display:flex;flex-direction:column;justify-content:center;border:1px solid #D9D4C8;color:#202431;text-decoration:none"><span style="font-weight:700;font-size:15px">WhatsApp</span><span style="font-size:13px;color:#4A4F5E">202-373-8695</span></a>
-        <a href="mailto:almondubs@gmail.com" style="min-height:60px;padding:10px 14px;display:flex;flex-direction:column;justify-content:center;border:1px solid #D9D4C8;color:#202431;text-decoration:none"><span style="font-weight:700;font-size:15px">Email</span><span style="font-size:13px;color:#4A4F5E">almondubs@gmail.com</span></a>
+        <a href="tel:+12023738695" style="min-height:60px;padding:10px 14px;display:flex;flex-direction:column;justify-content:center;border:1px solid #D9D4C8;color:#183549;text-decoration:none" class="almond-contact-card">{{ icons.phone }}<span style="font-weight:700;font-size:15px">{{ copy.k006 }}</span><span style="font-size:13px;color:#44545D">202-373-8695</span></a>
+        <a href="sms:+12023738695" style="min-height:60px;padding:10px 14px;display:flex;flex-direction:column;justify-content:center;border:1px solid #D9D4C8;color:#183549;text-decoration:none" class="almond-contact-card">{{ icons.message }}<span style="font-weight:700;font-size:15px">{{ copy.k007 }}</span><span style="font-size:13px;color:#44545D">202-373-8695</span></a>
+        <a href="https://wa.me/12023738695" target="_blank" rel="noopener" style="min-height:60px;padding:10px 14px;display:flex;flex-direction:column;justify-content:center;border:1px solid #D9D4C8;color:#183549;text-decoration:none" class="almond-contact-card">{{ icons.message }}<span style="font-weight:700;font-size:15px">{{ copy.k097 }}</span><span style="font-size:13px;color:#44545D">202-373-8695</span></a>
+        <a href="mailto:almondubs@gmail.com" style="min-height:60px;padding:10px 14px;display:flex;flex-direction:column;justify-content:center;border:1px solid #D9D4C8;color:#183549;text-decoration:none" class="almond-contact-card">{{ icons.email }}<span style="font-weight:700;font-size:15px">{{ copy.k098 }}</span><span style="font-size:13px;color:#44545D">{{ copy.k062 }}</span></a>
       </div>
     </div>
   </div>
@@ -670,7 +695,7 @@ class Component extends DCLogic {
   progRef = React.createRef();
   pageForReveal = this.state.page;
   ROOM = [{t:'Relax',d:'Settle in, rest, and let someone else take care of things.'},{t:'Work',d:'Take a call or catch up on email behind a closed door.'},{t:'Watch a film',d:'Put on a movie or a series during your appointment.'},{t:'Refreshments',d:'Enjoy something to drink while you are looked after.'},{t:'Conversation or quiet',d:'Chat with your technician, or simply enjoy the silence.'}];
-  TINTS = ['linear-gradient(160deg,#F3EEE4,#DCE2F1)','linear-gradient(200deg,#EFE6D8,#E4E2F0)','linear-gradient(140deg,#E6ECF7,#F3ECDF)','linear-gradient(180deg,#F5F0E7,#E1D9C9)','linear-gradient(120deg,#DCE3F3,#F6F2EA)'];
+  TINTS = ['linear-gradient(160deg,#F3EEE4,#E5E1D7)','linear-gradient(200deg,#EFE6D8,#EBE3D5)','linear-gradient(140deg,#EEE8DC,#F3ECDF)','linear-gradient(180deg,#F5F0E7,#E1D9C9)','linear-gradient(120deg,#E5E1D7,#F6F2EA)'];
   T = {
     en:{nav:['Services & Prices','About','Gallery','Location & Contact','Policies'],cta:'Contact us',book:'Book now',ctaNote:'Online booking opens soon',eyebrow:'Opening soon · Woodley Park, Washington, DC',h1:'Nail care, in a space of your own.',sub:'Every manicure and pedicure takes place in a private, fully equipped room. Relax, work, watch a film, or simply enjoy the quiet.',explore:'Explore services',promo:'Opening soon at 2639 Connecticut Ave NW. Online booking opens once our date is confirmed.',promoLive:'Now open at 2639 Connecticut Ave NW. Book your private room online.',menu:'Menu',close:'Close'},
     uk:{nav:['Послуги та ціни','Про нас','Галерея','Адреса та контакти','Правила'],cta:'Зв’язатися',book:'Записатися',ctaNote:'Онлайн-запис незабаром',eyebrow:'Незабаром відкриття · Вудлі-Парк, Вашингтон',h1:'Догляд за нігтями у просторі лише для вас.',sub:'Кожен манікюр і педикюр — в окремій, повністю обладнаній кімнаті. Відпочивайте, працюйте, дивіться фільм або просто насолоджуйтеся тишею.',explore:'Переглянути послуги',promo:'Незабаром відкриття: 2639 Connecticut Ave NW. Онлайн-запис відкриється після підтвердження дати.',promoLive:'Ми відкрилися: 2639 Connecticut Ave NW. Записуйтеся онлайн.',menu:'Меню',close:'Закрити'},
@@ -699,33 +724,10 @@ class Component extends DCLogic {
     setTimeout(()=>this.reveal(), 80);
     this.onProg=()=>{ const el=this.progRef.current; if(!el) return; const d=document.documentElement; const max=d.scrollHeight-window.innerHeight; el.style.width=(max>0?Math.min(100,window.scrollY/max*100):0)+'%'; };
     window.addEventListener('scroll', this.onProg, {passive:true});
-    this.onPress=e=>{
-      if(this.reduce) return;
-      const t=e.target && e.target.closest ? e.target.closest('button, a') : null; const root=this.rootRef.current;
-      if(!t || !root || !root.contains(t)) return;
-      const r=t.getBoundingClientRect();
-      if(getComputedStyle(t).position==='static') t.style.position='relative';
-      t.style.overflow='hidden';
-      const size=Math.max(r.width,r.height)*2.2;
-      const rp=document.createElement('span');
-      Object.assign(rp.style,{position:'absolute',left:(e.clientX-r.left-size/2)+'px',top:(e.clientY-r.top-size/2)+'px',width:size+'px',height:size+'px',borderRadius:'50%',background:'radial-gradient(circle, rgba(216,194,138,.6) 0%, rgba(181,154,88,.35) 35%, rgba(181,154,88,0) 70%)',pointerEvents:'none',transform:'scale(0)',opacity:'1',transition:'transform .6s cubic-bezier(.2,.7,.2,1), opacity .75s ease'});
-      t.appendChild(rp); rp.getBoundingClientRect();
-      rp.style.transform='scale(1)'; rp.style.opacity='0';
-      setTimeout(()=>rp.remove(),800);
-      for(let i=0;i<7;i++){
-        const a=Math.PI*2*i/7+Math.random()*.5, d=24+Math.random()*24, sz=4+Math.random()*3;
-        const s=document.createElement('span');
-        Object.assign(s.style,{position:'fixed',left:(e.clientX-sz/2)+'px',top:(e.clientY-sz/2)+'px',width:sz+'px',height:sz+'px',background:i%2?'#B59A58':'#D8C28A',transform:'rotate(45deg)',pointerEvents:'none',zIndex:9999,opacity:'1',transition:'transform .7s cubic-bezier(.15,.7,.3,1), opacity .7s ease'});
-        document.body.appendChild(s); s.getBoundingClientRect();
-        s.style.transform='translate('+(Math.cos(a)*d)+'px,'+(Math.sin(a)*d)+'px) rotate(225deg) scale(.4)'; s.style.opacity='0';
-        setTimeout(()=>s.remove(),750);
-      }
-    };
-    if(this.rootRef.current) this.rootRef.current.addEventListener('pointerdown', this.onPress);
     const el=this.rootRef.current;
     if(el && window.ResizeObserver){ this.ro=new ResizeObserver(es=>{const w=Math.round(es[0].contentRect.width); if(w!==this.state.w) this.setState({w});}); this.ro.observe(el); }
   }
-  componentWillUnmount(){ this.ro && this.ro.disconnect(); clearInterval(this.tick); this.io && this.io.disconnect(); this.onScr && window.removeEventListener('scroll', this.onScr); this.onProg && window.removeEventListener('scroll', this.onProg); this.rootRef.current && this.rootRef.current.removeEventListener('pointerdown', this.onPress); }
+  componentWillUnmount(){ this.ro && this.ro.disconnect(); clearInterval(this.tick); this.io && this.io.disconnect(); this.onScr && window.removeEventListener('scroll', this.onScr); this.onProg && window.removeEventListener('scroll', this.onProg); }
   componentDidUpdate(){ if(this.pageForReveal!==this.state.page){ this.pageForReveal=this.state.page; setTimeout(()=>this.reveal(), 60); } }
   reveal(){
     const root=this.rootRef.current; if(!root || !window.IntersectionObserver || this.reduce) return;
@@ -734,30 +736,33 @@ class Component extends DCLogic {
     if(!this.onScr){ this.onScr=()=>{ const rt=this.rootRef.current; if(!rt) return; rt.querySelectorAll('[data-rv]').forEach(el=>{ if(el.style.opacity==='0' && el.getBoundingClientRect().top < window.innerHeight) show(el); }); }; window.addEventListener('scroll', this.onScr, {passive:true}); }
     root.querySelectorAll('[data-reveal]').forEach(el=>{ if(el.dataset.rv) return; el.dataset.rv='1'; if(el.getBoundingClientRect().top < window.innerHeight) return; el.style.opacity='0'; el.style.transform='translateY(28px)'; el.style.transition='opacity 1s ease, transform 1s cubic-bezier(.2,.7,.2,1)'; this.io.observe(el); });
   }
+  changeLanguage(lang){ this.setState({lang,menu:false}); document.documentElement.lang=lang; document.title=window.AlmondI18n.translate('ALMOND Beauty Salon — Design Preview',lang); }
   go(p){ this.setState({page:p,menu:false}); try{ window.scrollTo({top:0}); }catch(e){} }
-  chip(label, active, onClick){ return {label,onClick,bg:active?'#202431':'#fff',fg:active?'#fff':'#202431',border:active?'#B59A58':'#D9D4C8'}; }
+  chip(label, active, onClick){ return {label,onClick,bg:active?'#183549':'#F7F2E9',fg:active?'#F7F2E9':'#183549',border:active?'#B79A63':'#D9D4C8'}; }
   renderVals(){
     const s=this.state, p=this.props;
     const live=!!p.bookingOpen;
     const t=this.T[s.lang];
     const framed=p.preview==='Mobile 390';
-    const isCompact=s.w<1080, isMobile=s.w<720;
+    const isCompact=s.w<(s.lang==='en'?1200:1480), isMobile=s.w<720;
     let hour=12; try{ hour=parseInt(new Intl.DateTimeFormat('en-US',{timeZone:'America/New_York',hour:'numeric',hour12:false}).format(new Date()),10)%24; }catch(e){}
     const mode=p.chatMode||'auto';
     const online= mode==='online' ? true : mode==='after-hours' ? false : (hour>=9 && hour<19);
     const ids=['services','about','gallery','location','policies'];
     const giftDisplay = s.gift==='other' ? (s.giftCustom ? '$'+s.giftCustom : '$ —') : '$'+s.gift;
+    const packages=window.AlmondPackages.map(pack=>({...pack,priceLabel:'$'+pack.price,onClick:()=>this.setState({modal:'package',packageId:pack.id})}));
+    const selectedPackage=packages.find(pack=>pack.id===s.packageId)||packages[0];
     const modals={
       contact:{e:'Opening soon',t:'Booking opens soon',b:'Online appointments will open once our opening date is confirmed. Until then, we’re happy to answer questions by phone, text, WhatsApp, or email.'},
       book:{e:'Book now',t:'Book on Fresha',b:'In the live site, this action opens ALMOND’s own Fresha booking page (profile not yet created). You can also reach us directly.'},
-      package:{e:'Package',t:'The ALMOND Package',b:'$650 prepaid for three separate visits, each with a manicure, pedicure, and design, valid for one year. Contact us with any questions.'},
+      package:{e:'Package',t:selectedPackage.name,b:selectedPackage.description},
       gift:{e:'Gift cards',t:'Gift cards',b:'Gift cards in any amount will be available online and in the salon. Contact us about a '+giftDisplay+' gift card.'}
     };
     const m=modals[s.modal]||modals.contact;
     const cats=s.cat==='All'?this.CATS:this.CATS.filter(c=>c.id===s.cat);
     const gal=this.GAL.map(([cat,cap])=>({cat,caption:cap})).filter(g=>s.gal==='All'||g.cat===s.gal);
     const chatBtnBottom = isMobile ? '80px' : '20px';
-    const ST='repeating-linear-gradient(135deg,rgba(36,70,168,.06) 0 1px,transparent 1px 12px),';
+    const ST='repeating-linear-gradient(135deg,rgba(24,53,73,.06) 0 1px,transparent 1px 12px),';
     const TT=this.TINTS, E=React.createElement;
     const heroLabels=['Hero film · 10–15 s nail-care loop','Nail detail · gel manicure','Nail detail · SMART pedicure'];
     const svcCat=this.CATS.find(c=>c.id===s.svcTab)||this.CATS[0];
@@ -765,25 +770,29 @@ class Component extends DCLogic {
     const sel=svcCat.items[s.svcSel]||svcCat.items[0];
     const r=this.ROOM[s.room];
     const words=live?['Private rooms','Gel manicures','SMART pedicures','Nail design','Woodley Park','Now booking']:['Private rooms','Gel manicures','SMART pedicures','Nail design','Woodley Park','Opening soon'];
-    const run=k=>words.map((w,i)=>E(React.Fragment,{key:k+i},E('span',{style:{fontFamily:"'Cormorant Garamond',Georgia,serif",fontStyle:'italic',fontSize:'clamp(26px,3cqw,40px)',color:'#202431',whiteSpace:'nowrap'}},w),E('span',{style:{width:8,height:8,background:'#B59A58',transform:'rotate(45deg)',flex:'none'}})));
-    const orn=(st)=>E('div',{'aria-hidden':true,style:Object.assign({position:'absolute',border:'1px solid #B59A58',borderRadius:'50%',animation:'almondFloat 10s ease-in-out infinite',pointerEvents:'none'},st)});
-    return {
-      marquee:E('div',{'aria-hidden':true,style:{overflow:'hidden',borderBottom:'1px solid #ECE8DF',padding:'22px 0',background:'#fff'}},E('div',{style:{display:'flex',alignItems:'center',gap:40,paddingRight:40,width:'max-content',animation:'almondMarquee 40s linear infinite'}},...run('a'),...run('b'))),
+    const run=k=>words.map((w,i)=>E(React.Fragment,{key:k+i},E('span',{style:{fontFamily:"'Cormorant Garamond',Georgia,serif",fontStyle:'italic',fontSize:'clamp(26px,3cqw,40px)',color:'#183549',whiteSpace:'nowrap'}},window.AlmondI18n.translate(w,s.lang)),E('span',{style:{width:8,height:8,background:'#B79A63',transform:'rotate(45deg)',flex:'none'}})));
+    const orn=(st)=>E('div',{'aria-hidden':true,style:Object.assign({position:'absolute',border:'1px solid #B79A63',borderRadius:'50%',animation:'almondFloat 10s ease-in-out infinite',pointerEvents:'none'},st)});
+    return window.AlmondI18n.translateTree({
+      copy:window.AlmondCopy, mobileCall:'Phone', mobileText:'SMS',
+      icons:Object.fromEntries(window.AlmondIcons.names.map(name=>[name,window.AlmondIcons.make(name)])),
+      packages, selectedPackage, modalIsPackage:s.modal==='package',
+      mapUrl:'https://maps.google.com/maps?q=2639%20Connecticut%20Ave%20NW%2C%20Washington%2C%20DC%2020008&t=m&z=16&output=embed&hl='+s.lang,
+      marquee:E('div',{'aria-hidden':true,style:{overflow:'hidden',borderBottom:'1px solid #ECE8DF',padding:'22px 0',background:'#F7F2E9'}},E('div',{style:{display:'flex',alignItems:'center',gap:40,paddingRight:40,width:'max-content',animation:'almondMarquee 40s linear infinite'}},...run('a'),...run('b'))),
       heroOrnament:orn({top:'10%',right:'12%',width:'clamp(80px,9cqw,130px)',height:'clamp(132px,15cqw,215px)'}),
       pkgOrnament:orn({top:'-60px',right:'-40px',width:'240px',height:'400px',opacity:.7}),
       heroSlides:heroLabels.map((l,i)=>({label:l,opacity:i===s.heroIdx?1:0,scale:i===s.heroIdx?1.05:1,bg:ST+TT[i]})),
-      heroDots:heroLabels.map((l,i)=>({aria:'Show image '+(i+1),onClick:()=>this.setState({heroIdx:i}),w:i===s.heroIdx?'30px':'12px',c:i===s.heroIdx?'#2446A8':'rgba(32,36,49,.35)'})),
-      svcTabs:['Manicures','Pedicures','Add-ons'].map(c=>({label:c,onClick:()=>this.setState({svcTab:c,svcSel:0,svcFrame:0}),color:s.svcTab===c?'#202431':'#5A5F6E',line:s.svcTab===c?'#B59A58':'transparent'})),
-      svcList:svcCat.items.map((it,i)=>({name:it.name,price:it.price,from:!!it.from,desc:it.desc||'',active:i===s.svcSel,showDesc:i===s.svcSel&&!!it.desc,onClick:()=>this.setState({svcSel:i,svcFrame:0}),bg:i===s.svcSel?'#F7F5F0':'transparent',pad:i===s.svcSel?'20px':'0px'})),
+      heroDots:heroLabels.map((l,i)=>({aria:'Show image '+(i+1),onClick:()=>this.setState({heroIdx:i}),w:i===s.heroIdx?'30px':'12px',c:i===s.heroIdx?'#183549':'rgba(24,53,73,.35)'})),
+      svcTabs:['Manicures','Pedicures','Add-ons'].map(c=>({label:c,onClick:()=>this.setState({svcTab:c,svcSel:0,svcFrame:0}),color:s.svcTab===c?'#183549':'#52636D',line:s.svcTab===c?'#B79A63':'transparent'})),
+      svcList:svcCat.items.map((it,i)=>({name:it.name,price:it.price,from:!!it.from,desc:it.desc||'',active:i===s.svcSel,showDesc:i===s.svcSel&&!!it.desc,onClick:()=>this.setState({svcSel:i,svcFrame:0}),bg:i===s.svcSel?'#F1EADF':'transparent',pad:i===s.svcSel?'20px':'0px'})),
       svcFrames:[0,1,2].map(i=>({opacity:i===s.svcFrame?1:0,bg:ST+TT[(i+ci*2)%5],label:sel.name+' · photo '+(i+1)+' pending'})),
       svcCounter:'0'+(s.svcFrame+1)+' / 03',
       svcPrev:()=>this.setState(x=>({svcFrame:(x.svcFrame+2)%3})), svcNext:()=>this.setState(x=>({svcFrame:(x.svcFrame+1)%3})),
-      roomTabs:this.ROOM.map((m,i)=>({label:m.t,num:'0'+(i+1),onClick:()=>this.setState({room:i,roomAuto:false}),bg:i===s.room?'#2446A8':'transparent',fg:i===s.room?'#fff':'#202431',border:i===s.room?'#B59A58':'#CFC8B9'})),
+      roomTabs:this.ROOM.map((m,i)=>({label:m.t,num:'0'+(i+1),onClick:()=>this.setState({room:i,roomAuto:false}),bg:i===s.room?'#183549':'transparent',fg:i===s.room?'#F7F2E9':'#183549',border:i===s.room?'#B79A63':'#CFC8B9'})),
       roomFrames:this.ROOM.map((m,i)=>({opacity:i===s.room?1:0,scale:i===s.room?1.05:1,bg:ST+TT[i],label:'Private room · '+m.t.toLowerCase()+' · to be photographed at ALMOND'})),
       roomNum:'0'+(s.room+1), roomTitle:r.t, roomText:r.d,
-      roomProgress:(s.roomAuto&&!this.reduce)?E('div',{key:'p'+s.room,style:{height:2,background:'#B59A58',animation:'almondProgress 5s linear forwards'}}):E('div',{style:{height:2,width:'100%',background:'#B59A58'}}),
+      roomProgress:(s.roomAuto&&!this.reduce)?E('div',{key:'p'+s.room,style:{height:2,background:'#B79A63',animation:'almondProgress 5s linear forwards'}}):E('div',{style:{height:2,width:'100%',background:'#B79A63'}}),
       rootRef:this.rootRef, progRef:this.progRef,
-      outerBg: framed ? '#E4E0D7' : '#fff',
+      outerBg: framed ? '#E4E0D7' : '#F7F2E9',
       frameMax: framed ? '390px' : 'none',
       promo: live ? t.promoLive : t.promo,
       eyebrow:t.eyebrow, h1:t.h1, sub:t.sub, explore:t.explore,
@@ -792,8 +801,8 @@ class Component extends DCLogic {
       showDesktopNav:!isCompact, isCompact, isMobile,
       showMobileMenu: isCompact && s.menu, menuLabel: s.menu?t.close:t.menu,
       toggleMenu:()=>this.setState({menu:!s.menu}),
-      navItems: ids.map((id,i)=>({label:t.nav[i], onClick:()=>this.go(id), color:s.page===id?'#2446A8':'#202431', line:s.page===id?'#B59A58':'transparent'})),
-      langs: [['en','EN','English'],['uk','UA','Українська'],['ru','RU','Русский']].map(([c,code,name])=>({code,name,onClick:()=>this.setState({lang:c}),color:s.lang===c?'#2446A8':'#5A5F6E',weight:s.lang===c?700:500,bg:s.lang===c?'#2446A8':'#fff',fg:s.lang===c?'#fff':'#202431'})),
+      navItems: ids.map((id,i)=>({label:t.nav[i], onClick:()=>this.go(id), color:s.page===id?'#183549':'#183549', line:s.page===id?'#B79A63':'transparent'})),
+      langs: [['en','EN','English'],['uk','UA','Українська'],['ru','RU','Русский']].map(([c,code,name])=>({code,name,onClick:()=>this.changeLanguage(c),color:s.lang===c?'#183549':'#52636D',weight:s.lang===c?700:500,bg:s.lang===c?'#183549':'#F7F2E9',fg:s.lang===c?'#F7F2E9':'#183549'})),
       goHome:()=>this.go('home'), goServices:()=>this.go('services'), goGallery:()=>this.go('gallery'), goPolicies:()=>this.go('policies'), goNotes:()=>this.go('notes'),
       isHome:s.page==='home', isServices:s.page==='services', isAbout:s.page==='about', isGallery:s.page==='gallery', isLocation:s.page==='location', isPolicies:s.page==='policies', isNotes:s.page==='notes',
       featuredMani:this.CATS[0].items.slice(0,3), pedicures:this.CATS[1].items,
@@ -814,7 +823,7 @@ class Component extends DCLogic {
       chatOpen:s.chat, toggleChat:()=>this.setState({chat:!s.chat}),
       chatOnline:online, chatOffline:!online,
       chatStatus: online ? 'Daytime demo · not connected' : 'After-hours demo · not connected',
-      chatDot: online ? '#2446A8' : '#A6A9B3',
+      chatDot: online ? '#183549' : '#A6A9B3',
       chatLog:s.chatLog, chatHasLog:s.chatLog.length>0, chatMsg:s.chatMsg,
       onChatInput:e=>this.setState({chatMsg:e.target.value}),
       sendChat:()=>{ const v=s.chatMsg.trim(); if(v) this.setState({chatLog:[...s.chatLog,{text:v}],chatMsg:''}); },
@@ -822,7 +831,7 @@ class Component extends DCLogic {
       chatBtnBottom, chatPanelBottom: isMobile ? '140px' : '80px',
       modalOpen:!!s.modal, modalEyebrow:m.e, modalTitle:m.t, modalBody:m.b, modalIsBook:s.modal==='book',
       closeModal:()=>this.setState({modal:null}), stop:e=>e.stopPropagation(), stopNav:e=>e.preventDefault()
-    };
+    },s.lang);
   }
 }
 </script>

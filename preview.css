@@ -1,5 +1,51 @@
+:root {
+  --almond-ivory: #F7F2E9;
+  --almond-navy: #183549;
+  --almond-gold: #B79A63;
+}
+
+html, body { background: var(--almond-ivory); color: var(--almond-navy); }
+button, a[style*="height:"] { border-radius: 12px !important; }
+input, textarea { border-radius: 10px; }
+button, a { -webkit-tap-highlight-color: transparent; }
+button:focus-visible, a:focus-visible, input:focus-visible, textarea:focus-visible {
+  outline: 2px solid var(--almond-navy);
+  outline-offset: 4px;
+}
+
+.almond-icon { display: inline-block; flex: none; vertical-align: -.2em; }
+.almond-link-with-icon { display: inline-flex; align-items: center; gap: 9px; }
+.almond-contact-card {
+  display: grid !important;
+  grid-template-columns: 20px minmax(0, 1fr);
+  column-gap: 10px;
+  row-gap: 3px;
+  align-content: center;
+}
+.almond-contact-card > .almond-icon { grid-row: span 2; align-self: center; }
+.almond-contact-card > span { grid-column: 2; }
+dt .almond-icon { color: var(--almond-gold); margin-right: 8px; }
+.almond-icon-label { display: inline-flex; align-items: center; gap: 9px; }
+.almond-packages { background: var(--almond-navy); color: var(--almond-ivory); padding: clamp(64px, 8cqw, 112px) clamp(20px, 5cqw, 64px); }
+.almond-packages-inner { max-width: 1200px; margin: 0 auto; }
+.almond-packages h2 { font-family: 'Cormorant Garamond', Georgia, serif; font-weight: 500; font-size: clamp(38px, 4.6cqw, 62px); line-height: 1.08; margin: 18px 0 32px; }
+.almond-package-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 290px), 1fr)); gap: 22px; }
+.almond-package-card { border: 1px solid var(--almond-gold); border-radius: 20px; background: var(--almond-ivory); color: var(--almond-navy); padding: clamp(24px, 3cqw, 34px); display: flex; flex-direction: column; gap: 18px; min-width: 0; }
+.almond-package-label { display: flex; align-items: center; gap: 9px; font-size: 12px; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; }
+.almond-package-label .almond-icon { color: var(--almond-gold); }
+.almond-package-card h3 { font-family: 'Cormorant Garamond', Georgia, serif; font-weight: 500; font-size: 36px; line-height: 1.05; margin: 0; }
+.almond-package-card p { font-size: 15px; line-height: 1.65; margin: 0; }
+.almond-package-price { font-family: 'Cormorant Garamond', Georgia, serif; font-size: 52px; font-weight: 500; line-height: 1; margin-top: 4px; }
+.almond-package-terms { font-size: 13px !important; color: #52636D; }
+.almond-package-card ul { list-style: none; padding: 0; margin: 0 0 4px; display: flex; flex-direction: column; gap: 9px; }
+.almond-package-card li { display: flex; align-items: center; gap: 9px; font-size: 14px; line-height: 1.5; }
+.almond-package-card button { margin-top: auto; min-height: 50px; display: flex; justify-content: center; align-items: center; gap: 10px; padding: 12px 18px; background: var(--almond-navy); color: var(--almond-ivory); border: 0; cursor: pointer; font-size: 14px; font-weight: 600; }
+[role="tablist"] { flex-wrap: wrap; row-gap: 8px; }
+.almond-mobile-actions { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr) minmax(0, 1.4fr) !important; }
+.almond-mobile-actions a { gap: 6px; font-size: 13px !important; line-height: 1.2; }
+
 /* Keep the exported header usable on smaller phones, including Cyrillic CTAs. */
-@container (max-width: 380px) {
+@container (max-width: 420px) {
   .almond-header-row {
     padding-left: 12px !important;
     padding-right: 12px !important;
