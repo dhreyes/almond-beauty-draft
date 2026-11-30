@@ -23,7 +23,7 @@ test('language normalization, fallback, and surrounding whitespace are preserved
   assert.equal(i18n.translate('  Services & Prices\n', 'uk'), '  Послуги та ціни\n');
   assert.equal(i18n.translate('Services & Prices', 'ua'), 'Послуги та ціни');
   assert.equal(i18n.translate('Services & Prices', 'de'), 'Services & Prices');
-  assert.equal(i18n.translate('2639 Connecticut Ave NW', 'ru'), '2639 Connecticut Ave NW');
+  assert.equal(i18n.translate('2629 Connecticut Ave NW, Suite 200', 'ru'), '2629 Connecticut Ave NW, Suite 200');
   assert.equal(i18n.translate('Phone', 'uk'), 'Телефон');
   assert.equal(i18n.translate('Phone', 'ru'), 'Телефон');
   assert.equal(i18n.translate('SMS', 'uk'), 'SMS');
@@ -37,6 +37,38 @@ test('composed photo labels and gift-card dialogs translate all surrounding text
   assert.ok(value.includes('$175'));
   assert.ok(!value.includes('Contact us'));
   assert.ok(!i18n.translate('Gift cards in any amount will be available online and in the salon. Contact us about a $ — gift card.', 'ru').includes('Contact us'));
+});
+
+test('new palette, booking and video feedback translates while corrected names and address stay exact', () => {
+  const updatedCopy = [
+    'Swiss Coffee, Artifact blue, and champagne gold.',
+    'Color: Swiss Coffee, Artifact blue, and champagne gold.',
+    'Book with Fresha',
+    'Choose your service, technician, and appointment time on Fresha.',
+    'ALMOND’s booking link is being connected. Please contact us to arrange your visit.',
+    'Booking connection pending',
+    'Online booking',
+    'Watch the salon preview',
+    'Pause video',
+    'Play video',
+    'Illustrative nail-care film',
+    'Stock footage · salon photos coming soon',
+    'Design preview · Photos and reviews pending · Form and chat are demonstrations',
+    'Opening soon. Contact us for opening details.',
+    'Call, text, WhatsApp, or email.',
+    'Review draft. Explore the pages, service filters, language options, package and gift-card previews. Form and chat interactions are demonstrations only. Phone, text, WhatsApp, and email links open your device’s usual apps.',
+    'Salon, nail-work, and technician photos from Lillia (timing TBD). Striped boxes are placeholders; the hero film is illustrative stock footage.',
+    'The booking button opens ALMOND’s Fresha page once its verified direct link is configured. Opening status is managed separately.',
+    'Logo: almond and leaf design from the latest owner reference.',
+  ];
+  for (const lang of ['uk', 'ru']) {
+    for (const text of updatedCopy) assert.notEqual(i18n.translate(text, lang), text);
+    for (const proper of ['Olesia Karpets','2629 Connecticut Ave NW, Suite 200','Washington, DC 20008']) {
+      assert.equal(i18n.translate(proper, lang), proper);
+    }
+  }
+  assert.ok(!JSON.stringify(i18n.catalog).includes('2639 Connecticut'));
+  assert.ok(!JSON.stringify(i18n.catalog).includes('Olisia Karpets'));
 });
 
 test('translated display trees preserve behavior, structural keys, refs and user text', () => {
@@ -64,7 +96,7 @@ test('translated display trees preserve behavior, structural keys, refs and user
 
 test('all static website copy translates except intentional proper names and contact details', () => {
   const copy = readBrowserData('copy.js', 'AlmondCopy');
-  const preserve = /^(?:ALMOND(?: Beauty Salon)?|Beauty Salon|2639 Connecticut Ave NW|Washington, DC 20008|almondubs@gmail\.com|202-373-8695|WhatsApp|© 2026 ALMOND Beauty Salon|[\d$%·., –—]+)$/;
+  const preserve = /^(?:ALMOND(?: Beauty Salon)?|Beauty Salon|Olesia Karpets|2629 Connecticut Ave NW, Suite 200|Washington, DC 20008|almondubs@gmail\.com|202-373-8695|WhatsApp|© 2026 ALMOND Beauty Salon|[\d$%·., –—]+)$/;
   for (const [key, text] of Object.entries(copy)) {
     if (preserve.test(text.trim())) continue;
     for (const lang of ['uk', 'ru']) {

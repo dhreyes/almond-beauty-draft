@@ -7,10 +7,11 @@ A temporary, static preview of the supplied **ALMOND Website v2** design. Hosted
 - Explore Home, Services & Prices, About, Gallery, Location & Contact, Policies, and Design notes.
 - Try the service and gallery filters, room-experience tabs, gift-card amounts, package preview, and language selector.
 - Review on a phone and computer. English, Ukrainian, and Russian cover all page content, services, packages, policies, forms, chat previews, and dialogs. Brand names and contact details stay unchanged; Lillia should review final wording.
-- The palette is warm ivory `#F7F2E9`, deep navy `#183549`, and champagne gold `#B79A63`. All site buttons have rounded corners; click fireworks and ripples are removed. Contact and location details use line icons.
+- The current palette is Swiss Coffee `#F5F3EA`, Artifact blue `#69808B`, and champagne gold `#B79A63`. Darker neutral text keeps small type readable on the brand colors. All site buttons have rounded corners; click fireworks and ripples are removed. Contact and location details use line icons.
 - Packages follow the owner's current cards: Perfect Pair $235 / six months; Monthly Manicure $330 / three prepaid visits (expiry not supplied); Holiday Package $650 / three months. No unverified savings claims are advertised.
-- Photo and review areas are intentional placeholders.
-- Bookings and payments are not connected. Form and chat submissions are browser-only demonstrations and do not send messages. Actual phone, text, WhatsApp, email, and directions links open the appropriate external application.
+- Photo and review areas are intentional placeholders. The hero is a labeled, silent stock nail-care film with pause/play controls and a poster fallback; reduced-motion preference disables autoplay. It appears above the introduction on phones. See `assets/credits.json` for provenance and license.
+- The almond/leaf logo is a clean draft reproduction from the latest screenshot. Replace `assets/almond-logo-preview.png` with the owner’s original file before production.
+- Fresha booking wiring is ready, but `site-config.js` still needs ALMOND’s verified direct booking URL. No booking link is displayed while it is missing. Payments are not connected. Form and chat submissions are browser-only demonstrations and do not send messages. Actual phone, text, WhatsApp, email, and directions links open the appropriate external application.
 
 ## Run locally
 
@@ -22,12 +23,20 @@ python3 -m http.server 4173 --bind 127.0.0.1
 
 Open `http://127.0.0.1:4173/`.
 
-Run the regression checks with `node --test tests/*.test.cjs`. These cover export compatibility, full translation coverage, service filters, document language, and shared package data. The exported page-update hook has been adapted to the supplied runtime, which passes previous props without previous state.
+Run the regression checks with `node --test tests/*.test.cjs`. These cover export compatibility, full translation coverage, service filters, document language, shared package data, the corrected address, Fresha configuration, and reduced-motion video behavior. The exported page-update hook has been adapted to the supplied runtime, which passes previous props without previous state.
 
 ## Deploy
 
 GitHub Pages publishes the root of the `codex/draft` branch. `.nojekyll` keeps the export buildless. Push changes to `codex/draft` to update the preview. The preview includes a `noindex` request for search engines and has no custom domain attached.
 
-The source is the supplied HTML export and its generated `support.js` runtime. `copy.js` and `i18n.js` share static and dynamic translations; `packages.js` holds package facts; `icons.js` renders decorative line icons. The runtime loads pinned React and Babel browser bundles from unpkg; fonts load from Google Fonts. Both full-color Google Maps embeds use the salon's address and selected language without an API key. No paid hosting service, analytics, form backend, or chat provider is configured.
+The source is the supplied HTML export and its generated `support.js` runtime. `copy.js` and `i18n.js` share static and dynamic translations; `site-config.js` holds the corrected address, opening status, and Fresha link; `packages.js` holds package facts; `icons.js` renders decorative line icons. The runtime loads pinned React and Babel browser bundles from unpkg; fonts load from Google Fonts. Both full-color Google Maps embeds and directions links use `2629 Connecticut Ave NW, Suite 200, Washington, DC 20008` and selected language without an API key. No paid hosting service, analytics, form backend, or chat provider is configured.
 
-Before launch, replace placeholders, approve prices and policies, finish translations, configure ALMOND’s own Fresha and messaging providers, and remove the preview labels and search-engine exclusion.
+Before launch, replace placeholders, approve prices and policies, review translations, add ALMOND’s original logo and verified Fresha direct link, configure messaging providers, and remove the preview labels and search-engine exclusion.
+
+## Connect Fresha
+
+In ALMOND’s Fresha account, use **Online presence → Direct links → Create link**, choose appointments and the salon’s location/services/team, then copy the public link. Set `freshaBookingUrl` in `site-config.js` to that exact verified link. All primary actions then show “Book now”; the dialog opens Fresha in a new tab. Do not use a competitor’s link or guess a venue ID.
+
+Opening status is separate: keep `openingConfirmed: false` until Lillia confirms the salon is open. Connecting booking must not turn the opening banner into an unverified “Now open” claim.
+
+Official setup instructions: https://www.fresha.com/help-center/knowledge-base/online-presence/101325-create-direct-links

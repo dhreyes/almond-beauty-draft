@@ -1,15 +1,17 @@
 :root {
-  --almond-ivory: #F7F2E9;
-  --almond-navy: #183549;
+  --almond-ivory: #F5F3EA;
+  --almond-blue: #69808B;
+  --almond-ink: #405966;
+  --almond-on-blue: #031017;
   --almond-gold: #B79A63;
 }
 
-html, body { background: var(--almond-ivory); color: var(--almond-navy); }
+html, body { background: var(--almond-ivory); color: var(--almond-ink); }
 button, a[style*="height:"] { border-radius: 12px !important; }
 input, textarea { border-radius: 10px; }
 button, a { -webkit-tap-highlight-color: transparent; }
 button:focus-visible, a:focus-visible, input:focus-visible, textarea:focus-visible {
-  outline: 2px solid var(--almond-navy);
+  outline: 2px solid var(--almond-ink);
   outline-offset: 4px;
 }
 
@@ -26,11 +28,11 @@ button:focus-visible, a:focus-visible, input:focus-visible, textarea:focus-visib
 .almond-contact-card > span { grid-column: 2; }
 dt .almond-icon { color: var(--almond-gold); margin-right: 8px; }
 .almond-icon-label { display: inline-flex; align-items: center; gap: 9px; }
-.almond-packages { background: var(--almond-navy); color: var(--almond-ivory); padding: clamp(64px, 8cqw, 112px) clamp(20px, 5cqw, 64px); }
+.almond-packages { background: var(--almond-blue); color: var(--almond-on-blue); padding: clamp(64px, 8cqw, 112px) clamp(20px, 5cqw, 64px); }
 .almond-packages-inner { max-width: 1200px; margin: 0 auto; }
 .almond-packages h2 { font-family: 'Cormorant Garamond', Georgia, serif; font-weight: 500; font-size: clamp(38px, 4.6cqw, 62px); line-height: 1.08; margin: 18px 0 32px; }
 .almond-package-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 290px), 1fr)); gap: 22px; }
-.almond-package-card { border: 1px solid var(--almond-gold); border-radius: 20px; background: var(--almond-ivory); color: var(--almond-navy); padding: clamp(24px, 3cqw, 34px); display: flex; flex-direction: column; gap: 18px; min-width: 0; }
+.almond-package-card { border: 1px solid var(--almond-gold); border-radius: 20px; background: var(--almond-ivory); color: var(--almond-ink); padding: clamp(24px, 3cqw, 34px); display: flex; flex-direction: column; gap: 18px; min-width: 0; }
 .almond-package-label { display: flex; align-items: center; gap: 9px; font-size: 12px; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; }
 .almond-package-label .almond-icon { color: var(--almond-gold); }
 .almond-package-card h3 { font-family: 'Cormorant Garamond', Georgia, serif; font-weight: 500; font-size: 36px; line-height: 1.05; margin: 0; }
@@ -39,13 +41,36 @@ dt .almond-icon { color: var(--almond-gold); margin-right: 8px; }
 .almond-package-terms { font-size: 13px !important; color: #52636D; }
 .almond-package-card ul { list-style: none; padding: 0; margin: 0 0 4px; display: flex; flex-direction: column; gap: 9px; }
 .almond-package-card li { display: flex; align-items: center; gap: 9px; font-size: 14px; line-height: 1.5; }
-.almond-package-card button { margin-top: auto; min-height: 50px; display: flex; justify-content: center; align-items: center; gap: 10px; padding: 12px 18px; background: var(--almond-navy); color: var(--almond-ivory); border: 0; cursor: pointer; font-size: 14px; font-weight: 600; }
+.almond-package-card button { margin-top: auto; min-height: 50px; display: flex; justify-content: center; align-items: center; gap: 10px; padding: 12px 18px; background: var(--almond-blue); color: var(--almond-on-blue); border: 0; cursor: pointer; font-size: 14px; font-weight: 600; }
 [role="tablist"] { flex-wrap: wrap; row-gap: 8px; }
 .almond-mobile-actions { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr) minmax(0, 1.4fr) !important; }
 .almond-mobile-actions a { gap: 6px; font-size: 13px !important; line-height: 1.2; }
 
+.almond-logo { display: block; width: 172px; height: 112px; object-fit: contain; }
+.almond-footer-logo { display: block; width: 200px; height: auto; border-radius: 10px; }
+.almond-header-row { padding-top: 6px !important; padding-bottom: 6px !important; }
+.almond-hero-film { min-height: clamp(400px, 50cqw, 760px); position: relative; overflow: hidden; background: var(--almond-blue); }
+.almond-hero-video { display: block; position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.almond-film-caption { position: absolute; left: 20px; bottom: 84px; right: 20px; display: flex; align-items: flex-start; flex-direction: column; gap: 6px; pointer-events: none; }
+.almond-film-caption span, .almond-film-caption small { color: var(--almond-ink); background: rgba(245,243,234,.96); padding: 6px 10px; font-size: 12px; line-height: 1.4; }
+.almond-film-caption span { font-weight: 700; }
+.almond-video-toggle { position: absolute; left: 20px; bottom: 20px; display: inline-flex; gap: 10px; align-items: center; min-height: 44px; background: var(--almond-ivory); color: var(--almond-ink); border: 1px solid var(--almond-gold); padding: 10px 16px; cursor: pointer; font-weight: 600; }
+
+@media (prefers-reduced-motion: reduce) {
+  .almond-hero-video { animation: none; }
+}
+
+@container (max-width: 719px) {
+  .almond-hero-film { grid-row: 1; min-height: 240px; aspect-ratio: 16 / 10; }
+  .almond-hero-copy { padding: 36px 20px 44px !important; }
+  .almond-film-caption { left: 16px; right: 16px; bottom: 76px; }
+  .almond-film-caption span, .almond-film-caption small { font-size: 11px; }
+  .almond-video-toggle { left: 16px; bottom: 16px; }
+}
+
 /* Keep the exported header usable on smaller phones, including Cyrillic CTAs. */
 @container (max-width: 420px) {
+  .almond-logo { width: 112px; height: 82px; }
   .almond-header-row {
     padding-left: 12px !important;
     padding-right: 12px !important;

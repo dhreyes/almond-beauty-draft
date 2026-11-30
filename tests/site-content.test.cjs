@@ -16,7 +16,7 @@ function design() {
     props = {};
     setState(update) { this.state = {...this.state, ...(typeof update === 'function' ? update(this.state) : update)}; }
   }});
-  for (const file of ['copy.js', 'i18n.js', 'icons.js', 'packages.js']) vm.runInContext(fs.readFileSync(path.join(base,file),'utf8'),context);
+  for (const file of ['site-config.js', 'copy.js', 'i18n.js', 'icons.js', 'packages.js']) vm.runInContext(fs.readFileSync(path.join(base,file),'utf8'),context);
   const source = fs.readFileSync(path.join(base,'index.html'),'utf8').match(/<script type="text\/x-dc"[^>]*>([\s\S]*?)<\/script>/)[1];
   const Component = vm.runInContext(`(${source})`,context);
   return {component: new Component(), window, document};
@@ -76,4 +76,48 @@ test('package listings are separate from filters and service-category loops', ()
     }
   }
   assert.equal(packageSections, 2, 'Home and Services each need one shared package listing');
+});
+
+test('both map actions use the corrected full address in every language', () => {
+  const {component, window} = design();
+  for (const lang of ['en', 'uk', 'ru']) {
+    component.changeLanguage(lang);
+    const values = component.renderVals();
+    assert.equal(new URL(values.mapUrl).searchParams.get('q'), window.AlmondSite.address);
+    assert.equal(new URL(values.mapUrl).searchParams.get('hl'), lang);
+    assert.equal(new URL(values.directionsUrl).searchParams.get('destination'), window.AlmondSite.address);
+    assert.equal(values.copy.k049, '2629 Connecticut Ave NW, Suite 200');
+    assert.equal(values.team[1].name, 'Olesia Karpets');
+  }
+});
+
+test('Fresha links stay hidden until configured and do not announce an unconfirmed opening', () => {
+  const {component, window} = design();
+  component.renderVals().primaryAction();
+  let values = component.renderVals();
+  assert.equal(values.showBookingLink, false);
+  assert.equal(values.modalTitle, 'Booking connection pending');
+  assert.equal(values.bookingUrl, null);
+
+  const fixtureUrl = 'https://www.fresha.com/book-now/almond-test-fixture';
+  window.AlmondSite = {...window.AlmondSite, freshaBookingUrl: fixtureUrl};
+  for (const lang of ['en', 'uk', 'ru']) {
+    component.changeLanguage(lang);
+    values = component.renderVals();
+    assert.equal(values.showBookingLink, true);
+    assert.equal(values.bookingUrl, fixtureUrl);
+    assert.equal(values.preOpening, true);
+    assert.doesNotMatch(values.promo, /Now open|Ми відкрилися|Мы открылись/);
+  }
+});
+
+test('the illustrative video is silent and avoids autoplay for reduced motion', () => {
+  const {component} = design();
+  component.reduce = true;
+  const values = component.renderVals();
+  assert.equal(values.heroMedia.type, 'video');
+  assert.equal(values.heroMedia.props.autoPlay, false);
+  assert.equal(values.heroMedia.props.muted, true);
+  assert.equal(values.heroMedia.props.playsInline, true);
+  assert.equal(values.videoToggleLabel, 'Play video');
 });
