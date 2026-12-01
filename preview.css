@@ -47,19 +47,25 @@ dt .almond-icon { color: var(--almond-gold); margin-right: 8px; }
 .almond-mobile-actions a { gap: 6px; font-size: 13px !important; line-height: 1.2; }
 
 .almond-photo-link { display: block; position: absolute; inset: 0; }
-.almond-cover-photo { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; object-position: center; }
-.almond-service-carousel, .almond-home-photo { border: 1px solid #E1DCD1; border-radius: 12px; }
-.almond-service-carousel .almond-cover-photo { inset: 56px 14px 52px; width: calc(100% - 28px); height: calc(100% - 108px); }
-.almond-home-photo .almond-photo-link { inset: 12px 12px 54px; }
+.almond-cover-photo { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center; }
+.almond-service-preview, .almond-home-photo { border: 1px solid #E1DCD1; border-radius: 12px; background: var(--almond-ivory); }
+.almond-service-preview { min-width: 0; padding: 14px; }
+.almond-service-toolbar { display: flex; justify-content: space-between; align-items: center; margin-bottom: 12px; font-size: 13px; font-weight: 700; letter-spacing: .06em; }
+.almond-service-toolbar > div { display: flex; gap: 6px; }
+.almond-service-toolbar button { width: 44px; height: 44px; border: 1px solid #D9D4C8; background: var(--almond-ivory); color: var(--almond-ink); font-size: 18px; cursor: pointer; }
+.almond-service-carousel { position: relative; aspect-ratio: 1 / 1; overflow: hidden; border-radius: 8px; }
+.almond-service-caption { margin-top: 12px; font-size: 14px; line-height: 1.45; }
+.almond-home-photo .almond-photo-link { position: relative; inset: auto; width: calc(100% - 24px); aspect-ratio: 1 / 1; margin: 12px 12px 0; overflow: hidden; border-radius: 8px; }
+.almond-home-photo figcaption { margin: 12px 14px 16px; min-height: 42px; font-size: 14px; line-height: 1.45; color: var(--almond-ink); }
 .almond-service-photo .almond-cover-photo { inset: 12px; width: calc(100% - 24px); height: calc(100% - 24px); }
 .almond-team-portrait { display: block; width: 100%; height: auto; aspect-ratio: 4 / 5; object-fit: cover; }
-.almond-service-photo { position: relative; aspect-ratio: 4 / 3; overflow: hidden; margin-top: 8px; background: #ECE6DA; }
+.almond-service-photo { position: relative; aspect-ratio: 1 / 1; overflow: hidden; margin-top: 8px; background: #ECE6DA; }
 .almond-photo-pending { display: flex; align-items: flex-end; padding: 14px; background-image: repeating-linear-gradient(135deg,rgba(105,128,139,.06) 0 1px,transparent 1px 12px); }
 .almond-photo-pending span { padding: 5px 9px; background: var(--almond-ivory); color: var(--almond-ink); font-size: 12px; }
-.almond-gallery-grid { max-width: 1200px; margin: 0 auto; columns: 3 260px; column-gap: 20px; }
-.almond-gallery-grid figure { break-inside: avoid; margin: 0 0 24px !important; }
-.almond-gallery-grid a { display: block; }
-.almond-gallery-image { display: block; width: 100%; height: auto; border-radius: 8px; }
+.almond-gallery-grid { max-width: 1200px; margin: 0 auto; display: grid; grid-template-columns: repeat(auto-fit,minmax(min(100%,260px),1fr)); gap: 24px; }
+.almond-gallery-grid figure { min-width: 0; margin: 0 !important; }
+.almond-gallery-grid a { display: block; width: 100%; aspect-ratio: 1 / 1; overflow: hidden; border-radius: 8px; }
+.almond-gallery-image { display: block; width: 100%; height: 100%; object-fit: cover; }
 .almond-portfolio-videos { max-width: 1200px; margin: 56px auto 0; }
 .almond-portfolio-videos h2 { font-family: 'Cormorant Garamond', Georgia, serif; font-size: 38px; font-weight: 500; margin: 0 0 24px; }
 .almond-portfolio-video-grid { display: grid; grid-template-columns: repeat(auto-fit,minmax(min(100%,280px),1fr)); gap: 24px; }
