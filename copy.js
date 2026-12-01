@@ -1,6 +1,6 @@
 /* Static template copy; translated alongside dynamic page content. */
 window.AlmondCopy = {
-  "k001": "Design preview · Photos and reviews pending · Form and chat are demonstrations",
+  "k001": "Design preview · Reviews and salon photos pending · Form and chat are demonstrations",
   "k002": "ALMOND Beauty Salon, home",
   "k003": "ALMOND",
   "k004": "Beauty Salon",
@@ -27,7 +27,7 @@ window.AlmondCopy = {
   "k025": "Included",
   "k026": "View package",
   "k027": "Gallery",
-  "k028": "Selected nail work",
+  "k028": "Selected manicure work",
   "k029": "View the gallery",
   "k030": "Scroll gallery left",
   "k031": "Scroll gallery right",
@@ -84,7 +84,7 @@ window.AlmondCopy = {
   "k082": "See services and prices",
   "k083": "Salon photograph · to be supplied",
   "k084": "Nail work",
-  "k085": "Manicures, pedicures, and nail design by the ALMOND team.",
+  "k085": "Selected manicure work",
   "k086": "Photo pending",
   "k087": "Location & Contact",
   "k088": "Nail salon in Woodley Park, Washington, DC",
@@ -124,7 +124,7 @@ window.AlmondCopy = {
   "k122": "Design notes",
   "k123": "Review draft. Explore the pages, service filters, language options, package and gift-card previews. Form and chat interactions are demonstrations only. Phone, text, WhatsApp, and email links open your device’s usual apps.",
   "k124": "Pending materials",
-  "k125": "Salon, nail-work, and technician photos from Lillia (timing TBD). Striped boxes are placeholders; the hero film is illustrative stock footage.",
+  "k125": "Six nail-work photos, three technician portraits, and two nail-care videos are supplied. Salon and pedicure photos are still pending.",
   "k126": "Nataliia’s surname (first name only for now).",
   "k127": "Fresha and Google review source links for each technician; review boxes are placeholders.",
   "k128": "Owner approval of the provisional service menu and prices.",
@@ -174,8 +174,9 @@ window.AlmondCopy = {
   "k172": "Email almondubs@gmail.com",
   "k173": "Close",
   "k174": "Continue to Fresha",
-  "k175": "Illustrative nail-care film",
-  "k176": "Stock footage · salon photos coming soon",
+  "k175": "Nail-care close-up",
+  "k176": "From our portfolio",
   "k177": "Pause video",
-  "k178": "Play video"
+  "k178": "Play video",
+  "k179": "Nail-care videos"
 };

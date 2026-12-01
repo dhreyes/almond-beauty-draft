@@ -94,6 +94,34 @@ test('translated display trees preserve behavior, structural keys, refs and user
   assert.equal(source.title, 'Gallery');
 });
 
+test('supplied photo captions and updated material notes translate without product claims', () => {
+  const captions = [
+    'Pearl nude manicure', 'Classic red manicure', 'Pink French tips',
+    'Red manicure detail', 'Soft shimmer manicure', 'White French tips',
+  ];
+  const photoNotes = [
+    'Selected manicure work',
+    'Design preview · Reviews and salon photos pending · Form and chat are demonstrations',
+    'Five nail-work photos and portraits of Lillia, Olesia, and Nataliia are supplied. Salon and pedicure photos are still pending. The hero film is illustrative stock footage.',
+    'Stock footage · salon film coming soon',
+    'Nail-care close-up',
+    'From our portfolio',
+    'Six nail-work photos, three technician portraits, and a nail-care video are supplied. Salon and pedicure photos are still pending.',
+    'Nail-care videos',
+    'Manicure video 1',
+    'Manicure video 2',
+    'Six nail-work photos, three technician portraits, and two nail-care videos are supplied. Salon and pedicure photos are still pending.',
+  ];
+  for (const lang of ['uk', 'ru']) {
+    for (const text of [...captions, ...photoNotes]) assert.notEqual(i18n.translate(text, lang), text);
+    for (const text of captions) assert.doesNotMatch(i18n.translate(text, lang), /gel|гель|акрил/i);
+    assert.equal(i18n.translate('Lillia Bright', lang), 'Lillia Bright');
+    assert.equal(i18n.translate('Nataliia', lang), 'Nataliia');
+    const note = i18n.translate(photoNotes[2], lang);
+    for (const name of ['Lillia', 'Olesia', 'Nataliia']) assert.ok(note.includes(name));
+  }
+});
+
 test('all static website copy translates except intentional proper names and contact details', () => {
   const copy = readBrowserData('copy.js', 'AlmondCopy');
   const preserve = /^(?:ALMOND(?: Beauty Salon)?|Beauty Salon|Olesia Karpets|2629 Connecticut Ave NW, Suite 200|Washington, DC 20008|almondubs@gmail\.com|202-373-8695|WhatsApp|© 2026 ALMOND Beauty Salon|[\d$%·., –—]+)$/;
@@ -117,6 +145,31 @@ test('all confirmed package display fields translate without changing IDs or pri
         if (source[field]) assert.notEqual(result[field], source[field], `${lang} package ${source.id}: ${field}`);
       }
       source.items.forEach((text, item) => assert.notEqual(result.items[item], text));
+    });
+  }
+});
+
+test('all supplied portfolio captions translate while media paths and technician names stay exact', () => {
+  const media = readBrowserData('media.js', 'AlmondMedia');
+  for (const lang of ['uk', 'ru']) {
+    const translated = i18n.translateTree(media, lang);
+    media.photos.forEach((source, index) => {
+      const result = translated.photos[index];
+      assert.notEqual(result.caption, source.caption, `${lang} photo caption: ${source.id}`);
+      assert.equal(result.id, source.id);
+      assert.equal(result.src, source.src);
+      assert.equal(result.width, source.width);
+      assert.equal(result.height, source.height);
+    });
+    media.team.forEach((source, index) => {
+      assert.equal(translated.team[index].name, source.name);
+      assert.equal(translated.team[index].photo, source.photo);
+    });
+    media.videos.forEach((source, index) => {
+      const result = translated.videos[index];
+      assert.notEqual(result.caption, source.caption, `${lang} video caption: ${source.src}`);
+      assert.equal(result.src, source.src);
+      assert.equal(result.poster, source.poster);
     });
   }
 });

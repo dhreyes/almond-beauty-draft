@@ -3,28 +3,56 @@
   "assets": [
     {
       "files": [
-        "nail-care-preview.mp4",
-        "nail-care-poster.jpg"
-      ],
-      "description": "Illustrative stock nail-care footage for the review draft; not footage of ALMOND, its staff, or its work.",
-      "author": "Max Costa",
-      "source": "https://www.pexels.com/video/manicurist-working-on-nail-16117306/",
-      "download_source": "https://videos.pexels.com/video-files/16117306/16117306-hd_1920_1080_30fps.mp4",
-      "license": "Pexels License",
-      "license_url": "https://www.pexels.com/license/",
-      "license_notes": "Free use and editing permitted, including websites and promotion. Attribution optional. No endorsement implied.",
-      "edits": "First 12 seconds, resized to 960x540, H.264, audio omitted, fast-start MP4; poster frame at 1 second.",
-      "duration_seconds": 12,
-      "video_bytes": 845275
-    },
-    {
-      "files": [
         "almond-logo.png"
       ],
       "description": "Latest owner-approved almond-and-leaf ALMOND / BEAUTY SALON logo, supplied as an image on 2026-11-30.",
       "source": "Owner-provided original image.",
       "processing": "Copied unchanged. Website CSS crops surrounding blank space for display only.",
       "status": "Current approved website logo; supersedes the temporary screenshot-derived reproduction."
+    },
+    {
+      "batch": "owner-photos-2026-11-30",
+      "files": [
+        "photos/pearl-nude-manicure.jpg",
+        "photos/classic-red-manicure.jpg",
+        "photos/pink-french-tips.jpg",
+        "photos/red-manicure-detail.jpg",
+        "photos/soft-shimmer-manicure.jpg",
+        "photos/olesia-karpets.jpg",
+        "photos/lillia-bright.jpg",
+        "photos/nataliia.jpg",
+        "photos/white-french-tips.jpg"
+      ],
+      "description": "Six owner-supplied nail portfolio photos and three technician portraits for ALMOND Beauty Salon.",
+      "source": "Owner-supplied portfolio and portrait images, received 2026-11-30.",
+      "processing": "Standard JPEG encoding at quality 85; proportional downscaling only above 1600 pixels for nail images or 1000 pixels for portraits. No cropping, retouching, AI regeneration or upscaling.",
+      "technician_names": [
+        "Olesia Karpets",
+        "Lillia Bright",
+        "Nataliia"
+      ]
+    },
+    {
+      "files": [
+        "almond-nail-film.mp4",
+        "almond-nail-film-poster.jpg"
+      ],
+      "description": "Owner-supplied nail portfolio film for ALMOND Beauty Salon.",
+      "source": "Owner-supplied portfolio video, received 2026-11-30.",
+      "processing": "Full short video retained at original 544x960 resolution; H.264, muted, metadata removed, fast-start MP4. Static poster extracted from the video. No cropping, retouching, AI regeneration or upscaling.",
+      "duration_seconds": 5.933333,
+      "video_bytes": 707002
+    },
+    {
+      "files": [
+        "almond-nail-film-2.mp4",
+        "almond-nail-film-2-poster.jpg"
+      ],
+      "description": "Second owner-supplied nail portfolio film: blue manicure with pale pink accent nail and blue line-and-dot design.",
+      "source": "Owner-supplied portfolio video, received 2026-11-30.",
+      "processing": "Full 13.5-second clip retained in original displayed 576x1024 portrait orientation; H.264, muted, metadata removed, fast-start MP4. Static poster extracted from the video. No cropping, retouching, AI regeneration, scaling or upscaling.",
+      "duration_seconds": 13.5,
+      "video_bytes": 1407138
     }
   ]
 }

@@ -16,7 +16,7 @@ function design() {
     props = {};
     setState(update) { this.state = {...this.state, ...(typeof update === 'function' ? update(this.state) : update)}; }
   }});
-  for (const file of ['site-config.js', 'copy.js', 'i18n.js', 'icons.js', 'packages.js']) vm.runInContext(fs.readFileSync(path.join(base,file),'utf8'),context);
+  for (const file of ['site-config.js', 'copy.js', 'i18n.js', 'icons.js', 'packages.js', 'media.js']) vm.runInContext(fs.readFileSync(path.join(base,file),'utf8'),context);
   const source = fs.readFileSync(path.join(base,'index.html'),'utf8').match(/<script type="text\/x-dc"[^>]*>([\s\S]*?)<\/script>/)[1];
   const Component = vm.runInContext(`(${source})`,context);
   return {component: new Component(), window, document};
@@ -111,7 +111,7 @@ test('Fresha links stay hidden until configured and do not announce an unconfirm
   }
 });
 
-test('the illustrative video is silent and avoids autoplay for reduced motion', () => {
+test('the owner-supplied video is silent and avoids autoplay for reduced motion', () => {
   const {component} = design();
   component.reduce = true;
   const values = component.renderVals();
@@ -120,4 +120,29 @@ test('the illustrative video is silent and avoids autoplay for reduced motion', 
   assert.equal(values.heroMedia.props.muted, true);
   assert.equal(values.heroMedia.props.playsInline, true);
   assert.equal(values.videoToggleLabel, 'Play video');
+  assert.equal(values.heroMedia.props.src, './assets/almond-nail-film.mp4');
+});
+
+test('portfolio filters retain all supplied manicure work and avoid using it as pedicure photos', () => {
+  const {component} = design();
+  for (const lang of ['en', 'uk', 'ru']) {
+    component.changeLanguage(lang);
+    component.state.gal = 'All';
+    let values = component.renderVals();
+    assert.equal(values.galleryItems.length, 6);
+    assert.equal(values.homeGallery.length, 6);
+    assert.equal(values.portfolioVideos.length, 2);
+    assert.ok(values.team.every(person=>person.photo && fs.existsSync(path.join(__dirname,'..',person.photo))));
+    for (const item of values.galleryItems) assert.ok(fs.existsSync(path.join(__dirname,'..',item.src)));
+    component.state.gal = 'Manicure';
+    assert.equal(component.renderVals().galleryItems.length, 6);
+    component.state.gal = 'Design';
+    values = component.renderVals();
+    assert.equal(values.galleryItems.length, 4);
+    assert.ok(values.galleryItems.some(photo=>photo.id === 'white-french'));
+    values.svcTabs[1].onClick();
+    values = component.renderVals();
+    assert.ok(values.svcFrames.every(frame=>frame.isPlaceholder && !frame.src));
+    assert.equal(values.visibleCats.find(category=>category.id === 'Pedicures').hasPhoto, false);
+  }
 });

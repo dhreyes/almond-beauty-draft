@@ -46,12 +46,30 @@ dt .almond-icon { color: var(--almond-gold); margin-right: 8px; }
 .almond-mobile-actions { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr) minmax(0, 1.4fr) !important; }
 .almond-mobile-actions a { gap: 6px; font-size: 13px !important; line-height: 1.2; }
 
+.almond-photo-link { display: block; position: absolute; inset: 0; }
+.almond-cover-photo { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.almond-team-portrait { display: block; width: 100%; height: auto; aspect-ratio: 4 / 5; object-fit: cover; }
+.almond-service-photo { position: relative; aspect-ratio: 4 / 3; overflow: hidden; margin-top: 8px; background: #ECE6DA; }
+.almond-photo-pending { display: flex; align-items: flex-end; padding: 14px; background-image: repeating-linear-gradient(135deg,rgba(105,128,139,.06) 0 1px,transparent 1px 12px); }
+.almond-photo-pending span { padding: 5px 9px; background: var(--almond-ivory); color: var(--almond-ink); font-size: 12px; }
+.almond-gallery-grid { max-width: 1200px; margin: 0 auto; columns: 3 260px; column-gap: 20px; }
+.almond-gallery-grid figure { break-inside: avoid; margin: 0 0 24px !important; }
+.almond-gallery-grid a { display: block; }
+.almond-gallery-image { display: block; width: 100%; height: auto; border-radius: 8px; }
+.almond-portfolio-videos { max-width: 1200px; margin: 56px auto 0; }
+.almond-portfolio-videos h2 { font-family: 'Cormorant Garamond', Georgia, serif; font-size: 38px; font-weight: 500; margin: 0 0 24px; }
+.almond-portfolio-video-grid { display: grid; grid-template-columns: repeat(auto-fit,minmax(min(100%,280px),1fr)); gap: 24px; }
+.almond-portfolio-video-grid figure { margin: 0; }
+.almond-portfolio-video-grid figcaption { font-size: 14px; margin-top: 12px; }
+.almond-portfolio-video { display: block; width: 100%; height: 520px; max-height: 65vh; background: #E9E4D9; object-fit: contain; border-radius: 8px; }
+
 .almond-home-logo { width: 172px; height: 112px; overflow: hidden; position: relative; }
 .almond-logo { display: block; width: 234px; height: 156px; max-width: none; position: absolute; left: -31px; top: -22px; }
 .almond-footer-logo { display: block; width: 200px; height: 134px; object-fit: cover; border-radius: 10px; }
 .almond-header-row { padding-top: 6px !important; padding-bottom: 6px !important; }
-.almond-hero-film { min-height: clamp(400px, 50cqw, 760px); position: relative; overflow: hidden; background: var(--almond-blue); }
-.almond-hero-video { display: block; position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.almond-hero-film { min-width: 0; width: 100%; min-height: clamp(400px, 50cqw, 760px); position: relative; overflow: hidden; background: var(--almond-blue); }
+.almond-film-backdrop { position: absolute; inset: -24px; background: url('./assets/almond-nail-film-poster.jpg') center / cover; filter: blur(20px); opacity: .4; }
+.almond-hero-video { display: block; position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; }
 .almond-film-caption { position: absolute; left: 20px; bottom: 84px; right: 20px; display: flex; align-items: flex-start; flex-direction: column; gap: 6px; pointer-events: none; }
 .almond-film-caption span, .almond-film-caption small { color: var(--almond-ink); background: rgba(245,243,234,.96); padding: 6px 10px; font-size: 12px; line-height: 1.4; }
 .almond-film-caption span { font-weight: 700; }
@@ -62,9 +80,9 @@ dt .almond-icon { color: var(--almond-gold); margin-right: 8px; }
 }
 
 @container (max-width: 719px) {
-  .almond-hero-film { grid-row: 1; min-height: 240px; aspect-ratio: 16 / 10; }
+  .almond-hero-film { grid-row: 1; height: 320px; min-height: 0; aspect-ratio: auto; }
   .almond-hero-copy { padding: 36px 20px 44px !important; }
-  .almond-film-caption { left: 16px; right: 16px; bottom: 76px; }
+  .almond-film-caption { left: 16px; right: 16px; top: 16px; bottom: auto; }
   .almond-film-caption span, .almond-film-caption small { font-size: 11px; }
   .almond-video-toggle { left: 16px; bottom: 16px; }
 }
