@@ -53,6 +53,23 @@
       "processing": "Full 13.5-second clip retained in original displayed 576x1024 portrait orientation; H.264, muted, metadata removed, fast-start MP4. Static poster extracted from the video. No cropping, retouching, AI regeneration, scaling or upscaling.",
       "duration_seconds": 13.5,
       "video_bytes": 1407138
+    },
+    {
+      "files": [
+        "almond-home-loop.mp4"
+      ],
+      "description": "Continuous homepage loop containing both owner-supplied nail portfolio videos in order.",
+      "source_files": [
+        "almond-nail-film.mp4",
+        "almond-nail-film-2.mp4"
+      ],
+      "processing": "Both full clips concatenated, muted H.264, 30fps, fast-start MP4. First clip retained at 544x960. Second proportionally reduced to 540x960 and centered in a 544x960 frame with 2px cream side padding; no cropping or upscaling.",
+      "duration_seconds": 19.466667,
+      "dimensions": [
+        544,
+        960
+      ],
+      "video_bytes": 1884943
     }
   ]
 }

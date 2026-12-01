@@ -120,7 +120,8 @@ test('the owner-supplied video is silent and avoids autoplay for reduced motion'
   assert.equal(values.heroMedia.props.muted, true);
   assert.equal(values.heroMedia.props.playsInline, true);
   assert.equal(values.videoToggleLabel, 'Play video');
-  assert.equal(values.heroMedia.props.src, './assets/almond-nail-film.mp4');
+  assert.equal(values.heroMedia.props.src, './assets/almond-home-loop.mp4');
+  assert.equal(values.heroMedia.props.loop, true);
 });
 
 test('portfolio filters retain all supplied manicure work and avoid using it as pedicure photos', () => {
