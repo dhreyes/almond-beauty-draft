@@ -2,7 +2,10 @@
   "reviewed_date": "2026-11-30",
   "assets": [
     {
-      "files": ["nail-care-preview.mp4", "nail-care-poster.jpg"],
+      "files": [
+        "nail-care-preview.mp4",
+        "nail-care-poster.jpg"
+      ],
       "description": "Illustrative stock nail-care footage for the review draft; not footage of ALMOND, its staff, or its work.",
       "author": "Max Costa",
       "source": "https://www.pexels.com/video/manicurist-working-on-nail-16117306/",
@@ -15,11 +18,13 @@
       "video_bytes": 845275
     },
     {
-      "files": ["almond-logo-preview.png"],
-      "description": "Draft reproduction of the latest owner-approved almond-and-leaf ALMOND / BEAUTY SALON logo from the supplied screenshot.",
-      "source": "Owner-supplied WhatsApp screenshot, latest logo selection, received 2026-11-30.",
-      "processing": "Built-in imagegen isolated and reproduced the approved logo on a cream background, with muted blue artwork. Screenshot UI and personal details excluded.",
-      "status": "Draft asset; replace with the owner's original approved logo artwork for exact geometry, typography, and brand colors before production."
+      "files": [
+        "almond-logo.png"
+      ],
+      "description": "Latest owner-approved almond-and-leaf ALMOND / BEAUTY SALON logo, supplied as an image on 2026-11-30.",
+      "source": "Owner-provided original image.",
+      "processing": "Copied unchanged. Website CSS crops surrounding blank space for display only.",
+      "status": "Current approved website logo; supersedes the temporary screenshot-derived reproduction."
     }
   ]
 }
