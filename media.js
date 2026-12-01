@@ -14,7 +14,7 @@ window.AlmondMedia = {
     {name:'Nataliia',width:841,height:1000,photo:'./assets/photos/nataliia.jpg',position:'50% 30%'},
   ],
   videos: [
-    {src:'./assets/almond-nail-film.mp4',poster:'./assets/almond-nail-film-poster.jpg',caption:'Manicure video 1'},
-    {src:'./assets/almond-nail-film-2.mp4',poster:'./assets/almond-nail-film-2-poster.jpg',caption:'Manicure video 2'},
+    {src:'./assets/almond-nail-film-2.mp4',poster:'./assets/almond-nail-film-2-poster.jpg',caption:'Manicure video 1'},
+    {src:'./assets/almond-nail-film.mp4',poster:'./assets/almond-nail-film-poster.jpg',caption:'Manicure video 2'},
   ],
 };

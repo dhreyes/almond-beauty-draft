@@ -56,20 +56,20 @@
     },
     {
       "files": [
-        "almond-home-loop.mp4"
+        "almond-home-loop-blue-first.mp4"
       ],
-      "description": "Continuous homepage loop containing both owner-supplied nail portfolio videos in order.",
+      "description": "Continuous homepage loop containing both owner-supplied nail portfolio videos, blue/accent manicure first, then rose manicure.",
       "source_files": [
-        "almond-nail-film.mp4",
-        "almond-nail-film-2.mp4"
+        "almond-nail-film-2.mp4",
+        "almond-nail-film.mp4"
       ],
-      "processing": "Both full clips concatenated, muted H.264, 30fps, fast-start MP4. First clip retained at 544x960. Second proportionally reduced to 540x960 and centered in a 544x960 frame with 2px cream side padding; no cropping or upscaling.",
-      "duration_seconds": 19.466667,
+      "processing": "Both full clips concatenated in owner-selected order, muted H.264, 30fps, fast-start MP4. Blue clip proportionally reduced to 540x960 and centered in a 544x960 frame with 2px cream side padding; rose clip retained at 544x960. No cropping or upscaling.",
+      "duration_seconds": 19.433333,
       "dimensions": [
         544,
         960
       ],
-      "video_bytes": 1884943
+      "video_bytes": 1878192
     }
   ]
 }

@@ -126,7 +126,7 @@
         </div>
       </div>
       <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,400px),1fr));gap:clamp(28px,4cqw,64px);align-items:start">
-        <div style="position:relative;aspect-ratio:4/5;overflow:hidden;background:#E9E4D9">
+        <div class="almond-service-carousel" style="position:relative;aspect-ratio:1/1;overflow:hidden;background:#F5F3EA">
           <sc-for list="{{ svcFrames }}" as="fr" hint-placeholder-count="1">
             <div style="position:absolute;inset:0;opacity:{{ fr.opacity }};transition:opacity 1s ease">
               <sc-if value="{{ fr.hasPhoto }}"><img class="almond-cover-photo" src="{{ fr.src }}" alt="{{ fr.alt }}" loading="lazy" decoding="async"></sc-if>
@@ -226,7 +226,7 @@
     </div>
     <div ref="{{ galRef }}" style="display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding:0 clamp(20px,5cqw,64px);padding:0 clamp(20px,5cqw,64px) 8px;scrollbar-width:none;scroll-behavior:smooth">
       <sc-for list="{{ homeGallery }}" as="g" hint-placeholder-count="6">
-        <figure style="margin:0;flex:none;height:clamp(300px,34cqw,460px);aspect-ratio:4/5;scroll-snap-align:start;position:relative;overflow:hidden;background:#E9E4D9">
+        <figure class="almond-home-photo" style="margin:0;flex:none;width:clamp(260px,30cqw,380px);max-width:calc(100cqw - 40px);aspect-ratio:1/1;scroll-snap-align:start;position:relative;overflow:hidden;background:#F5F3EA">
           <a class="almond-photo-link" href="{{ g.src }}" target="_blank" rel="noopener" aria-label="{{ g.caption }}"><img class="almond-cover-photo" src="{{ g.src }}" alt="{{ g.caption }}" width="{{ g.width }}" height="{{ g.height }}" loading="lazy" decoding="async"></a>
           <figcaption style="position:absolute;left:14px;bottom:14px;right:14px;pointer-events:none"><span style="font-family:ui-monospace,Menlo,monospace;font-size:11px;letter-spacing:.06em;color:#44545D;background:rgba(245,243,234,.88);padding:5px 9px;text-transform:uppercase">{{ g.caption }}</span></figcaption>
         </figure>
@@ -787,7 +787,7 @@ class Component extends DCLogic {
       directionsUrl:'https://www.google.com/maps/dir/?api=1&destination='+encodeURIComponent(window.AlmondSite.address),
       mapUrl:'https://maps.google.com/maps?q='+encodeURIComponent(window.AlmondSite.address)+'&t=m&z=16&output=embed&hl='+s.lang,
       marquee:E('div',{'aria-hidden':true,style:{overflow:'hidden',borderBottom:'1px solid #ECE8DF',padding:'22px 0',background:'#F5F3EA'}},E('div',{style:{display:'flex',alignItems:'center',gap:40,paddingRight:40,width:'max-content',animation:'almondMarquee 40s linear infinite'}},...run('a'),...run('b'))),
-      heroMedia:E('video',{ref:this.videoRef,className:'almond-hero-video',src:'./assets/almond-home-loop.mp4',poster:'./assets/almond-nail-film-poster.jpg',autoPlay:!this.reduce && !s.videoPaused,muted:true,loop:true,playsInline:true,preload:'metadata','aria-label':window.AlmondI18n.translate('Nail-care close-up',s.lang),onPlay:()=>this.setState({videoPlaying:true}),onPause:()=>this.setState({videoPlaying:false})}),
+      heroMedia:E('video',{ref:this.videoRef,className:'almond-hero-video',src:'./assets/almond-home-loop-blue-first.mp4',poster:'./assets/almond-nail-film-2-poster.jpg',autoPlay:!this.reduce && !s.videoPaused,muted:true,loop:true,playsInline:true,preload:'metadata','aria-label':window.AlmondI18n.translate('Nail-care close-up',s.lang),onPlay:()=>this.setState({videoPlaying:true}),onPause:()=>this.setState({videoPlaying:false})}),
       videoToggleLabel:s.videoPlaying?'Pause video':'Play video',
       videoToggleIcon:E('span',{'aria-hidden':true},s.videoPlaying?'Ⅱ':'▶'),
       toggleVideo:()=>{const video=this.videoRef.current;if(!video)return;if(video.paused){this.setState({videoPaused:false});const play=video.play();if(play && play.catch)play.catch(()=>this.setState({videoPlaying:false}));}else{video.pause();this.setState({videoPaused:true});}},
