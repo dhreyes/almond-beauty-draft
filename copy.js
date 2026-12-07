@@ -156,7 +156,7 @@ window.AlmondCopy = {
   "k154": "Package prices follow the current cards. Discounts are not advertised.",
   "k155": "System",
   "k156": "Type: Cormorant Garamond (display) + Manrope (text); both include Cyrillic for UA/RU.",
-  "k157": "Color: Swiss Coffee, Artifact blue, and champagne gold.",
+  "k157": "Color: ivory, deep blue, and warm gold from the ALMOND logo.",
   "k158": "Logo: almond and leaf design from the latest owner reference.",
   "k159": "Mobile: sticky bottom bar with Call, Text, and the primary action; tap targets 44px or larger.",
   "k160": "Private-room manicures and pedicures in Woodley Park, Washington, DC. Opening soon.",

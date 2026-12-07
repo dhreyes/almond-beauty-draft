@@ -6,12 +6,12 @@
 <title>ALMOND Beauty Salon — Design Preview</title>
 <meta name="description" content="Review draft for ALMOND Beauty Salon: private-room manicures and pedicures in Woodley Park, Washington, DC. Opening soon.">
 <meta name="robots" content="noindex, nofollow, noarchive">
-<meta name="theme-color" content="#69808B">
-<link rel="icon" href="./favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="./preview.css?v=gold-logo-20261206">
+<meta name="theme-color" content="#406375">
+<link rel="icon" href="./favicon.svg?v=logo-theme-20261206" type="image/svg+xml">
+<link rel="stylesheet" href="./preview.css?v=logo-theme-20261206">
 <script src="./site-config.js"></script>
-<script src="./copy.js"></script>
-<script src="./i18n.js"></script>
+<script src="./copy.js?v=logo-theme-20261206"></script>
+<script src="./i18n.js?v=logo-theme-20261206"></script>
 <script src="./icons.js"></script>
 <script src="./packages.js"></script>
 <script src="./media.js"></script>
@@ -23,17 +23,17 @@
 <helmet>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
-<style>body{margin:0;background:#F5F3EA;color:#405966;font-family:Manrope,system-ui,sans-serif;-webkit-font-smoothing:antialiased}*{box-sizing:border-box}button,input,textarea,select{font-family:inherit}a{color:#405966}a:hover{color:#526B77}@keyframes almondMarquee{from{transform:translateX(0)}to{transform:translateX(-50%)}}@keyframes almondFloat{0%,100%{transform:translateY(0) rotate(-28deg)}50%{transform:translateY(-16px) rotate(-22deg)}}@keyframes almondProgress{from{width:0}to{width:100%}}@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important;animation:none!important}}</style>
+<style>body{margin:0;background:var(--almond-ivory);color:var(--almond-ink);font-family:Manrope,system-ui,sans-serif;-webkit-font-smoothing:antialiased}*{box-sizing:border-box}button,input,textarea,select{font-family:inherit}a{color:var(--almond-ink)}a:hover{color:var(--almond-blue-hover)}@keyframes almondMarquee{from{transform:translateX(0)}to{transform:translateX(-50%)}}@keyframes almondFloat{0%,100%{transform:translateY(0) rotate(-28deg)}50%{transform:translateY(-16px) rotate(-22deg)}}@keyframes almondProgress{from{width:0}to{width:100%}}@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important;animation:none!important}}</style>
 </helmet>
 <div style="background:{{ outerBg }};min-height:100vh">
-<div ref="{{ rootRef }}" style="max-width:{{ frameMax }};margin:0 auto;background:#F5F3EA;container-type:inline-size;position:relative">
+<div ref="{{ rootRef }}" style="max-width:{{ frameMax }};margin:0 auto;background:var(--almond-ivory);container-type:inline-size;position:relative">
 
-<div role="note" style="background:#F1EADF;color:#44545D;padding:9px 20px;text-align:center;font-size:12px;line-height:1.5;border-bottom:1px solid #E6DCC4">{{ copy.k001 }}</div>
+<div role="note" style="background:var(--almond-surface);color:var(--almond-ink);padding:9px 20px;text-align:center;font-size:12px;line-height:1.5;border-bottom:1px solid var(--almond-border)">{{ copy.k001 }}</div>
 
-<div style="background:#69808B;color:#031017;padding:10px 20px;display:flex;align-items:center;justify-content:center;gap:14px;text-align:center;font-size:13px;line-height:1.5;letter-spacing:.02em;border-bottom:1px solid #B79A63"><span aria-hidden="true" style="width:6px;height:6px;background:#B79A63;transform:rotate(45deg);flex:none"></span><span>{{ promo }}</span><span aria-hidden="true" style="width:6px;height:6px;background:#B79A63;transform:rotate(45deg);flex:none"></span></div>
+<div style="background:var(--almond-blue);color:var(--almond-on-blue);padding:10px 20px;display:flex;align-items:center;justify-content:center;gap:14px;text-align:center;font-size:13px;line-height:1.5;letter-spacing:.02em;border-bottom:1px solid var(--almond-gold)"><span aria-hidden="true" style="width:6px;height:6px;background:var(--almond-gold);transform:rotate(45deg);flex:none"></span><span>{{ promo }}</span><span aria-hidden="true" style="width:6px;height:6px;background:var(--almond-gold);transform:rotate(45deg);flex:none"></span></div>
 
-<header style="position:sticky;top:0;z-index:20;background:rgba(245,243,234,.97);border-bottom:1px solid #E6DCC4">
-  <div ref="{{ progRef }}" aria-hidden="true" style="position:absolute;left:0;bottom:-1px;height:2px;width:0;background:linear-gradient(90deg,#B79A63,#D6C29F);pointer-events:none"></div>
+<header style="position:sticky;top:0;z-index:20;background:rgba(var(--almond-ivory-rgb),.97);border-bottom:1px solid var(--almond-border)">
+  <div ref="{{ progRef }}" aria-hidden="true" style="position:absolute;left:0;bottom:-1px;height:2px;width:0;background:linear-gradient(90deg,var(--almond-gold),var(--almond-gold-light));pointer-events:none"></div>
   <div class="almond-header-row" style="max-width:1320px;margin:0 auto;padding:14px clamp(16px,4cqw,48px);display:flex;align-items:center;justify-content:space-between;gap:24px">
     <button class="almond-home-logo" onClick="{{ goHome }}" aria-label="{{ copy.k002 }}" style="background:none;border:none;padding:0;cursor:pointer;flex:none">
       <img class="almond-logo" src="./assets/almond-logo-gold-transparent.png" alt="ALMOND Beauty Salon" width="1536" height="1024">
@@ -51,32 +51,32 @@
           </sc-for>
         </div>
         <div style="display:flex;align-items:center;gap:14px">
-          <sc-if value="{{ preOpening }}" hint-placeholder-val="{{ true }}"><span style="font-size:12px;color:#52636D;text-align:right;line-height:1.35;max-width:96px">{{ ctaNote }}</span></sc-if>
-          <button onClick="{{ primaryAction }}" style="display:inline-flex;align-items:center;justify-content:center;height:48px;padding:0 26px;background:#69808B;color:#031017;border:none;border-radius:2px;font-size:14px;font-weight:600;letter-spacing:.04em;cursor:pointer;transition:background .2s,box-shadow .3s" style-hover="background:#7D929C;box-shadow:inset 0 0 0 1px #B79A63,0 12px 26px -14px rgba(183,154,99,.9)">{{ ctaLabel }}</button>
+          <sc-if value="{{ preOpening }}" hint-placeholder-val="{{ true }}"><span style="font-size:12px;color:var(--almond-muted);text-align:right;line-height:1.35;max-width:96px">{{ ctaNote }}</span></sc-if>
+          <button onClick="{{ primaryAction }}" style="display:inline-flex;align-items:center;justify-content:center;height:48px;padding:0 26px;background:var(--almond-blue);color:var(--almond-on-blue);border:none;border-radius:2px;font-size:14px;font-weight:600;letter-spacing:.04em;cursor:pointer;transition:background .2s,box-shadow .3s" style-hover="background:var(--almond-blue-hover);box-shadow:inset 0 0 0 1px var(--almond-gold),0 12px 26px -14px rgba(var(--almond-gold-rgb),.9)">{{ ctaLabel }}</button>
         </div>
       </div>
     </sc-if>
     <sc-if value="{{ isCompact }}" hint-placeholder-val="{{ false }}">
       <div class="almond-header-actions" style="display:flex;align-items:center;gap:8px">
-        <button class="almond-header-cta" onClick="{{ primaryAction }}" style="height:44px;padding:0 18px;background:#69808B;color:#031017;border:none;border-radius:2px;font-size:14px;font-weight:600;cursor:pointer">{{ ctaLabel }}</button>
-        <button class="almond-menu-toggle" onClick="{{ toggleMenu }}" aria-label="{{ menuLabel }}" style="height:44px;min-width:64px;padding:0 12px;background:#F5F3EA;color:#405966;border:1px solid #D9D4C8;border-radius:2px;font-size:14px;font-weight:600;cursor:pointer">{{ menuLabel }}</button>
+        <button class="almond-header-cta" onClick="{{ primaryAction }}" style="height:44px;padding:0 18px;background:var(--almond-blue);color:var(--almond-on-blue);border:none;border-radius:2px;font-size:14px;font-weight:600;cursor:pointer">{{ ctaLabel }}</button>
+        <button class="almond-menu-toggle" onClick="{{ toggleMenu }}" aria-label="{{ menuLabel }}" style="height:44px;min-width:64px;padding:0 12px;background:var(--almond-ivory);color:var(--almond-ink);border:1px solid var(--almond-border);border-radius:2px;font-size:14px;font-weight:600;cursor:pointer">{{ menuLabel }}</button>
       </div>
     </sc-if>
   </div>
   <sc-if value="{{ showMobileMenu }}" hint-placeholder-val="{{ false }}">
-    <div style="border-top:1px solid #ECE8DF;padding:8px clamp(16px,4cqw,48px) 28px;background:#F5F3EA;max-height:calc(100vh - 120px);overflow:auto">
+    <div style="border-top:1px solid var(--almond-border-soft);padding:8px clamp(16px,4cqw,48px) 28px;background:var(--almond-ivory);max-height:calc(100vh - 120px);overflow:auto">
       <sc-for list="{{ navItems }}" as="n" hint-placeholder-count="5">
-        <button onClick="{{ n.onClick }}" style="display:flex;width:100%;align-items:center;min-height:58px;background:none;border:none;border-bottom:1px solid #F0ECE4;cursor:pointer;text-align:left;font-family:'Cormorant Garamond',Georgia,serif;font-size:26px;font-weight:500;color:{{ n.color }}">{{ n.label }}</button>
+        <button onClick="{{ n.onClick }}" style="display:flex;width:100%;align-items:center;min-height:58px;background:none;border:none;border-bottom:1px solid var(--almond-border-soft);cursor:pointer;text-align:left;font-family:'Cormorant Garamond',Georgia,serif;font-size:26px;font-weight:500;color:{{ n.color }}">{{ n.label }}</button>
       </sc-for>
-      <div style="margin-top:24px;font-size:12px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:#52636D">{{ icons.globe }} {{ copy.k005 }}</div>
+      <div style="margin-top:24px;font-size:12px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--almond-muted)">{{ icons.globe }} {{ copy.k005 }}</div>
       <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:10px">
         <sc-for list="{{ langs }}" as="l" hint-placeholder-count="3">
-          <button onClick="{{ l.onClick }}" style="height:48px;border:1px solid #D9D4C8;border-radius:2px;background:{{ l.bg }};color:{{ l.fg }};font-size:14px;font-weight:600;cursor:pointer">{{ l.name }}</button>
+          <button onClick="{{ l.onClick }}" style="height:48px;border:1px solid var(--almond-border);border-radius:2px;background:{{ l.bg }};color:{{ l.fg }};font-size:14px;font-weight:600;cursor:pointer">{{ l.name }}</button>
         </sc-for>
       </div>
       <div style="display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:20px">
-        <a href="tel:+12023738695" style="height:48px;display:flex;align-items:center;justify-content:center;border:1px solid #69808B;color:#405966;text-decoration:none;font-size:14px;font-weight:600" class="almond-link-with-icon">{{ icons.phone }}{{ copy.k006 }}</a>
-        <a href="sms:+12023738695" style="height:48px;display:flex;align-items:center;justify-content:center;border:1px solid #69808B;color:#405966;text-decoration:none;font-size:14px;font-weight:600" class="almond-link-with-icon">{{ icons.message }}{{ copy.k007 }}</a>
+        <a href="tel:+12023738695" style="height:48px;display:flex;align-items:center;justify-content:center;border:1px solid var(--almond-blue);color:var(--almond-ink);text-decoration:none;font-size:14px;font-weight:600" class="almond-link-with-icon">{{ icons.phone }}{{ copy.k006 }}</a>
+        <a href="sms:+12023738695" style="height:48px;display:flex;align-items:center;justify-content:center;border:1px solid var(--almond-blue);color:var(--almond-ink);text-decoration:none;font-size:14px;font-weight:600" class="almond-link-with-icon">{{ icons.message }}{{ copy.k007 }}</a>
       </div>
     </div>
   </sc-if>
@@ -84,16 +84,16 @@
 
 <main>
 <sc-if value="{{ isHome }}" hint-placeholder-val="{{ true }}">
-  <section class="almond-home-hero" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,440px),1fr));background:#F1EADF">
+  <section class="almond-home-hero" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,440px),1fr));background:var(--almond-surface)">
     <div class="almond-hero-copy" style="padding:clamp(52px,8cqw,112px) clamp(20px,5cqw,72px);display:flex;flex-direction:column;justify-content:center;gap:28px">
-      <div style="display:flex;align-items:center;gap:12px;font-size:12px;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:#405966"><span style="width:28px;height:1px;background:#B79A63;flex:none"></span>{{ eyebrow }}</div>
+      <div style="display:flex;align-items:center;gap:12px;font-size:12px;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:var(--almond-ink)"><span style="width:28px;height:1px;background:var(--almond-gold);flex:none"></span>{{ eyebrow }}</div>
       <h1 style="font-family:'Cormorant Garamond',Georgia,serif;font-weight:500;font-size:clamp(46px,6.2cqw,88px);line-height:1.02;letter-spacing:-.01em;margin:0;max-width:13ch;text-wrap:balance">{{ h1 }}</h1>
-      <p style="font-size:clamp(17px,1.4cqw,19px);line-height:1.65;color:#44545D;margin:0;max-width:32em;text-wrap:pretty">{{ sub }}</p>
+      <p style="font-size:clamp(17px,1.4cqw,19px);line-height:1.65;color:var(--almond-ink);margin:0;max-width:32em;text-wrap:pretty">{{ sub }}</p>
       <div style="display:flex;flex-wrap:wrap;gap:12px">
-        <button onClick="{{ primaryAction }}" style="display:inline-flex;align-items:center;justify-content:center;height:54px;padding:0 30px;background:#69808B;color:#031017;border:none;border-radius:2px;font-size:15px;font-weight:600;letter-spacing:.03em;cursor:pointer;transition:background .2s,box-shadow .3s" style-hover="background:#7D929C;box-shadow:inset 0 0 0 1px #B79A63,0 12px 26px -14px rgba(183,154,99,.9)">{{ ctaLabel }}</button>
-        <button onClick="{{ goServices }}" style="display:inline-flex;align-items:center;justify-content:center;height:54px;padding:0 30px;background:transparent;color:#405966;border:1px solid #69808B;border-radius:2px;font-size:15px;font-weight:600;letter-spacing:.03em;cursor:pointer;transition:background .2s,box-shadow .3s" style-hover="background:#F5F3EA">{{ explore }}</button>
+        <button onClick="{{ primaryAction }}" style="display:inline-flex;align-items:center;justify-content:center;height:54px;padding:0 30px;background:var(--almond-blue);color:var(--almond-on-blue);border:none;border-radius:2px;font-size:15px;font-weight:600;letter-spacing:.03em;cursor:pointer;transition:background .2s,box-shadow .3s" style-hover="background:var(--almond-blue-hover);box-shadow:inset 0 0 0 1px var(--almond-gold),0 12px 26px -14px rgba(var(--almond-gold-rgb),.9)">{{ ctaLabel }}</button>
+        <button onClick="{{ goServices }}" style="display:inline-flex;align-items:center;justify-content:center;height:54px;padding:0 30px;background:transparent;color:var(--almond-ink);border:1px solid var(--almond-blue);border-radius:2px;font-size:15px;font-weight:600;letter-spacing:.03em;cursor:pointer;transition:background .2s,box-shadow .3s" style-hover="background:var(--almond-ivory)">{{ explore }}</button>
       </div>
-      <sc-if value="{{ preOpening }}" hint-placeholder-val="{{ true }}"><p style="font-size:14px;line-height:1.5;color:#52636D;margin:0">{{ copy.k008 }}</p></sc-if>
+      <sc-if value="{{ preOpening }}" hint-placeholder-val="{{ true }}"><p style="font-size:14px;line-height:1.5;color:var(--almond-muted);margin:0">{{ copy.k008 }}</p></sc-if>
     </div>
     <div class="almond-hero-film">
       <div class="almond-film-backdrop" aria-hidden="true"></div>
@@ -104,11 +104,11 @@
   </section>
 
   {{ marquee }}
-  <section style="border-bottom:1px solid #ECE8DF;padding:0 clamp(20px,5cqw,64px)">
+  <section style="border-bottom:1px solid var(--almond-border-soft);padding:0 clamp(20px,5cqw,64px)">
     <div data-reveal="1" style="max-width:1200px;margin:0 auto;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr))">
-      <div style="display:flex;align-items:center;gap:14px;padding:24px 0;font-size:15px;font-weight:600"><span style="width:7px;height:7px;background:#B79A63;transform:rotate(45deg);flex:none"></span>{{ copy.k009 }}</div>
-      <div style="display:flex;align-items:center;gap:14px;padding:24px 0;font-size:15px;font-weight:600"><span style="width:7px;height:7px;background:#B79A63;transform:rotate(45deg);flex:none"></span>{{ copy.k010 }}</div>
-      <div style="display:flex;align-items:center;gap:14px;padding:24px 0;font-size:15px;font-weight:600"><span style="width:7px;height:7px;background:#B79A63;transform:rotate(45deg);flex:none"></span>{{ copy.k011 }}</div>
+      <div style="display:flex;align-items:center;gap:14px;padding:24px 0;font-size:15px;font-weight:600"><span style="width:7px;height:7px;background:var(--almond-gold);transform:rotate(45deg);flex:none"></span>{{ copy.k009 }}</div>
+      <div style="display:flex;align-items:center;gap:14px;padding:24px 0;font-size:15px;font-weight:600"><span style="width:7px;height:7px;background:var(--almond-gold);transform:rotate(45deg);flex:none"></span>{{ copy.k010 }}</div>
+      <div style="display:flex;align-items:center;gap:14px;padding:24px 0;font-size:15px;font-weight:600"><span style="width:7px;height:7px;background:var(--almond-gold);transform:rotate(45deg);flex:none"></span>{{ copy.k011 }}</div>
     </div>
   </section>
 
@@ -116,10 +116,10 @@
     <div data-reveal="1" style="max-width:1200px;margin:0 auto">
       <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:24px 40px;margin-bottom:40px">
         <div style="display:flex;flex-direction:column;gap:18px;max-width:640px">
-          <div style="display:flex;align-items:center;gap:12px;font-size:12px;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:#405966"><span style="width:28px;height:1px;background:#B79A63"></span>{{ copy.k012 }}</div>
+          <div style="display:flex;align-items:center;gap:12px;font-size:12px;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:var(--almond-ink)"><span style="width:28px;height:1px;background:var(--almond-gold)"></span>{{ copy.k012 }}</div>
           <h2 style="font-family:'Cormorant Garamond',Georgia,serif;font-weight:500;font-size:clamp(36px,4.4cqw,58px);line-height:1.06;margin:0;text-wrap:balance">{{ copy.k013 }}</h2>
         </div>
-        <div role="tablist" style="display:flex;gap:clamp(16px,2.4cqw,32px);border-bottom:1px solid #E6E2D8">
+        <div role="tablist" style="display:flex;gap:clamp(16px,2.4cqw,32px);border-bottom:1px solid var(--almond-border-soft)">
           <sc-for list="{{ svcTabs }}" as="tb" hint-placeholder-count="3">
             <button role="tab" onClick="{{ tb.onClick }}" style="background:none;border:none;border-bottom:2px solid {{ tb.line }};margin-bottom:-1px;padding:12px 0;font-size:15px;font-weight:700;letter-spacing:.04em;color:{{ tb.color }};cursor:pointer;transition:color .3s,border-color .3s">{{ tb.label }}</button>
           </sc-for>
@@ -146,29 +146,29 @@
         </div>
         <div style="display:flex;flex-direction:column">
           <sc-for list="{{ svcList }}" as="it" hint-placeholder-count="5">
-            <button onClick="{{ it.onClick }}" style="display:grid;grid-template-columns:minmax(0,1fr) auto;gap:6px 20px;align-items:baseline;text-align:left;width:100%;padding:20px {{ it.pad }};border:none;border-top:1px solid #E6E2D8;background:{{ it.bg }};cursor:pointer;color:#405966;transition:background .35s ease,padding .35s ease" style-hover="background:#F1EADF">
-              <span style="display:flex;align-items:center;gap:12px;font-size:17px;font-weight:600;line-height:1.4"><sc-if value="{{ it.active }}" hint-placeholder-val="{{ false }}"><span style="width:7px;height:7px;background:#B79A63;transform:rotate(45deg);flex:none"></span></sc-if>{{ it.name }}</span>
-              <span style="display:flex;align-items:baseline;gap:6px;white-space:nowrap"><sc-if value="{{ it.from }}" hint-placeholder-val="{{ false }}"><span style="font-size:13px;color:#52636D;font-weight:600">{{ copy.k016 }}</span></sc-if><span style="font-family:'Cormorant Garamond',Georgia,serif;font-size:28px;font-weight:600;line-height:1">{{ it.price }}</span></span>
-              <sc-if value="{{ it.showDesc }}" hint-placeholder-val="{{ false }}"><span style="grid-column:1 / -1;font-size:15px;line-height:1.6;color:#44545D;max-width:34em">{{ it.desc }}</span></sc-if>
+            <button onClick="{{ it.onClick }}" style="display:grid;grid-template-columns:minmax(0,1fr) auto;gap:6px 20px;align-items:baseline;text-align:left;width:100%;padding:20px {{ it.pad }};border:none;border-top:1px solid var(--almond-border-soft);background:{{ it.bg }};cursor:pointer;color:var(--almond-ink);transition:background .35s ease,padding .35s ease" style-hover="background:var(--almond-surface)">
+              <span style="display:flex;align-items:center;gap:12px;font-size:17px;font-weight:600;line-height:1.4"><sc-if value="{{ it.active }}" hint-placeholder-val="{{ false }}"><span style="width:7px;height:7px;background:var(--almond-gold);transform:rotate(45deg);flex:none"></span></sc-if>{{ it.name }}</span>
+              <span style="display:flex;align-items:baseline;gap:6px;white-space:nowrap"><sc-if value="{{ it.from }}" hint-placeholder-val="{{ false }}"><span style="font-size:13px;color:var(--almond-muted);font-weight:600">{{ copy.k016 }}</span></sc-if><span style="font-family:'Cormorant Garamond',Georgia,serif;font-size:28px;font-weight:600;line-height:1">{{ it.price }}</span></span>
+              <sc-if value="{{ it.showDesc }}" hint-placeholder-val="{{ false }}"><span style="grid-column:1 / -1;font-size:15px;line-height:1.6;color:var(--almond-ink);max-width:34em">{{ it.desc }}</span></sc-if>
             </button>
           </sc-for>
-          <div style="display:flex;flex-wrap:wrap;gap:12px 24px;align-items:center;padding-top:28px;border-top:1px solid #E6E2D8">
-            <button onClick="{{ primaryAction }}" style="height:52px;padding:0 28px;background:#69808B;color:#031017;border:none;border-radius:2px;font-size:15px;font-weight:600;cursor:pointer;transition:background .2s,box-shadow .3s" style-hover="background:#7D929C;box-shadow:inset 0 0 0 1px #B79A63,0 12px 26px -14px rgba(183,154,99,.9)">{{ ctaLabel }}</button>
-            <button onClick="{{ goServices }}" style="background:none;border:none;border-bottom:1px solid #69808B;padding:8px 0;font-size:15px;font-weight:600;color:#405966;cursor:pointer">{{ copy.k017 }}</button>
+          <div style="display:flex;flex-wrap:wrap;gap:12px 24px;align-items:center;padding-top:28px;border-top:1px solid var(--almond-border-soft)">
+            <button onClick="{{ primaryAction }}" style="height:52px;padding:0 28px;background:var(--almond-blue);color:var(--almond-on-blue);border:none;border-radius:2px;font-size:15px;font-weight:600;cursor:pointer;transition:background .2s,box-shadow .3s" style-hover="background:var(--almond-blue-hover);box-shadow:inset 0 0 0 1px var(--almond-gold),0 12px 26px -14px rgba(var(--almond-gold-rgb),.9)">{{ ctaLabel }}</button>
+            <button onClick="{{ goServices }}" class="almond-action-button">{{ copy.k017 }}</button>
           </div>
         </div>
       </div>
     </div>
   </section>
 
-  <section style="background:#F1EADF;padding:clamp(72px,9cqw,128px) clamp(20px,5cqw,64px)">
+  <section style="background:var(--almond-surface);padding:clamp(72px,9cqw,128px) clamp(20px,5cqw,64px)">
     <div data-reveal="1" style="max-width:1200px;margin:0 auto;display:flex;flex-direction:column;gap:36px">
       <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:20px 64px;align-items:end">
         <div style="display:flex;flex-direction:column;gap:18px">
-          <div style="display:flex;align-items:center;gap:12px;font-size:12px;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:#405966"><span style="width:28px;height:1px;background:#B79A63"></span>{{ copy.k018 }}</div>
+          <div style="display:flex;align-items:center;gap:12px;font-size:12px;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:var(--almond-ink)"><span style="width:28px;height:1px;background:var(--almond-gold)"></span>{{ copy.k018 }}</div>
           <h2 style="font-family:'Cormorant Garamond',Georgia,serif;font-weight:500;font-size:clamp(36px,4.4cqw,58px);line-height:1.06;margin:0;text-wrap:balance">{{ copy.k019 }} <em style="font-style:italic">{{ copy.k020 }}</em></h2>
         </div>
-        <p style="font-size:17px;line-height:1.7;color:#44545D;margin:0;text-wrap:pretty">{{ copy.k021 }}</p>
+        <p style="font-size:17px;line-height:1.7;color:var(--almond-ink);margin:0;text-wrap:pretty">{{ copy.k021 }}</p>
       </div>
       <div role="tablist" aria-label="{{ copy.k022 }}" style="display:flex;flex-wrap:wrap;gap:8px">
         <sc-for list="{{ roomTabs }}" as="rt" hint-placeholder-count="5">
@@ -176,19 +176,19 @@
         </sc-for>
       </div>
       <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:clamp(28px,5cqw,72px);align-items:center">
-        <div style="position:relative;aspect-ratio:5/4;overflow:hidden;background:#E9E4D9">
+        <div style="position:relative;aspect-ratio:5/4;overflow:hidden;background:var(--almond-surface-deep)">
           <sc-for list="{{ roomFrames }}" as="rf" hint-placeholder-count="1">
             <div style="position:absolute;inset:0;opacity:{{ rf.opacity }};transition:opacity 1.1s ease">
               <div style="position:absolute;inset:-3%;background:{{ rf.bg }};transform:scale({{ rf.scale }});transition:transform 6s ease-out"></div>
-              <div style="position:absolute;left:16px;bottom:16px;right:16px"><span style="font-family:ui-monospace,Menlo,monospace;font-size:11px;letter-spacing:.06em;color:#44545D;background:rgba(245,243,234,.88);padding:5px 9px;text-transform:uppercase">{{ rf.label }}</span></div>
+              <div style="position:absolute;left:16px;bottom:16px;right:16px"><span style="font-family:ui-monospace,Menlo,monospace;font-size:11px;letter-spacing:.06em;color:var(--almond-ink);background:rgba(var(--almond-ivory-rgb),.88);padding:5px 9px;text-transform:uppercase">{{ rf.label }}</span></div>
             </div>
           </sc-for>
         </div>
         <div style="display:flex;flex-direction:column;gap:18px">
-          <span style="font-family:'Cormorant Garamond',Georgia,serif;font-size:clamp(64px,8cqw,104px);line-height:.9;color:#967844">{{ roomNum }}</span>
+          <span style="font-family:'Cormorant Garamond',Georgia,serif;font-size:clamp(64px,8cqw,104px);line-height:.9;color:var(--almond-gold-dark)">{{ roomNum }}</span>
           <h3 style="font-family:'Cormorant Garamond',Georgia,serif;font-weight:500;font-size:clamp(34px,3.6cqw,48px);line-height:1.08;margin:0">{{ roomTitle }}</h3>
-          <p style="font-size:18px;line-height:1.65;color:#44545D;margin:0;max-width:26em">{{ roomText }}</p>
-          <div style="height:2px;background:#E2DCCF;max-width:280px;margin-top:8px;overflow:hidden">{{ roomProgress }}</div>
+          <p style="font-size:18px;line-height:1.65;color:var(--almond-ink);margin:0;max-width:26em">{{ roomText }}</p>
+          <div style="height:2px;background:var(--almond-surface-deep);max-width:280px;margin-top:8px;overflow:hidden">{{ roomProgress }}</div>
         </div>
       </div>
     </div>
@@ -219,18 +219,20 @@
   <section style="padding:clamp(72px,9cqw,128px) 0">
     <div data-reveal="1" style="max-width:1200px;margin:0 auto 40px;padding:0 clamp(20px,5cqw,64px);display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:24px">
       <div style="display:flex;flex-direction:column;gap:18px">
-        <div style="display:flex;align-items:center;gap:12px;font-size:12px;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:#405966"><span style="width:28px;height:1px;background:#B79A63"></span>{{ copy.k027 }}</div>
+        <div style="display:flex;align-items:center;gap:12px;font-size:12px;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:var(--almond-ink)"><span style="width:28px;height:1px;background:var(--almond-gold)"></span>{{ copy.k027 }}</div>
         <h2 style="font-family:'Cormorant Garamond',Georgia,serif;font-weight:500;font-size:clamp(36px,4.4cqw,58px);line-height:1.06;margin:0;text-wrap:balance">{{ copy.k028 }}</h2>
       </div>
-      <div style="display:flex;align-items:center;gap:16px">
-        <button onClick="{{ goGallery }}" style="background:none;border:none;border-bottom:1px solid #69808B;padding:8px 0;font-size:15px;font-weight:600;color:#405966;cursor:pointer">{{ copy.k029 }}</button>
-        <button onClick="{{ galPrev }}" aria-label="{{ copy.k030 }}" style="width:48px;height:48px;border-radius:50%;border:1px solid #CFC8B9;background:#F5F3EA;font-size:18px;cursor:pointer;color:#405966" style-hover="border-color:#405966">‹</button>
-        <button onClick="{{ galNext }}" aria-label="{{ copy.k031 }}" style="width:48px;height:48px;border-radius:50%;border:1px solid #CFC8B9;background:#F5F3EA;font-size:18px;cursor:pointer;color:#405966" style-hover="border-color:#405966">›</button>
+      <div class="almond-gallery-actions">
+        <button onClick="{{ goGallery }}" class="almond-action-button">{{ copy.k029 }}</button>
+        <div class="almond-gallery-arrows">
+        <button onClick="{{ galPrev }}" aria-label="{{ copy.k030 }}" style="width:48px;height:48px;border-radius:50%;border:1px solid var(--almond-border);background:var(--almond-ivory);font-size:18px;cursor:pointer;color:var(--almond-ink)" style-hover="border-color:var(--almond-ink)">‹</button>
+        <button onClick="{{ galNext }}" aria-label="{{ copy.k031 }}" style="width:48px;height:48px;border-radius:50%;border:1px solid var(--almond-border);background:var(--almond-ivory);font-size:18px;cursor:pointer;color:var(--almond-ink)" style-hover="border-color:var(--almond-ink)">›</button>
+        </div>
       </div>
     </div>
     <div ref="{{ galRef }}" style="display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding:0 clamp(20px,5cqw,64px);padding:0 clamp(20px,5cqw,64px) 8px;scrollbar-width:none;scroll-behavior:smooth">
       <sc-for list="{{ homeGallery }}" as="g" hint-placeholder-count="6">
-        <figure class="almond-home-photo" style="margin:0;flex:none;width:clamp(260px,30cqw,380px);max-width:calc(100cqw - 40px);scroll-snap-align:start;position:relative;overflow:hidden;background:#F5F3EA">
+        <figure class="almond-home-photo" style="margin:0;flex:none;width:clamp(260px,30cqw,380px);max-width:calc(100cqw - 40px);scroll-snap-align:start;position:relative;overflow:hidden;background:var(--almond-ivory)">
           <a class="almond-photo-link" href="{{ g.src }}" target="_blank" rel="noopener" aria-label="{{ g.caption }}"><img class="almond-cover-photo" src="{{ g.src }}" alt="{{ g.caption }}" width="{{ g.width }}" height="{{ g.height }}" loading="lazy" decoding="async" style="object-position:{{ g.focus }}"></a>
           <figcaption>{{ g.caption }}</figcaption>
         </figure>
@@ -238,19 +240,19 @@
     </div>
   </section>
 
-  <section style="background:#F1EADF;padding:clamp(72px,9cqw,128px) clamp(20px,5cqw,64px)">
+  <section style="background:var(--almond-surface);padding:clamp(72px,9cqw,128px) clamp(20px,5cqw,64px)">
     <div data-reveal="1" style="max-width:1200px;margin:0 auto">
       <div style="display:flex;flex-direction:column;gap:18px;margin-bottom:40px">
-        <div style="display:flex;align-items:center;gap:12px;font-size:12px;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:#405966"><span style="width:28px;height:1px;background:#B79A63"></span>{{ copy.k032 }}</div>
+        <div style="display:flex;align-items:center;gap:12px;font-size:12px;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:var(--almond-ink)"><span style="width:28px;height:1px;background:var(--almond-gold)"></span>{{ copy.k032 }}</div>
         <h2 style="font-family:'Cormorant Garamond',Georgia,serif;font-weight:500;font-size:clamp(36px,4.4cqw,58px);line-height:1.06;margin:0">{{ copy.k033 }}</h2>
       </div>
       <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:clamp(20px,2.5cqw,32px)">
         <sc-for list="{{ team }}" as="m" hint-placeholder-count="3">
-          <article style="background:#F5F3EA;display:flex;flex-direction:column;transition:transform .5s cubic-bezier(.2,.7,.2,1),box-shadow .5s" style-hover="transform:translateY(-6px);box-shadow:0 24px 40px -24px rgba(105,128,139,.35),inset 0 -2px 0 #B79A63">
+          <article style="background:var(--almond-ivory);display:flex;flex-direction:column;transition:transform .5s cubic-bezier(.2,.7,.2,1),box-shadow .5s" style-hover="transform:translateY(-6px);box-shadow:0 24px 40px -24px rgba(var(--almond-blue-rgb),.35),inset 0 -2px 0 var(--almond-gold)">
             <img class="almond-team-portrait" src="{{ m.photo }}" alt="{{ m.name }}" width="{{ m.width }}" height="{{ m.height }}" loading="lazy" decoding="async" style="object-position:{{ m.position }}">
             <div style="padding:24px;display:flex;flex-direction:column;gap:14px">
-              <div><h3 style="font-family:'Cormorant Garamond',Georgia,serif;font-weight:500;font-size:30px;margin:0;line-height:1.1">{{ m.name }}</h3><div style="font-size:14px;color:#52636D;margin-top:4px">{{ copy.k035 }}</div></div>
-              <div style="border:1px dashed #C9C2B2;padding:12px 14px;font-family:ui-monospace,Menlo,monospace;font-size:11px;line-height:1.5;letter-spacing:.04em;color:#52636D;text-transform:uppercase">{{ copy.k036 }}</div>
+              <div><h3 style="font-family:'Cormorant Garamond',Georgia,serif;font-weight:500;font-size:30px;margin:0;line-height:1.1">{{ m.name }}</h3><div style="font-size:14px;color:var(--almond-muted);margin-top:4px">{{ copy.k035 }}</div></div>
+              <div style="border:1px dashed var(--almond-border);padding:12px 14px;font-family:ui-monospace,Menlo,monospace;font-size:11px;line-height:1.5;letter-spacing:.04em;color:var(--almond-muted);text-transform:uppercase">{{ copy.k036 }}</div>
             </div>
           </article>
         </sc-for>
@@ -260,51 +262,51 @@
 
   <section style="padding:clamp(72px,9cqw,128px) clamp(20px,5cqw,64px)">
     <div data-reveal="1" style="max-width:1200px;margin:0 auto;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:clamp(40px,6cqw,96px);align-items:center">
-      <div style="aspect-ratio:1.6;background:#69808B;padding:clamp(20px,3cqw,32px);display:flex;box-shadow:0 30px 60px -30px rgba(105,128,139,.55)">
-        <div style="flex:1;border:1px solid #B79A63;display:flex;flex-direction:column;justify-content:space-between;padding:clamp(18px,2.6cqw,28px);color:#031017">
+      <div style="aspect-ratio:1.6;background:var(--almond-blue);padding:clamp(20px,3cqw,32px);display:flex;box-shadow:0 30px 60px -30px rgba(var(--almond-blue-rgb),.55)">
+        <div style="flex:1;border:1px solid var(--almond-gold);display:flex;flex-direction:column;justify-content:space-between;padding:clamp(18px,2.6cqw,28px);color:var(--almond-on-blue)">
           <div style="display:flex;flex-direction:column;gap:6px"><span style="font-family:'Cormorant Garamond',Georgia,serif;font-size:clamp(24px,2.6cqw,32px);letter-spacing:.34em;line-height:1">{{ copy.k003 }}</span><span style="font-size:10px;font-weight:700;letter-spacing:.32em;text-transform:uppercase">{{ copy.k004 }}</span></div>
           <div style="display:flex;justify-content:space-between;align-items:flex-end;gap:12px"><span style="font-size:12px;font-weight:700;letter-spacing:.2em;text-transform:uppercase">{{ copy.k037 }}</span><span style="font-family:'Cormorant Garamond',Georgia,serif;font-size:clamp(40px,5cqw,60px);line-height:.9">{{ giftDisplay }}</span></div>
         </div>
       </div>
       <div style="display:flex;flex-direction:column;gap:22px">
-        <div style="display:flex;align-items:center;gap:12px;font-size:12px;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:#405966"><span style="width:28px;height:1px;background:#B79A63"></span>{{ copy.k038 }}</div>
+        <div style="display:flex;align-items:center;gap:12px;font-size:12px;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:var(--almond-ink)"><span style="width:28px;height:1px;background:var(--almond-gold)"></span>{{ copy.k038 }}</div>
         <h2 style="font-family:'Cormorant Garamond',Georgia,serif;font-weight:500;font-size:clamp(36px,4.4cqw,58px);line-height:1.06;margin:0;text-wrap:balance">{{ copy.k039 }}</h2>
-        <p style="font-size:17px;line-height:1.7;color:#44545D;margin:0">{{ copy.k040 }}</p>
+        <p style="font-size:17px;line-height:1.7;color:var(--almond-ink);margin:0">{{ copy.k040 }}</p>
         <div role="group" aria-label="{{ copy.k041 }}" style="display:flex;flex-wrap:wrap;gap:8px">
           <sc-for list="{{ giftChips }}" as="c" hint-placeholder-count="5">
             <button onClick="{{ c.onClick }}" style="height:48px;min-width:72px;padding:0 18px;border:1px solid {{ c.border }};background:{{ c.bg }};color:{{ c.fg }};border-radius:2px;font-size:15px;font-weight:600;cursor:pointer">{{ c.label }}</button>
           </sc-for>
         </div>
         <sc-if value="{{ giftIsOther }}" hint-placeholder-val="{{ false }}">
-          <label style="display:flex;align-items:center;gap:10px;border-bottom:1px solid #69808B;max-width:240px;padding:6px 0"><span style="font-family:'Cormorant Garamond',Georgia,serif;font-size:28px">$</span><input value="{{ giftCustom }}" onChange="{{ onGiftCustom }}" inputmode="numeric" placeholder="{{ copy.k042 }}" aria-label="{{ copy.k043 }}" style="border:none;outline:none;font-size:20px;width:100%;background:transparent;color:#405966"></label>
+          <label style="display:flex;align-items:center;gap:10px;border-bottom:1px solid var(--almond-blue);max-width:240px;padding:6px 0"><span style="font-family:'Cormorant Garamond',Georgia,serif;font-size:28px">$</span><input value="{{ giftCustom }}" onChange="{{ onGiftCustom }}" inputmode="numeric" placeholder="{{ copy.k042 }}" aria-label="{{ copy.k043 }}" style="border:none;outline:none;font-size:20px;width:100%;background:transparent;color:var(--almond-ink)"></label>
         </sc-if>
         <div style="display:flex;flex-wrap:wrap;gap:12px;align-items:center">
-          <button onClick="{{ openGift }}" style="height:54px;padding:0 30px;background:#69808B;color:#031017;border:none;border-radius:2px;font-size:15px;font-weight:600;letter-spacing:.03em;cursor:pointer" style-hover="background:#7D929C;box-shadow:inset 0 0 0 1px #B79A63,0 12px 26px -14px rgba(183,154,99,.9)">{{ icons.gift }} {{ copy.k044 }}</button>
-          <span style="font-size:14px;color:#52636D">{{ copy.k045 }}</span>
+          <button onClick="{{ openGift }}" style="height:54px;padding:0 30px;background:var(--almond-blue);color:var(--almond-on-blue);border:none;border-radius:2px;font-size:15px;font-weight:600;letter-spacing:.03em;cursor:pointer" style-hover="background:var(--almond-blue-hover);box-shadow:inset 0 0 0 1px var(--almond-gold),0 12px 26px -14px rgba(var(--almond-gold-rgb),.9)">{{ icons.gift }} {{ copy.k044 }}</button>
+          <span style="font-size:14px;color:var(--almond-muted)">{{ copy.k045 }}</span>
         </div>
       </div>
     </div>
   </section>
 
-  <section style="background:#F1EADF;padding:clamp(72px,9cqw,128px) clamp(20px,5cqw,64px)">
+  <section style="background:var(--almond-surface);padding:clamp(72px,9cqw,128px) clamp(20px,5cqw,64px)">
     <div data-reveal="1" style="max-width:1200px;margin:0 auto;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:clamp(32px,5cqw,72px)">
       <div style="display:flex;flex-direction:column;gap:22px">
-        <div style="display:flex;align-items:center;gap:12px;font-size:12px;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:#405966"><span style="width:28px;height:1px;background:#B79A63"></span>{{ copy.k046 }}</div>
+        <div style="display:flex;align-items:center;gap:12px;font-size:12px;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:var(--almond-ink)"><span style="width:28px;height:1px;background:var(--almond-gold)"></span>{{ copy.k046 }}</div>
         <h2 style="font-family:'Cormorant Garamond',Georgia,serif;font-weight:500;font-size:clamp(36px,4.4cqw,58px);line-height:1.06;margin:0">{{ copy.k047 }}</h2>
         <address style="font-style:normal;font-size:18px;line-height:1.6">{{ copy.k048 }}<br>{{ copy.k049 }}<br>{{ copy.k050 }}</address>
         <dl style="margin:0;display:grid;grid-template-columns:minmax(0,120px) 1fr;gap:0">
-          <dt style="font-size:13px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:#52636D;padding:14px 0;border-top:1px solid #DFD9CC">{{ icons.clock }}{{ copy.k051 }}</dt><dd style="margin:0;padding:14px 0;border-top:1px solid #DFD9CC;font-size:16px">{{ copy.k052 }}</dd>
-          <dt style="font-size:13px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:#52636D;padding:14px 0;border-top:1px solid #DFD9CC">{{ icons.train }}{{ copy.k053 }}</dt><dd style="margin:0;padding:14px 0;border-top:1px solid #DFD9CC;font-size:16px">{{ copy.k054 }}</dd>
-          <dt style="font-size:13px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:#52636D;padding:14px 0;border-top:1px solid #DFD9CC">{{ icons.parking }}{{ copy.k055 }}</dt><dd style="margin:0;padding:14px 0;border-top:1px solid #DFD9CC;font-size:16px">{{ copy.k056 }}</dd>
-          <dt style="font-size:13px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:#52636D;padding:14px 0;border-top:1px solid #DFD9CC;border-bottom:1px solid #DFD9CC">{{ icons.stairs }}{{ copy.k057 }}</dt><dd style="margin:0;padding:14px 0;border-top:1px solid #DFD9CC;border-bottom:1px solid #DFD9CC;font-size:16px">{{ copy.k058 }}</dd>
+          <dt style="font-size:13px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--almond-muted);padding:14px 0;border-top:1px solid var(--almond-border)">{{ icons.clock }}{{ copy.k051 }}</dt><dd style="margin:0;padding:14px 0;border-top:1px solid var(--almond-border);font-size:16px">{{ copy.k052 }}</dd>
+          <dt style="font-size:13px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--almond-muted);padding:14px 0;border-top:1px solid var(--almond-border)">{{ icons.train }}{{ copy.k053 }}</dt><dd style="margin:0;padding:14px 0;border-top:1px solid var(--almond-border);font-size:16px">{{ copy.k054 }}</dd>
+          <dt style="font-size:13px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--almond-muted);padding:14px 0;border-top:1px solid var(--almond-border)">{{ icons.parking }}{{ copy.k055 }}</dt><dd style="margin:0;padding:14px 0;border-top:1px solid var(--almond-border);font-size:16px">{{ copy.k056 }}</dd>
+          <dt style="font-size:13px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--almond-muted);padding:14px 0;border-top:1px solid var(--almond-border);border-bottom:1px solid var(--almond-border)">{{ icons.stairs }}{{ copy.k057 }}</dt><dd style="margin:0;padding:14px 0;border-top:1px solid var(--almond-border);border-bottom:1px solid var(--almond-border);font-size:16px">{{ copy.k058 }}</dd>
         </dl>
         <div style="display:flex;flex-wrap:wrap;gap:10px">
-          <a href="{{ directionsUrl }}" target="_blank" rel="noopener" style="height:52px;padding:0 26px;display:inline-flex;align-items:center;background:#69808B;color:#031017;text-decoration:none;border-radius:2px;font-size:15px;font-weight:600" class="almond-link-with-icon">{{ icons.pin }}{{ copy.k059 }}</a>
-          <a href="tel:+12023738695" style="height:52px;padding:0 26px;display:inline-flex;align-items:center;border:1px solid #69808B;color:#405966;text-decoration:none;border-radius:2px;font-size:15px;font-weight:600" class="almond-link-with-icon">{{ icons.phone }}{{ copy.k060 }}</a>
+          <a href="{{ directionsUrl }}" target="_blank" rel="noopener" style="height:52px;padding:0 26px;display:inline-flex;align-items:center;background:var(--almond-blue);color:var(--almond-on-blue);text-decoration:none;border-radius:2px;font-size:15px;font-weight:600" class="almond-link-with-icon">{{ icons.pin }}{{ copy.k059 }}</a>
+          <a href="tel:+12023738695" style="height:52px;padding:0 26px;display:inline-flex;align-items:center;border:1px solid var(--almond-blue);color:var(--almond-ink);text-decoration:none;border-radius:2px;font-size:15px;font-weight:600" class="almond-link-with-icon">{{ icons.phone }}{{ copy.k060 }}</a>
         </div>
-        <p style="font-size:15px;line-height:1.6;color:#44545D;margin:0">{{ copy.k061 }} <a href="mailto:almondubs@gmail.com" class="almond-link-with-icon">{{ icons.email }}{{ copy.k062 }}</a>.</p>
+        <p style="font-size:15px;line-height:1.6;color:var(--almond-ink);margin:0">{{ copy.k061 }} <a href="mailto:almondubs@gmail.com" class="almond-link-with-icon">{{ icons.email }}{{ copy.k062 }}</a>.</p>
       </div>
-      <div style="min-height:440px;background:#E8E3D8;position:relative;overflow:hidden">
+      <div style="min-height:440px;background:var(--almond-surface-deep);position:relative;overflow:hidden">
         <iframe title="{{ copy.k063 }}" src="{{ mapUrl }}" style="position:absolute;inset:0;width:100%;height:100%;border:0" loading="lazy"></iframe>
       </div>
     </div>
@@ -312,11 +314,11 @@
 </sc-if>
 
 <sc-if value="{{ isServices }}" hint-placeholder-val="{{ false }}">
-  <section style="background:#F1EADF;padding:clamp(56px,8cqw,104px) clamp(20px,5cqw,64px) clamp(40px,5cqw,64px)">
+  <section style="background:var(--almond-surface);padding:clamp(56px,8cqw,104px) clamp(20px,5cqw,64px) clamp(40px,5cqw,64px)">
     <div data-reveal="1" style="max-width:1200px;margin:0 auto;display:flex;flex-direction:column;gap:20px">
-      <div style="display:flex;align-items:center;gap:12px;font-size:12px;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:#405966"><span style="width:28px;height:1px;background:#B79A63"></span>{{ copy.k064 }}</div>
+      <div style="display:flex;align-items:center;gap:12px;font-size:12px;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:var(--almond-ink)"><span style="width:28px;height:1px;background:var(--almond-gold)"></span>{{ copy.k064 }}</div>
       <h1 style="font-family:'Cormorant Garamond',Georgia,serif;font-weight:500;font-size:clamp(44px,5.6cqw,76px);line-height:1.02;margin:0;max-width:16ch;text-wrap:balance">{{ copy.k065 }}</h1>
-      <p style="font-size:17px;line-height:1.7;color:#44545D;margin:0;max-width:36em">{{ copy.k066 }}</p>
+      <p style="font-size:17px;line-height:1.7;color:var(--almond-ink);margin:0;max-width:36em">{{ copy.k066 }}</p>
       <div role="tablist" style="display:flex;flex-wrap:wrap;gap:8px;margin-top:12px">
         <sc-for list="{{ catChips }}" as="c" hint-placeholder-count="4">
           <button onClick="{{ c.onClick }}" style="height:46px;padding:0 20px;border:1px solid {{ c.border }};background:{{ c.bg }};color:{{ c.fg }};border-radius:999px;font-size:14px;font-weight:600;cursor:pointer">{{ c.label }}</button>
@@ -325,20 +327,20 @@
     </div>
   </section>
   <sc-for list="{{ visibleCats }}" as="cat" hint-placeholder-count="3">
-    <section style="padding:clamp(56px,7cqw,96px) clamp(20px,5cqw,64px);border-bottom:1px solid #ECE8DF">
+    <section style="padding:clamp(56px,7cqw,96px) clamp(20px,5cqw,64px);border-bottom:1px solid var(--almond-border-soft)">
       <div data-reveal="1" style="max-width:1200px;margin:0 auto;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:clamp(32px,5cqw,80px)">
         <div style="display:flex;flex-direction:column;gap:18px">
           <h2 style="font-family:'Cormorant Garamond',Georgia,serif;font-weight:500;font-size:clamp(36px,4cqw,52px);line-height:1.06;margin:0">{{ cat.title }}</h2>
-          <p style="font-size:16px;line-height:1.65;color:#44545D;margin:0">{{ cat.intro }}</p>
+          <p style="font-size:16px;line-height:1.65;color:var(--almond-ink);margin:0">{{ cat.intro }}</p>
           <sc-if value="{{ cat.hasPhoto }}"><div class="almond-service-photo"><img class="almond-cover-photo" src="{{ cat.photo }}" alt="{{ cat.photoAlt }}" loading="lazy" decoding="async" style="object-position:{{ cat.photoFocus }}"></div></sc-if>
           <sc-if value="{{ cat.isPlaceholder }}"><div class="almond-service-photo almond-photo-pending"><span>{{ cat.img }}</span></div></sc-if>
         </div>
         <div style="grid-column:span 1;display:flex;flex-direction:column">
           <sc-for list="{{ cat.items }}" as="it" hint-placeholder-count="5">
-            <div style="display:grid;grid-template-columns:minmax(0,1fr) auto;gap:6px 24px;padding:20px 0;border-top:1px solid #E6E2D8;align-items:baseline">
+            <div style="display:grid;grid-template-columns:minmax(0,1fr) auto;gap:6px 24px;padding:20px 0;border-top:1px solid var(--almond-border-soft);align-items:baseline">
               <div style="font-size:17px;font-weight:600;line-height:1.4">{{ it.name }}</div>
-              <div style="display:flex;align-items:baseline;gap:6px;white-space:nowrap"><sc-if value="{{ it.from }}" hint-placeholder-val="{{ false }}"><span style="font-size:13px;color:#52636D;font-weight:600">{{ copy.k016 }}</span></sc-if><span style="font-family:'Cormorant Garamond',Georgia,serif;font-size:28px;font-weight:600;line-height:1">{{ it.price }}</span></div>
-              <sc-if value="{{ it.desc }}" hint-placeholder-val="{{ false }}"><div style="font-size:15px;line-height:1.6;color:#52636D;grid-column:1 / -1;max-width:34em">{{ it.desc }}</div></sc-if>
+              <div style="display:flex;align-items:baseline;gap:6px;white-space:nowrap"><sc-if value="{{ it.from }}" hint-placeholder-val="{{ false }}"><span style="font-size:13px;color:var(--almond-muted);font-weight:600">{{ copy.k016 }}</span></sc-if><span style="font-family:'Cormorant Garamond',Georgia,serif;font-size:28px;font-weight:600;line-height:1">{{ it.price }}</span></div>
+              <sc-if value="{{ it.desc }}" hint-placeholder-val="{{ false }}"><div style="font-size:15px;line-height:1.6;color:var(--almond-muted);grid-column:1 / -1;max-width:34em">{{ it.desc }}</div></sc-if>
             </div>
           </sc-for>
         </div>
@@ -369,30 +371,30 @@
 
   <section style="padding:clamp(56px,7cqw,96px) clamp(20px,5cqw,64px)">
     <div data-reveal="1" style="max-width:1200px;margin:0 auto;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:20px">
-      <div style="background:#F1EADF;padding:36px;display:flex;flex-direction:column;gap:16px">
-        <div style="font-size:12px;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:#405966">{{ copy.k038 }}</div>
+      <div style="background:var(--almond-surface);padding:36px;display:flex;flex-direction:column;gap:16px">
+        <div style="font-size:12px;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:var(--almond-ink)">{{ copy.k038 }}</div>
         <h3 style="font-family:'Cormorant Garamond',Georgia,serif;font-weight:500;font-size:34px;margin:0">{{ copy.k067 }}</h3>
-        <p style="font-size:16px;line-height:1.65;margin:0;color:#44545D">{{ copy.k068 }}</p>
-        <button onClick="{{ openGift }}" style="align-self:flex-start;height:50px;padding:0 24px;background:transparent;color:#405966;border:1px solid #69808B;border-radius:2px;font-size:15px;font-weight:600;cursor:pointer">{{ icons.gift }} {{ copy.k044 }}</button>
+        <p style="font-size:16px;line-height:1.65;margin:0;color:var(--almond-ink)">{{ copy.k068 }}</p>
+        <button onClick="{{ openGift }}" style="align-self:flex-start;height:50px;padding:0 24px;background:transparent;color:var(--almond-ink);border:1px solid var(--almond-blue);border-radius:2px;font-size:15px;font-weight:600;cursor:pointer">{{ icons.gift }} {{ copy.k044 }}</button>
       </div>
     </div>
     <div style="max-width:1200px;margin:56px auto 0;display:flex;flex-direction:column;gap:20px">
       <h3 style="font-family:'Cormorant Garamond',Georgia,serif;font-weight:500;font-size:32px;margin:0">{{ copy.k069 }}</h3>
-      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));border-top:1px solid #69808B">
-        <div style="padding:20px 20px 20px 0;display:flex;flex-direction:column;gap:6px"><span style="font-family:'Cormorant Garamond',Georgia,serif;font-size:36px;line-height:1">{{ copy.k070 }}</span><span style="font-size:15px;line-height:1.55;color:#44545D">{{ copy.k071 }}</span></div>
-        <div style="padding:20px 20px 20px 0;display:flex;flex-direction:column;gap:6px"><span style="font-family:'Cormorant Garamond',Georgia,serif;font-size:36px;line-height:1">50%</span><span style="font-size:15px;line-height:1.55;color:#44545D">{{ copy.k072 }}</span></div>
-        <div style="padding:20px 20px 20px 0;display:flex;flex-direction:column;gap:6px"><span style="font-family:'Cormorant Garamond',Georgia,serif;font-size:36px;line-height:1">100%</span><span style="font-size:15px;line-height:1.55;color:#44545D">{{ copy.k073 }}</span></div>
-        <div style="padding:20px 20px 20px 0;display:flex;flex-direction:column;gap:6px"><span style="font-family:'Cormorant Garamond',Georgia,serif;font-size:36px;line-height:1">{{ copy.k074 }}</span><span style="font-size:15px;line-height:1.55;color:#44545D">{{ copy.k075 }}</span></div>
+      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));border-top:1px solid var(--almond-blue)">
+        <div style="padding:20px 20px 20px 0;display:flex;flex-direction:column;gap:6px"><span style="font-family:'Cormorant Garamond',Georgia,serif;font-size:36px;line-height:1">{{ copy.k070 }}</span><span style="font-size:15px;line-height:1.55;color:var(--almond-ink)">{{ copy.k071 }}</span></div>
+        <div style="padding:20px 20px 20px 0;display:flex;flex-direction:column;gap:6px"><span style="font-family:'Cormorant Garamond',Georgia,serif;font-size:36px;line-height:1">50%</span><span style="font-size:15px;line-height:1.55;color:var(--almond-ink)">{{ copy.k072 }}</span></div>
+        <div style="padding:20px 20px 20px 0;display:flex;flex-direction:column;gap:6px"><span style="font-family:'Cormorant Garamond',Georgia,serif;font-size:36px;line-height:1">100%</span><span style="font-size:15px;line-height:1.55;color:var(--almond-ink)">{{ copy.k073 }}</span></div>
+        <div style="padding:20px 20px 20px 0;display:flex;flex-direction:column;gap:6px"><span style="font-family:'Cormorant Garamond',Georgia,serif;font-size:36px;line-height:1">{{ copy.k074 }}</span><span style="font-size:15px;line-height:1.55;color:var(--almond-ink)">{{ copy.k075 }}</span></div>
       </div>
-      <button onClick="{{ goPolicies }}" style="align-self:flex-start;background:none;border:none;border-bottom:1px solid #69808B;padding:8px 0;font-size:15px;font-weight:600;color:#405966;cursor:pointer">{{ copy.k076 }}</button>
+      <button onClick="{{ goPolicies }}" class="almond-action-button" style="align-self:flex-start">{{ copy.k076 }}</button>
     </div>
   </section>
 </sc-if>
 
 <sc-if value="{{ isAbout }}" hint-placeholder-val="{{ false }}">
-  <section style="background:#F1EADF;padding:clamp(56px,8cqw,104px) clamp(20px,5cqw,64px)">
+  <section style="background:var(--almond-surface);padding:clamp(56px,8cqw,104px) clamp(20px,5cqw,64px)">
     <div data-reveal="1" style="max-width:1200px;margin:0 auto;display:flex;flex-direction:column;gap:20px">
-      <div style="display:flex;align-items:center;gap:12px;font-size:12px;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:#405966"><span style="width:28px;height:1px;background:#B79A63"></span>{{ copy.k077 }}</div>
+      <div style="display:flex;align-items:center;gap:12px;font-size:12px;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:var(--almond-ink)"><span style="width:28px;height:1px;background:var(--almond-gold)"></span>{{ copy.k077 }}</div>
       <h1 style="font-family:'Cormorant Garamond',Georgia,serif;font-weight:500;font-size:clamp(44px,5.6cqw,76px);line-height:1.02;margin:0;max-width:16ch;text-wrap:balance">{{ copy.k078 }}</h1>
     </div>
   </section>
@@ -400,23 +402,23 @@
     <div data-reveal="1" style="max-width:1200px;margin:0 auto;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:clamp(40px,6cqw,96px);align-items:start">
       <div style="display:flex;flex-direction:column;gap:22px">
         <p style="font-family:'Cormorant Garamond',Georgia,serif;font-size:clamp(26px,2.6cqw,34px);line-height:1.35;margin:0;text-wrap:pretty">{{ copy.k079 }}</p>
-        <p style="font-size:17px;line-height:1.7;color:#44545D;margin:0">{{ copy.k080 }}</p>
-        <p style="font-size:17px;line-height:1.7;color:#44545D;margin:0">{{ copy.k081 }}</p>
-        <button onClick="{{ goServices }}" style="align-self:flex-start;height:52px;padding:0 28px;background:#69808B;color:#031017;border:none;border-radius:2px;font-size:15px;font-weight:600;cursor:pointer;margin-top:8px">{{ copy.k082 }}</button>
+        <p style="font-size:17px;line-height:1.7;color:var(--almond-ink);margin:0">{{ copy.k080 }}</p>
+        <p style="font-size:17px;line-height:1.7;color:var(--almond-ink);margin:0">{{ copy.k081 }}</p>
+        <button onClick="{{ goServices }}" style="align-self:flex-start;height:52px;padding:0 28px;background:var(--almond-blue);color:var(--almond-on-blue);border:none;border-radius:2px;font-size:15px;font-weight:600;cursor:pointer;margin-top:8px">{{ copy.k082 }}</button>
       </div>
-      <div style="aspect-ratio:4/5;background-color:#ECE6DA;background-image:repeating-linear-gradient(135deg,rgba(105,128,139,.06) 0 1px,transparent 1px 12px),linear-gradient(160deg,#F3EEE4,#E5E1D7);display:flex;align-items:flex-end;padding:16px"><span style="font-family:ui-monospace,Menlo,monospace;font-size:11px;letter-spacing:.06em;color:#44545D;background:rgba(245,243,234,.85);padding:5px 9px;text-transform:uppercase">{{ copy.k083 }}</span></div>
+      <div style="aspect-ratio:4/5;background-color:var(--almond-surface-deep);background-image:repeating-linear-gradient(135deg,rgba(var(--almond-blue-rgb),.06) 0 1px,transparent 1px 12px),linear-gradient(160deg,var(--almond-surface),var(--almond-surface-deep));display:flex;align-items:flex-end;padding:16px"><span style="font-family:ui-monospace,Menlo,monospace;font-size:11px;letter-spacing:.06em;color:var(--almond-ink);background:rgba(var(--almond-ivory-rgb),.85);padding:5px 9px;text-transform:uppercase">{{ copy.k083 }}</span></div>
     </div>
   </section>
-  <section style="background:#F1EADF;padding:clamp(64px,8cqw,112px) clamp(20px,5cqw,64px)">
+  <section style="background:var(--almond-surface);padding:clamp(64px,8cqw,112px) clamp(20px,5cqw,64px)">
     <div data-reveal="1" style="max-width:1200px;margin:0 auto">
       <h2 style="font-family:'Cormorant Garamond',Georgia,serif;font-weight:500;font-size:clamp(36px,4.4cqw,58px);line-height:1.06;margin:0 0 40px">{{ copy.k032 }}</h2>
       <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:clamp(20px,2.5cqw,32px)">
         <sc-for list="{{ team }}" as="m" hint-placeholder-count="3">
-          <article style="background:#F5F3EA;display:flex;flex-direction:column;transition:transform .5s cubic-bezier(.2,.7,.2,1),box-shadow .5s" style-hover="transform:translateY(-6px);box-shadow:0 24px 40px -24px rgba(105,128,139,.35),inset 0 -2px 0 #B79A63">
+          <article style="background:var(--almond-ivory);display:flex;flex-direction:column;transition:transform .5s cubic-bezier(.2,.7,.2,1),box-shadow .5s" style-hover="transform:translateY(-6px);box-shadow:0 24px 40px -24px rgba(var(--almond-blue-rgb),.35),inset 0 -2px 0 var(--almond-gold)">
             <img class="almond-team-portrait" src="{{ m.photo }}" alt="{{ m.name }}" width="{{ m.width }}" height="{{ m.height }}" loading="lazy" decoding="async" style="object-position:{{ m.position }}">
             <div style="padding:24px;display:flex;flex-direction:column;gap:14px">
-              <div><h3 style="font-family:'Cormorant Garamond',Georgia,serif;font-weight:500;font-size:30px;margin:0;line-height:1.1">{{ m.name }}</h3><div style="font-size:14px;color:#52636D;margin-top:4px">{{ copy.k035 }}</div></div>
-              <div style="border:1px dashed #C9C2B2;padding:12px 14px;font-family:ui-monospace,Menlo,monospace;font-size:11px;line-height:1.5;letter-spacing:.04em;color:#52636D;text-transform:uppercase">{{ copy.k036 }}</div>
+              <div><h3 style="font-family:'Cormorant Garamond',Georgia,serif;font-weight:500;font-size:30px;margin:0;line-height:1.1">{{ m.name }}</h3><div style="font-size:14px;color:var(--almond-muted);margin-top:4px">{{ copy.k035 }}</div></div>
+              <div style="border:1px dashed var(--almond-border);padding:12px 14px;font-family:ui-monospace,Menlo,monospace;font-size:11px;line-height:1.5;letter-spacing:.04em;color:var(--almond-muted);text-transform:uppercase">{{ copy.k036 }}</div>
             </div>
           </article>
         </sc-for>
@@ -426,11 +428,11 @@
 </sc-if>
 
 <sc-if value="{{ isGallery }}" hint-placeholder-val="{{ false }}">
-  <section style="background:#F1EADF;padding:clamp(56px,8cqw,104px) clamp(20px,5cqw,64px) clamp(40px,5cqw,64px)">
+  <section style="background:var(--almond-surface);padding:clamp(56px,8cqw,104px) clamp(20px,5cqw,64px) clamp(40px,5cqw,64px)">
     <div data-reveal="1" style="max-width:1200px;margin:0 auto;display:flex;flex-direction:column;gap:20px">
-      <div style="display:flex;align-items:center;gap:12px;font-size:12px;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:#405966"><span style="width:28px;height:1px;background:#B79A63"></span>{{ copy.k027 }}</div>
+      <div style="display:flex;align-items:center;gap:12px;font-size:12px;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:var(--almond-ink)"><span style="width:28px;height:1px;background:var(--almond-gold)"></span>{{ copy.k027 }}</div>
       <h1 style="font-family:'Cormorant Garamond',Georgia,serif;font-weight:500;font-size:clamp(44px,5.6cqw,76px);line-height:1.02;margin:0">{{ copy.k084 }}</h1>
-      <p style="font-size:17px;line-height:1.7;color:#44545D;margin:0;max-width:36em">{{ copy.k085 }}</p>
+      <p style="font-size:17px;line-height:1.7;color:var(--almond-ink);margin:0;max-width:36em">{{ copy.k085 }}</p>
       <div style="display:flex;flex-wrap:wrap;gap:8px;margin-top:12px">
         <sc-for list="{{ galChips }}" as="c" hint-placeholder-count="4">
           <button onClick="{{ c.onClick }}" style="height:46px;padding:0 20px;border:1px solid {{ c.border }};background:{{ c.bg }};color:{{ c.fg }};border-radius:999px;font-size:14px;font-weight:600;cursor:pointer">{{ c.label }}</button>
@@ -443,7 +445,7 @@
       <sc-for list="{{ galleryItems }}" as="g" hint-placeholder-count="9">
         <figure style="margin:0;display:flex;flex-direction:column;gap:10px">
           <a href="{{ g.src }}" target="_blank" rel="noopener" aria-label="{{ g.caption }}"><img class="almond-gallery-image" src="{{ g.src }}" alt="{{ g.caption }}" width="{{ g.width }}" height="{{ g.height }}" loading="lazy" decoding="async" style="object-position:{{ g.focus }}"></a>
-          <figcaption style="font-size:14px;color:#44545D">{{ g.caption }}</figcaption>
+          <figcaption style="font-size:14px;color:var(--almond-ink)">{{ g.caption }}</figcaption>
         </figure>
       </sc-for>
     </div>
@@ -459,13 +461,13 @@
 </sc-if>
 
 <sc-if value="{{ isLocation }}" hint-placeholder-val="{{ false }}">
-  <section style="background:#F1EADF;padding:clamp(56px,8cqw,104px) clamp(20px,5cqw,64px)">
+  <section style="background:var(--almond-surface);padding:clamp(56px,8cqw,104px) clamp(20px,5cqw,64px)">
     <div data-reveal="1" style="max-width:1200px;margin:0 auto;display:flex;flex-direction:column;gap:20px">
-      <div style="display:flex;align-items:center;gap:12px;font-size:12px;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:#405966"><span style="width:28px;height:1px;background:#B79A63"></span>{{ copy.k087 }}</div>
+      <div style="display:flex;align-items:center;gap:12px;font-size:12px;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:var(--almond-ink)"><span style="width:28px;height:1px;background:var(--almond-gold)"></span>{{ copy.k087 }}</div>
       <h1 style="font-family:'Cormorant Garamond',Georgia,serif;font-weight:500;font-size:clamp(44px,5.6cqw,76px);line-height:1.02;margin:0;max-width:18ch;text-wrap:balance">{{ copy.k088 }}</h1>
     </div>
   </section>
-  <div style="height:clamp(320px,40cqw,520px);background:#E8E3D8;position:relative">
+  <div style="height:clamp(320px,40cqw,520px);background:var(--almond-surface-deep);position:relative">
     <iframe title="{{ copy.k063 }}" src="{{ mapUrl }}" style="position:absolute;inset:0;width:100%;height:100%;border:0" loading="lazy"></iframe>
   </div>
   <section style="padding:clamp(56px,7cqw,96px) clamp(20px,5cqw,64px)">
@@ -474,32 +476,32 @@
         <div><h2 style="font-family:'Cormorant Garamond',Georgia,serif;font-weight:500;font-size:34px;margin:0 0 12px">{{ icons.pin }} {{ copy.k089 }}</h2><address style="font-style:normal;font-size:18px;line-height:1.6">{{ copy.k048 }}<br>{{ copy.k049 }}<br>{{ copy.k050 }}</address></div>
         <div><h2 style="font-family:'Cormorant Garamond',Georgia,serif;font-weight:500;font-size:34px;margin:0 0 12px">{{ icons.clock }} {{ copy.k051 }}</h2><p style="font-size:18px;line-height:1.6;margin:0">{{ copy.k090 }}<br>{{ copy.k091 }}</p></div>
         <div style="display:flex;flex-direction:column">
-          <div style="padding:18px 0;border-top:1px solid #E6E2D8"><div style="font-weight:700;font-size:16px;margin-bottom:4px">{{ copy.k053 }}</div><div style="font-size:15px;line-height:1.6;color:#44545D">{{ copy.k092 }}</div></div>
-          <div style="padding:18px 0;border-top:1px solid #E6E2D8"><div style="font-weight:700;font-size:16px;margin-bottom:4px">{{ copy.k055 }}</div><div style="font-size:15px;line-height:1.6;color:#44545D">{{ copy.k093 }}</div></div>
-          <div style="padding:18px 0;border-top:1px solid #E6E2D8;border-bottom:1px solid #E6E2D8"><div style="font-weight:700;font-size:16px;margin-bottom:4px">{{ copy.k057 }}</div><div style="font-size:15px;line-height:1.6;color:#44545D">{{ copy.k094 }}</div></div>
+          <div style="padding:18px 0;border-top:1px solid var(--almond-border-soft)"><div style="font-weight:700;font-size:16px;margin-bottom:4px">{{ copy.k053 }}</div><div style="font-size:15px;line-height:1.6;color:var(--almond-ink)">{{ copy.k092 }}</div></div>
+          <div style="padding:18px 0;border-top:1px solid var(--almond-border-soft)"><div style="font-weight:700;font-size:16px;margin-bottom:4px">{{ copy.k055 }}</div><div style="font-size:15px;line-height:1.6;color:var(--almond-ink)">{{ copy.k093 }}</div></div>
+          <div style="padding:18px 0;border-top:1px solid var(--almond-border-soft);border-bottom:1px solid var(--almond-border-soft)"><div style="font-weight:700;font-size:16px;margin-bottom:4px">{{ copy.k057 }}</div><div style="font-size:15px;line-height:1.6;color:var(--almond-ink)">{{ copy.k094 }}</div></div>
         </div>
-        <a href="{{ directionsUrl }}" target="_blank" rel="noopener" style="align-self:flex-start;height:52px;padding:0 26px;display:inline-flex;align-items:center;background:#69808B;color:#031017;text-decoration:none;border-radius:2px;font-size:15px;font-weight:600" class="almond-link-with-icon">{{ icons.pin }}{{ copy.k059 }}</a>
+        <a href="{{ directionsUrl }}" target="_blank" rel="noopener" style="align-self:flex-start;height:52px;padding:0 26px;display:inline-flex;align-items:center;background:var(--almond-blue);color:var(--almond-on-blue);text-decoration:none;border-radius:2px;font-size:15px;font-weight:600" class="almond-link-with-icon">{{ icons.pin }}{{ copy.k059 }}</a>
       </div>
       <div style="display:flex;flex-direction:column;gap:28px">
         <div>
           <h2 style="font-family:'Cormorant Garamond',Georgia,serif;font-weight:500;font-size:34px;margin:0 0 6px">{{ icons.phone }} {{ copy.k095 }}</h2>
-          <p style="font-size:15px;color:#44545D;margin:0 0 18px">{{ copy.k096 }}</p>
+          <p style="font-size:15px;color:var(--almond-ink);margin:0 0 18px">{{ copy.k096 }}</p>
           <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:8px">
-            <a href="tel:+12023738695" style="min-height:64px;padding:12px 16px;display:flex;flex-direction:column;justify-content:center;border:1px solid #D9D4C8;color:#405966;text-decoration:none" class="almond-contact-card">{{ icons.phone }}<span style="font-weight:700;font-size:15px">{{ copy.k006 }}</span><span style="font-size:14px;color:#44545D">202-373-8695</span></a>
-            <a href="sms:+12023738695" style="min-height:64px;padding:12px 16px;display:flex;flex-direction:column;justify-content:center;border:1px solid #D9D4C8;color:#405966;text-decoration:none" class="almond-contact-card">{{ icons.message }}<span style="font-weight:700;font-size:15px">{{ copy.k007 }}</span><span style="font-size:14px;color:#44545D">202-373-8695</span></a>
-            <a href="https://wa.me/12023738695" target="_blank" rel="noopener" style="min-height:64px;padding:12px 16px;display:flex;flex-direction:column;justify-content:center;border:1px solid #D9D4C8;color:#405966;text-decoration:none" class="almond-contact-card">{{ icons.message }}<span style="font-weight:700;font-size:15px">{{ copy.k097 }}</span><span style="font-size:14px;color:#44545D">202-373-8695</span></a>
-            <a href="mailto:almondubs@gmail.com" style="min-height:64px;padding:12px 16px;display:flex;flex-direction:column;justify-content:center;border:1px solid #D9D4C8;color:#405966;text-decoration:none" class="almond-contact-card">{{ icons.email }}<span style="font-weight:700;font-size:15px">{{ copy.k098 }}</span><span style="font-size:14px;color:#44545D;word-break:break-all">{{ copy.k062 }}</span></a>
+            <a href="tel:+12023738695" style="min-height:64px;padding:12px 16px;display:flex;flex-direction:column;justify-content:center;border:1px solid var(--almond-border);color:var(--almond-ink);text-decoration:none" class="almond-contact-card">{{ icons.phone }}<span style="font-weight:700;font-size:15px">{{ copy.k006 }}</span><span style="font-size:14px;color:var(--almond-ink)">202-373-8695</span></a>
+            <a href="sms:+12023738695" style="min-height:64px;padding:12px 16px;display:flex;flex-direction:column;justify-content:center;border:1px solid var(--almond-border);color:var(--almond-ink);text-decoration:none" class="almond-contact-card">{{ icons.message }}<span style="font-weight:700;font-size:15px">{{ copy.k007 }}</span><span style="font-size:14px;color:var(--almond-ink)">202-373-8695</span></a>
+            <a href="https://wa.me/12023738695" target="_blank" rel="noopener" style="min-height:64px;padding:12px 16px;display:flex;flex-direction:column;justify-content:center;border:1px solid var(--almond-border);color:var(--almond-ink);text-decoration:none" class="almond-contact-card">{{ icons.message }}<span style="font-weight:700;font-size:15px">{{ copy.k097 }}</span><span style="font-size:14px;color:var(--almond-ink)">202-373-8695</span></a>
+            <a href="mailto:almondubs@gmail.com" style="min-height:64px;padding:12px 16px;display:flex;flex-direction:column;justify-content:center;border:1px solid var(--almond-border);color:var(--almond-ink);text-decoration:none" class="almond-contact-card">{{ icons.email }}<span style="font-weight:700;font-size:15px">{{ copy.k098 }}</span><span style="font-size:14px;color:var(--almond-ink);word-break:break-all">{{ copy.k062 }}</span></a>
           </div>
         </div>
-        <div style="background:#F1EADF;padding:clamp(24px,3cqw,36px)">
+        <div style="background:var(--almond-surface);padding:clamp(24px,3cqw,36px)">
           <h3 style="font-family:'Cormorant Garamond',Georgia,serif;font-weight:500;font-size:28px;margin:0 0 12px">{{ copy.k099 }}</h3>
-          <p style="font-size:14px;line-height:1.65;color:#44545D;margin:0 0 18px">{{ copy.k100 }} <a href="mailto:almondubs@gmail.com" class="almond-link-with-icon">{{ icons.email }}{{ copy.k101 }}</a>.</p>
+          <p style="font-size:14px;line-height:1.65;color:var(--almond-ink);margin:0 0 18px">{{ copy.k100 }} <a href="mailto:almondubs@gmail.com" class="almond-link-with-icon">{{ icons.email }}{{ copy.k101 }}</a>.</p>
           <sc-if value="{{ formNotSent }}" hint-placeholder-val="{{ true }}">
             <div style="display:flex;flex-direction:column;gap:14px">
-              <label style="display:flex;flex-direction:column;gap:6px;font-size:14px;font-weight:600">{{ copy.k102 }}<input value="{{ fName }}" onChange="{{ onFName }}" style="height:50px;border:1px solid #D9D4C8;background:#F5F3EA;padding:0 14px;font-size:16px;color:#405966"></label>
-              <label style="display:flex;flex-direction:column;gap:6px;font-size:14px;font-weight:600">{{ copy.k103 }}<input value="{{ fContact }}" onChange="{{ onFContact }}" style="height:50px;border:1px solid #D9D4C8;background:#F5F3EA;padding:0 14px;font-size:16px;color:#405966"></label>
-              <label style="display:flex;flex-direction:column;gap:6px;font-size:14px;font-weight:600">{{ copy.k104 }}<textarea value="{{ fMsg }}" onChange="{{ onFMsg }}" rows="4" style="border:1px solid #D9D4C8;background:#F5F3EA;padding:12px 14px;font-size:16px;color:#405966;resize:vertical"></textarea></label>
-              <button onClick="{{ submitForm }}" style="align-self:flex-start;height:52px;padding:0 28px;background:#69808B;color:#031017;border:none;border-radius:2px;font-size:15px;font-weight:600;cursor:pointer">{{ copy.k105 }}</button>
+              <label style="display:flex;flex-direction:column;gap:6px;font-size:14px;font-weight:600">{{ copy.k102 }}<input value="{{ fName }}" onChange="{{ onFName }}" style="height:50px;border:1px solid var(--almond-border);background:var(--almond-ivory);padding:0 14px;font-size:16px;color:var(--almond-ink)"></label>
+              <label style="display:flex;flex-direction:column;gap:6px;font-size:14px;font-weight:600">{{ copy.k103 }}<input value="{{ fContact }}" onChange="{{ onFContact }}" style="height:50px;border:1px solid var(--almond-border);background:var(--almond-ivory);padding:0 14px;font-size:16px;color:var(--almond-ink)"></label>
+              <label style="display:flex;flex-direction:column;gap:6px;font-size:14px;font-weight:600">{{ copy.k104 }}<textarea value="{{ fMsg }}" onChange="{{ onFMsg }}" rows="4" style="border:1px solid var(--almond-border);background:var(--almond-ivory);padding:12px 14px;font-size:16px;color:var(--almond-ink);resize:vertical"></textarea></label>
+              <button onClick="{{ submitForm }}" style="align-self:flex-start;height:52px;padding:0 28px;background:var(--almond-blue);color:var(--almond-on-blue);border:none;border-radius:2px;font-size:15px;font-weight:600;cursor:pointer">{{ copy.k105 }}</button>
             </div>
           </sc-if>
           <sc-if value="{{ formSent }}" hint-placeholder-val="{{ false }}">
@@ -512,36 +514,36 @@
 </sc-if>
 
 <sc-if value="{{ isPolicies }}" hint-placeholder-val="{{ false }}">
-  <section style="background:#F1EADF;padding:clamp(56px,8cqw,104px) clamp(20px,5cqw,64px)">
+  <section style="background:var(--almond-surface);padding:clamp(56px,8cqw,104px) clamp(20px,5cqw,64px)">
     <div style="max-width:880px;margin:0 auto;display:flex;flex-direction:column;gap:20px">
-      <div style="display:flex;align-items:center;gap:12px;font-size:12px;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:#405966"><span style="width:28px;height:1px;background:#B79A63"></span>{{ copy.k108 }}</div>
+      <div style="display:flex;align-items:center;gap:12px;font-size:12px;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:var(--almond-ink)"><span style="width:28px;height:1px;background:var(--almond-gold)"></span>{{ copy.k108 }}</div>
       <h1 style="font-family:'Cormorant Garamond',Georgia,serif;font-weight:500;font-size:clamp(44px,5.6cqw,76px);line-height:1.02;margin:0">{{ copy.k109 }}</h1>
-      <p style="font-size:17px;line-height:1.7;color:#44545D;margin:0">{{ copy.k110 }}</p>
+      <p style="font-size:17px;line-height:1.7;color:var(--almond-ink);margin:0">{{ copy.k110 }}</p>
     </div>
   </section>
   <section style="padding:clamp(48px,6cqw,88px) clamp(20px,5cqw,64px) clamp(72px,9cqw,120px)">
     <ol style="max-width:880px;margin:0 auto;padding:0;list-style:none">
-      <li style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:8px 40px;padding:28px 0;border-top:1px solid #E6E2D8"><h2 style="font-family:'Cormorant Garamond',Georgia,serif;font-weight:500;font-size:28px;margin:0;line-height:1.2">{{ copy.k111 }}</h2><p style="font-size:16px;line-height:1.7;color:#44545D;margin:0">{{ copy.k112 }}</p></li>
-      <li style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:8px 40px;padding:28px 0;border-top:1px solid #E6E2D8"><h2 style="font-family:'Cormorant Garamond',Georgia,serif;font-weight:500;font-size:28px;margin:0;line-height:1.2">{{ copy.k113 }}</h2><p style="font-size:16px;line-height:1.7;color:#44545D;margin:0">{{ copy.k114 }}</p></li>
-      <li style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:8px 40px;padding:28px 0;border-top:1px solid #E6E2D8"><h2 style="font-family:'Cormorant Garamond',Georgia,serif;font-weight:500;font-size:28px;margin:0;line-height:1.2">{{ copy.k115 }}</h2><p style="font-size:16px;line-height:1.7;color:#44545D;margin:0">{{ copy.k116 }}</p></li>
-      <li style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:8px 40px;padding:28px 0;border-top:1px solid #E6E2D8"><h2 style="font-family:'Cormorant Garamond',Georgia,serif;font-weight:500;font-size:28px;margin:0;line-height:1.2">{{ copy.k117 }}</h2><p style="font-size:16px;line-height:1.7;color:#44545D;margin:0">{{ copy.k118 }}</p></li>
-      <li style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:8px 40px;padding:28px 0;border-top:1px solid #E6E2D8;border-bottom:1px solid #E6E2D8"><h2 style="font-family:'Cormorant Garamond',Georgia,serif;font-weight:500;font-size:28px;margin:0;line-height:1.2">{{ copy.k119 }}</h2><p style="font-size:16px;line-height:1.7;color:#44545D;margin:0">{{ copy.k120 }} <a href="mailto:almondubs@gmail.com" class="almond-link-with-icon">{{ icons.email }}{{ copy.k062 }}</a>.</p></li>
+      <li style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:8px 40px;padding:28px 0;border-top:1px solid var(--almond-border-soft)"><h2 style="font-family:'Cormorant Garamond',Georgia,serif;font-weight:500;font-size:28px;margin:0;line-height:1.2">{{ copy.k111 }}</h2><p style="font-size:16px;line-height:1.7;color:var(--almond-ink);margin:0">{{ copy.k112 }}</p></li>
+      <li style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:8px 40px;padding:28px 0;border-top:1px solid var(--almond-border-soft)"><h2 style="font-family:'Cormorant Garamond',Georgia,serif;font-weight:500;font-size:28px;margin:0;line-height:1.2">{{ copy.k113 }}</h2><p style="font-size:16px;line-height:1.7;color:var(--almond-ink);margin:0">{{ copy.k114 }}</p></li>
+      <li style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:8px 40px;padding:28px 0;border-top:1px solid var(--almond-border-soft)"><h2 style="font-family:'Cormorant Garamond',Georgia,serif;font-weight:500;font-size:28px;margin:0;line-height:1.2">{{ copy.k115 }}</h2><p style="font-size:16px;line-height:1.7;color:var(--almond-ink);margin:0">{{ copy.k116 }}</p></li>
+      <li style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:8px 40px;padding:28px 0;border-top:1px solid var(--almond-border-soft)"><h2 style="font-family:'Cormorant Garamond',Georgia,serif;font-weight:500;font-size:28px;margin:0;line-height:1.2">{{ copy.k117 }}</h2><p style="font-size:16px;line-height:1.7;color:var(--almond-ink);margin:0">{{ copy.k118 }}</p></li>
+      <li style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:8px 40px;padding:28px 0;border-top:1px solid var(--almond-border-soft);border-bottom:1px solid var(--almond-border-soft)"><h2 style="font-family:'Cormorant Garamond',Georgia,serif;font-weight:500;font-size:28px;margin:0;line-height:1.2">{{ copy.k119 }}</h2><p style="font-size:16px;line-height:1.7;color:var(--almond-ink);margin:0">{{ copy.k120 }} <a href="mailto:almondubs@gmail.com" class="almond-link-with-icon">{{ icons.email }}{{ copy.k062 }}</a>.</p></li>
     </ol>
   </section>
 </sc-if>
 
 <sc-if value="{{ isNotes }}" hint-placeholder-val="{{ false }}">
-  <section style="padding:clamp(56px,8cqw,96px) clamp(20px,5cqw,64px);background:#F5F3EA">
+  <section style="padding:clamp(56px,8cqw,96px) clamp(20px,5cqw,64px);background:var(--almond-ivory)">
     <div style="max-width:960px;margin:0 auto;display:flex;flex-direction:column;gap:40px">
       <div style="display:flex;flex-direction:column;gap:14px">
-        <div style="font-family:ui-monospace,Menlo,monospace;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:#52636D">{{ copy.k121 }}</div>
+        <div style="font-family:ui-monospace,Menlo,monospace;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--almond-muted)">{{ copy.k121 }}</div>
         <h1 style="font-family:'Cormorant Garamond',Georgia,serif;font-weight:500;font-size:clamp(40px,5cqw,64px);line-height:1.04;margin:0">{{ copy.k122 }}</h1>
-        <p style="font-size:16px;line-height:1.7;color:#44545D;margin:0;max-width:44em">{{ copy.k123 }}</p>
+        <p style="font-size:16px;line-height:1.7;color:var(--almond-ink);margin:0;max-width:44em">{{ copy.k123 }}</p>
       </div>
       <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,400px),1fr));gap:40px 56px">
         <div>
-          <h2 style="font-size:13px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:#405966;margin:0 0 14px">{{ copy.k124 }}</h2>
-          <ul style="margin:0;padding:0 0 0 18px;font-size:15px;line-height:1.75;color:#405966">
+          <h2 style="font-size:13px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--almond-ink);margin:0 0 14px">{{ copy.k124 }}</h2>
+          <ul style="margin:0;padding:0 0 0 18px;font-size:15px;line-height:1.75;color:var(--almond-ink)">
             <li>{{ copy.k125 }}</li>
             <li>{{ copy.k126 }}</li>
             <li>{{ copy.k127 }}</li>
@@ -555,8 +557,8 @@
           </ul>
         </div>
         <div>
-          <h2 style="font-size:13px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:#405966;margin:0 0 14px">{{ copy.k135 }}</h2>
-          <ul style="margin:0;padding:0 0 0 18px;font-size:15px;line-height:1.75;color:#405966">
+          <h2 style="font-size:13px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--almond-ink);margin:0 0 14px">{{ copy.k135 }}</h2>
+          <ul style="margin:0;padding:0 0 0 18px;font-size:15px;line-height:1.75;color:var(--almond-ink)">
             <li><strong>{{ copy.k136 }}</strong> {{ copy.k137 }}</li>
             <li><strong>{{ copy.k138 }}</strong> {{ copy.k139 }}</li>
             <li><strong>{{ copy.k140 }}</strong> {{ copy.k141 }}</li>
@@ -568,15 +570,15 @@
           </ul>
         </div>
         <div>
-          <h2 style="font-size:13px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:#405966;margin:0 0 14px">{{ copy.k152 }}</h2>
-          <ul style="margin:0;padding:0 0 0 18px;font-size:15px;line-height:1.75;color:#405966">
+          <h2 style="font-size:13px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--almond-ink);margin:0 0 14px">{{ copy.k152 }}</h2>
+          <ul style="margin:0;padding:0 0 0 18px;font-size:15px;line-height:1.75;color:var(--almond-ink)">
             <li>{{ copy.k153 }}</li>
             <li>{{ copy.k154 }}</li>
           </ul>
         </div>
         <div>
-          <h2 style="font-size:13px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:#405966;margin:0 0 14px">{{ copy.k155 }}</h2>
-          <ul style="margin:0;padding:0 0 0 18px;font-size:15px;line-height:1.75;color:#405966">
+          <h2 style="font-size:13px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--almond-ink);margin:0 0 14px">{{ copy.k155 }}</h2>
+          <ul style="margin:0;padding:0 0 0 18px;font-size:15px;line-height:1.75;color:var(--almond-ink)">
             <li>{{ copy.k156 }}</li>
             <li>{{ copy.k157 }}</li>
             <li>{{ copy.k158 }}</li>
@@ -589,104 +591,104 @@
 </sc-if>
 </main>
 
-<footer style="background:#69808B;color:#031017;border-top:2px solid #B79A63;padding:clamp(56px,7cqw,88px) clamp(20px,5cqw,64px) 32px">
+<footer style="background:var(--almond-surface);color:var(--almond-ink);border-top:2px solid var(--almond-gold);padding:clamp(56px,7cqw,88px) clamp(20px,5cqw,64px) 32px">
   <div data-reveal="1" style="max-width:1200px;margin:0 auto;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:40px">
     <div style="display:flex;flex-direction:column;gap:18px">
 <div class="almond-footer-logo-frame"><img class="almond-footer-logo" src="./assets/almond-logo-gold-transparent.png" alt="ALMOND Beauty Salon" width="1536" height="1024"></div>
-      <p style="font-size:14px;line-height:1.65;color:#031017;margin:0">{{ copy.k160 }}</p>
+      <p style="font-size:14px;line-height:1.65;color:var(--almond-ink);margin:0">{{ copy.k160 }}</p>
     </div>
-    <div style="display:flex;flex-direction:column;gap:10px;font-size:14px;line-height:1.6;color:#031017">
-      <div style="font-size:12px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:#031017;margin-bottom:4px">{{ icons.pin }} {{ copy.k046 }}</div>
+    <div style="display:flex;flex-direction:column;gap:10px;font-size:14px;line-height:1.6;color:var(--almond-ink)">
+      <div style="font-size:12px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--almond-ink);margin-bottom:4px">{{ icons.pin }} {{ copy.k046 }}</div>
       <span>{{ copy.k049 }}<br>{{ copy.k050 }}</span>
       <span>{{ copy.k052 }}</span>
     </div>
     <div style="display:flex;flex-direction:column;gap:10px;font-size:14px">
-      <div style="font-size:12px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:#031017;margin-bottom:4px">{{ icons.phone }} {{ copy.k095 }}</div>
-      <a href="tel:+12023738695" style="color:#031017;text-decoration:none" class="almond-link-with-icon">{{ icons.phone }}202-373-8695</a>
-      <a href="https://wa.me/12023738695" target="_blank" rel="noopener" style="color:#031017;text-decoration:none" class="almond-link-with-icon">{{ icons.message }}{{ copy.k097 }}</a>
-      <a href="mailto:almondubs@gmail.com" style="color:#031017;text-decoration:none" class="almond-link-with-icon">{{ icons.email }}{{ copy.k062 }}</a>
+      <div style="font-size:12px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--almond-ink);margin-bottom:4px">{{ icons.phone }} {{ copy.k095 }}</div>
+      <a href="tel:+12023738695" style="color:var(--almond-ink);text-decoration:none" class="almond-link-with-icon">{{ icons.phone }}202-373-8695</a>
+      <a href="https://wa.me/12023738695" target="_blank" rel="noopener" style="color:var(--almond-ink);text-decoration:none" class="almond-link-with-icon">{{ icons.message }}{{ copy.k097 }}</a>
+      <a href="mailto:almondubs@gmail.com" style="color:var(--almond-ink);text-decoration:none" class="almond-link-with-icon">{{ icons.email }}{{ copy.k062 }}</a>
     </div>
     <div style="display:flex;flex-direction:column;gap:4px;font-size:14px">
-      <div style="font-size:12px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:#031017;margin-bottom:8px">{{ copy.k161 }}</div>
+      <div style="font-size:12px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--almond-ink);margin-bottom:8px">{{ copy.k161 }}</div>
       <sc-for list="{{ navItems }}" as="n" hint-placeholder-count="5">
-        <button onClick="{{ n.onClick }}" style="background:none;border:none;color:#031017;text-align:left;padding:6px 0;font-size:14px;cursor:pointer">{{ n.label }}</button>
+        <button onClick="{{ n.onClick }}" style="background:none;border:none;color:var(--almond-ink);text-align:left;padding:6px 0;font-size:14px;cursor:pointer">{{ n.label }}</button>
       </sc-for>
     </div>
     <div style="display:flex;flex-direction:column;gap:4px;font-size:14px">
-      <div style="font-size:12px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:#031017;margin-bottom:8px">{{ icons.globe }} {{ copy.k005 }}</div>
+      <div style="font-size:12px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--almond-ink);margin-bottom:8px">{{ icons.globe }} {{ copy.k005 }}</div>
       <sc-for list="{{ langs }}" as="l" hint-placeholder-count="3">
-        <button onClick="{{ l.onClick }}" style="background:none;border:none;color:#031017;text-align:left;padding:6px 0;font-size:14px;cursor:pointer;font-weight:{{ l.weight }}">{{ l.name }}</button>
+        <button onClick="{{ l.onClick }}" style="background:none;border:none;color:var(--almond-ink);text-align:left;padding:6px 0;font-size:14px;cursor:pointer;font-weight:{{ l.weight }}">{{ l.name }}</button>
       </sc-for>
     </div>
   </div>
-  <div style="max-width:1200px;margin:48px auto 0;padding-top:24px;border-top:1px solid rgba(245,243,234,.14);display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px 24px;font-size:13px;color:#031017">
+  <div style="max-width:1200px;margin:48px auto 0;padding-top:24px;border-top:1px solid var(--almond-border);display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px 24px;font-size:13px;color:var(--almond-ink)">
     <span>{{ copy.k162 }}</span>
     <div style="display:flex;gap:20px;flex-wrap:wrap">
-      <button onClick="{{ goPolicies }}" style="background:none;border:none;color:#031017;padding:4px 0;font-size:13px;cursor:pointer">{{ copy.k108 }}</button>
-      <button onClick="{{ goNotes }}" style="background:none;border:none;color:#031017;padding:4px 0;font-size:13px;cursor:pointer;font-family:ui-monospace,Menlo,monospace">{{ copy.k122 }}</button>
+      <button onClick="{{ goPolicies }}" style="background:none;border:none;color:var(--almond-ink);padding:4px 0;font-size:13px;cursor:pointer">{{ copy.k108 }}</button>
+      <button onClick="{{ goNotes }}" style="background:none;border:none;color:var(--almond-ink);padding:4px 0;font-size:13px;cursor:pointer;font-family:ui-monospace,Menlo,monospace">{{ copy.k122 }}</button>
     </div>
   </div>
 </footer>
 
 <div style="position:sticky;bottom:0;z-index:30">
   <sc-if value="{{ chatOpen }}" hint-placeholder-val="{{ false }}">
-    <div role="dialog" aria-label="{{ copy.k163 }}" style="position:absolute;right:16px;bottom:{{ chatPanelBottom }};width:min(360px,calc(100cqw - 32px));background:#F5F3EA;border:1px solid #E1DCD1;box-shadow:0 24px 48px -16px rgba(105,128,139,.28);display:flex;flex-direction:column">
-      <div style="padding:16px 18px;border-bottom:1px solid #ECE8DF;display:flex;justify-content:space-between;align-items:flex-start;gap:12px">
-        <div><div style="font-weight:700;font-size:15px">{{ copy.k164 }}</div><div style="display:flex;align-items:center;gap:6px;font-size:13px;color:#52636D;margin-top:2px"><span style="width:7px;height:7px;border-radius:50%;background:{{ chatDot }}"></span>{{ chatStatus }}</div></div>
-        <button onClick="{{ toggleChat }}" aria-label="{{ copy.k165 }}" style="width:44px;height:44px;margin:-10px -10px 0 0;background:none;border:none;font-size:22px;cursor:pointer;color:#405966">×</button>
+    <div role="dialog" aria-label="{{ copy.k163 }}" style="position:absolute;right:16px;bottom:{{ chatPanelBottom }};width:min(360px,calc(100cqw - 32px));background:var(--almond-ivory);border:1px solid var(--almond-border-soft);box-shadow:0 24px 48px -16px rgba(var(--almond-blue-rgb),.28);display:flex;flex-direction:column">
+      <div style="padding:16px 18px;border-bottom:1px solid var(--almond-border-soft);display:flex;justify-content:space-between;align-items:flex-start;gap:12px">
+        <div><div style="font-weight:700;font-size:15px">{{ copy.k164 }}</div><div style="display:flex;align-items:center;gap:6px;font-size:13px;color:var(--almond-muted);margin-top:2px"><span style="width:7px;height:7px;border-radius:50%;background:{{ chatDot }}"></span>{{ chatStatus }}</div></div>
+        <button onClick="{{ toggleChat }}" aria-label="{{ copy.k165 }}" style="width:44px;height:44px;margin:-10px -10px 0 0;background:none;border:none;font-size:22px;cursor:pointer;color:var(--almond-ink)">×</button>
       </div>
       <sc-if value="{{ chatOnline }}" hint-placeholder-val="{{ true }}">
         <div style="padding:16px 18px;display:flex;flex-direction:column;gap:10px;max-height:280px;overflow:auto">
-          <div style="align-self:flex-start;background:#F1EADF;padding:10px 14px;font-size:15px;line-height:1.5;max-width:85%">{{ copy.k166 }} <a href="mailto:almondubs@gmail.com" class="almond-link-with-icon">{{ icons.email }}{{ copy.k107 }}</a>.</div>
+          <div style="align-self:flex-start;background:var(--almond-surface);padding:10px 14px;font-size:15px;line-height:1.5;max-width:85%">{{ copy.k166 }} <a href="mailto:almondubs@gmail.com" class="almond-link-with-icon">{{ icons.email }}{{ copy.k107 }}</a>.</div>
           <sc-for list="{{ chatLog }}" as="m" hint-placeholder-count="0">
-            <div style="align-self:flex-end;background:#69808B;color:#031017;padding:10px 14px;font-size:15px;line-height:1.5;max-width:85%">{{ m.text }}</div>
+            <div style="align-self:flex-end;background:var(--almond-blue);color:var(--almond-on-blue);padding:10px 14px;font-size:15px;line-height:1.5;max-width:85%">{{ m.text }}</div>
           </sc-for>
-          <sc-if value="{{ chatHasLog }}" hint-placeholder-val="{{ false }}"><div role="status" style="font-size:12px;color:#52636D;text-align:right">{{ copy.k167 }}</div></sc-if>
+          <sc-if value="{{ chatHasLog }}" hint-placeholder-val="{{ false }}"><div role="status" style="font-size:12px;color:var(--almond-muted);text-align:right">{{ copy.k167 }}</div></sc-if>
         </div>
-        <div style="display:flex;border-top:1px solid #ECE8DF">
-          <input value="{{ chatMsg }}" onChange="{{ onChatInput }}" onKeyDown="{{ onChatKey }}" placeholder="{{ copy.k168 }}" aria-label="{{ copy.k169 }}" style="flex:1;min-width:0;height:54px;border:none;outline:none;padding:0 18px;font-size:16px;color:#405966">
-          <button onClick="{{ sendChat }}" style="height:54px;padding:0 18px;background:#69808B;color:#031017;border:none;font-size:14px;font-weight:600;cursor:pointer">{{ copy.k170 }}</button>
+        <div style="display:flex;border-top:1px solid var(--almond-border-soft)">
+          <input value="{{ chatMsg }}" onChange="{{ onChatInput }}" onKeyDown="{{ onChatKey }}" placeholder="{{ copy.k168 }}" aria-label="{{ copy.k169 }}" style="flex:1;min-width:0;height:54px;border:none;outline:none;padding:0 18px;font-size:16px;color:var(--almond-ink)">
+          <button onClick="{{ sendChat }}" style="height:54px;padding:0 18px;background:var(--almond-blue);color:var(--almond-on-blue);border:none;font-size:14px;font-weight:600;cursor:pointer">{{ copy.k170 }}</button>
         </div>
       </sc-if>
       <sc-if value="{{ chatOffline }}" hint-placeholder-val="{{ false }}">
         <div style="padding:18px;display:flex;flex-direction:column;gap:14px">
           <p style="font-size:15px;line-height:1.6;margin:0">{{ copy.k171 }}</p>
-          <a href="mailto:almondubs@gmail.com" style="height:50px;display:flex;align-items:center;justify-content:center;background:#69808B;color:#031017;text-decoration:none;font-size:15px;font-weight:600" class="almond-link-with-icon">{{ icons.email }}{{ copy.k172 }}</a>
+          <a href="mailto:almondubs@gmail.com" style="height:50px;display:flex;align-items:center;justify-content:center;background:var(--almond-blue);color:var(--almond-on-blue);text-decoration:none;font-size:15px;font-weight:600" class="almond-link-with-icon">{{ icons.email }}{{ copy.k172 }}</a>
         </div>
       </sc-if>
     </div>
   </sc-if>
-  <button onClick="{{ toggleChat }}" style="position:absolute;right:16px;bottom:{{ chatBtnBottom }};height:48px;padding:0 18px;display:flex;align-items:center;gap:10px;background:#F5F3EA;color:#405966;border:1px solid #D9D4C8;border-radius:999px;box-shadow:0 8px 24px -10px rgba(105,128,139,.3);font-size:14px;font-weight:600;cursor:pointer"><span style="width:8px;height:8px;border-radius:50%;background:{{ chatDot }}"></span>{{ icons.message }} {{ copy.k163 }}</button>
+  <button onClick="{{ toggleChat }}" style="position:absolute;right:16px;bottom:{{ chatBtnBottom }};height:48px;padding:0 18px;display:flex;align-items:center;gap:10px;background:var(--almond-ivory);color:var(--almond-ink);border:1px solid var(--almond-border);border-radius:999px;box-shadow:0 8px 24px -10px rgba(var(--almond-blue-rgb),.3);font-size:14px;font-weight:600;cursor:pointer"><span style="width:8px;height:8px;border-radius:50%;background:{{ chatDot }}"></span>{{ icons.message }} {{ copy.k163 }}</button>
   <sc-if value="{{ isMobile }}" hint-placeholder-val="{{ false }}">
-    <div class="almond-mobile-actions" style="display:grid;grid-template-columns:1fr 1fr 1.6fr;gap:8px;padding:8px 12px calc(8px + env(safe-area-inset-bottom));background:#F5F3EA;border-top:1px solid #E1DCD1">
-      <a href="tel:+12023738695" style="height:48px;display:flex;align-items:center;justify-content:center;border:1px solid #D9D4C8;color:#405966;text-decoration:none;font-size:15px;font-weight:600" class="almond-link-with-icon">{{ icons.phone }}{{ mobileCall }}</a>
-      <a href="sms:+12023738695" style="height:48px;display:flex;align-items:center;justify-content:center;border:1px solid #D9D4C8;color:#405966;text-decoration:none;font-size:15px;font-weight:600" class="almond-link-with-icon">{{ icons.message }}{{ mobileText }}</a>
-      <button onClick="{{ primaryAction }}" style="height:48px;background:#69808B;color:#031017;border:none;font-size:15px;font-weight:600;cursor:pointer">{{ ctaLabel }}</button>
+    <div class="almond-mobile-actions" style="display:grid;grid-template-columns:1fr 1fr 1.6fr;gap:8px;padding:8px 12px calc(8px + env(safe-area-inset-bottom));background:var(--almond-ivory);border-top:1px solid var(--almond-border-soft)">
+      <a href="tel:+12023738695" style="height:48px;display:flex;align-items:center;justify-content:center;border:1px solid var(--almond-border);color:var(--almond-ink);text-decoration:none;font-size:15px;font-weight:600" class="almond-link-with-icon">{{ icons.phone }}{{ mobileCall }}</a>
+      <a href="sms:+12023738695" style="height:48px;display:flex;align-items:center;justify-content:center;border:1px solid var(--almond-border);color:var(--almond-ink);text-decoration:none;font-size:15px;font-weight:600" class="almond-link-with-icon">{{ icons.message }}{{ mobileText }}</a>
+      <button onClick="{{ primaryAction }}" style="height:48px;background:var(--almond-blue);color:var(--almond-on-blue);border:none;font-size:15px;font-weight:600;cursor:pointer">{{ ctaLabel }}</button>
     </div>
   </sc-if>
 </div>
 
 <sc-if value="{{ modalOpen }}" hint-placeholder-val="{{ false }}">
-  <div onClick="{{ closeModal }}" style="position:fixed;inset:0;z-index:50;background:rgba(105,128,139,.5);display:flex;align-items:center;justify-content:center;padding:16px">
-    <div onClick="{{ stop }}" role="dialog" aria-modal="true" style="background:#F5F3EA;width:100%;max-width:500px;border-top:3px solid #B79A63;padding:clamp(28px,4vw,44px);position:relative;display:flex;flex-direction:column;gap:18px;max-height:calc(100vh - 32px);overflow:auto">
-      <button onClick="{{ closeModal }}" aria-label="{{ copy.k173 }}" style="position:absolute;top:8px;right:8px;width:44px;height:44px;background:none;border:none;font-size:24px;cursor:pointer;color:#405966">×</button>
-      <div style="display:flex;align-items:center;gap:12px;font-size:12px;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:#405966"><span style="width:28px;height:1px;background:#B79A63"></span>{{ modalEyebrow }}</div>
+  <div onClick="{{ closeModal }}" style="position:fixed;inset:0;z-index:50;background:rgba(var(--almond-blue-rgb),.5);display:flex;align-items:center;justify-content:center;padding:16px">
+    <div onClick="{{ stop }}" role="dialog" aria-modal="true" style="background:var(--almond-ivory);width:100%;max-width:500px;border-top:3px solid var(--almond-gold);padding:clamp(28px,4vw,44px);position:relative;display:flex;flex-direction:column;gap:18px;max-height:calc(100vh - 32px);overflow:auto">
+      <button onClick="{{ closeModal }}" aria-label="{{ copy.k173 }}" style="position:absolute;top:8px;right:8px;width:44px;height:44px;background:none;border:none;font-size:24px;cursor:pointer;color:var(--almond-ink)">×</button>
+      <div style="display:flex;align-items:center;gap:12px;font-size:12px;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:var(--almond-ink)"><span style="width:28px;height:1px;background:var(--almond-gold)"></span>{{ modalEyebrow }}</div>
       <h2 style="font-family:'Cormorant Garamond',Georgia,serif;font-weight:500;font-size:36px;line-height:1.1;margin:0">{{ modalTitle }}</h2>
-      <p style="font-size:16px;line-height:1.65;color:#44545D;margin:0">{{ modalBody }}</p>
+      <p style="font-size:16px;line-height:1.65;color:var(--almond-ink);margin:0">{{ modalBody }}</p>
       <sc-if value="{{ modalIsPackage }}" hint-placeholder-val="{{ false }}">
-        <div style="border:1px solid #B79A63;border-radius:14px;padding:18px;display:flex;flex-direction:column;gap:10px">
+        <div style="border:1px solid var(--almond-gold);border-radius:14px;padding:18px;display:flex;flex-direction:column;gap:10px">
           <strong style="font-family:'Cormorant Garamond',Georgia,serif;font-size:42px;font-weight:500">{{ selectedPackage.priceLabel }}</strong>
           <span>{{ selectedPackage.validityLabel }}</span><span>{{ selectedPackage.note }}</span>
         </div>
       </sc-if>
       <sc-if value="{{ showBookingLink }}" hint-placeholder-val="{{ false }}">
-        <a href="{{ bookingUrl }}" target="_blank" rel="noopener" class="almond-link-with-icon" style="height:52px;display:flex;align-items:center;justify-content:center;background:#69808B;color:#031017;text-decoration:none;font-size:15px;font-weight:600">{{ icons.arrow }}{{ copy.k174 }}</a>
+        <a href="{{ bookingUrl }}" target="_blank" rel="noopener" class="almond-link-with-icon" style="height:52px;display:flex;align-items:center;justify-content:center;background:var(--almond-blue);color:var(--almond-on-blue);text-decoration:none;font-size:15px;font-weight:600">{{ icons.arrow }}{{ copy.k174 }}</a>
       </sc-if>
       <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:8px">
-        <a href="tel:+12023738695" style="min-height:60px;padding:10px 14px;display:flex;flex-direction:column;justify-content:center;border:1px solid #D9D4C8;color:#405966;text-decoration:none" class="almond-contact-card">{{ icons.phone }}<span style="font-weight:700;font-size:15px">{{ copy.k006 }}</span><span style="font-size:13px;color:#44545D">202-373-8695</span></a>
-        <a href="sms:+12023738695" style="min-height:60px;padding:10px 14px;display:flex;flex-direction:column;justify-content:center;border:1px solid #D9D4C8;color:#405966;text-decoration:none" class="almond-contact-card">{{ icons.message }}<span style="font-weight:700;font-size:15px">{{ copy.k007 }}</span><span style="font-size:13px;color:#44545D">202-373-8695</span></a>
-        <a href="https://wa.me/12023738695" target="_blank" rel="noopener" style="min-height:60px;padding:10px 14px;display:flex;flex-direction:column;justify-content:center;border:1px solid #D9D4C8;color:#405966;text-decoration:none" class="almond-contact-card">{{ icons.message }}<span style="font-weight:700;font-size:15px">{{ copy.k097 }}</span><span style="font-size:13px;color:#44545D">202-373-8695</span></a>
-        <a href="mailto:almondubs@gmail.com" style="min-height:60px;padding:10px 14px;display:flex;flex-direction:column;justify-content:center;border:1px solid #D9D4C8;color:#405966;text-decoration:none" class="almond-contact-card">{{ icons.email }}<span style="font-weight:700;font-size:15px">{{ copy.k098 }}</span><span style="font-size:13px;color:#44545D">{{ copy.k062 }}</span></a>
+        <a href="tel:+12023738695" style="min-height:60px;padding:10px 14px;display:flex;flex-direction:column;justify-content:center;border:1px solid var(--almond-border);color:var(--almond-ink);text-decoration:none" class="almond-contact-card">{{ icons.phone }}<span style="font-weight:700;font-size:15px">{{ copy.k006 }}</span><span style="font-size:13px;color:var(--almond-ink)">202-373-8695</span></a>
+        <a href="sms:+12023738695" style="min-height:60px;padding:10px 14px;display:flex;flex-direction:column;justify-content:center;border:1px solid var(--almond-border);color:var(--almond-ink);text-decoration:none" class="almond-contact-card">{{ icons.message }}<span style="font-weight:700;font-size:15px">{{ copy.k007 }}</span><span style="font-size:13px;color:var(--almond-ink)">202-373-8695</span></a>
+        <a href="https://wa.me/12023738695" target="_blank" rel="noopener" style="min-height:60px;padding:10px 14px;display:flex;flex-direction:column;justify-content:center;border:1px solid var(--almond-border);color:var(--almond-ink);text-decoration:none" class="almond-contact-card">{{ icons.message }}<span style="font-weight:700;font-size:15px">{{ copy.k097 }}</span><span style="font-size:13px;color:var(--almond-ink)">202-373-8695</span></a>
+        <a href="mailto:almondubs@gmail.com" style="min-height:60px;padding:10px 14px;display:flex;flex-direction:column;justify-content:center;border:1px solid var(--almond-border);color:var(--almond-ink);text-decoration:none" class="almond-contact-card">{{ icons.email }}<span style="font-weight:700;font-size:15px">{{ copy.k098 }}</span><span style="font-size:13px;color:var(--almond-ink)">{{ copy.k062 }}</span></a>
       </div>
     </div>
   </div>
@@ -705,7 +707,7 @@ class Component extends DCLogic {
   progRef = React.createRef();
   pageForReveal = this.state.page;
   ROOM = [{t:'Relax',d:'Settle in, rest, and let someone else take care of things.'},{t:'Work',d:'Take a call or catch up on email behind a closed door.'},{t:'Watch a film',d:'Put on a movie or a series during your appointment.'},{t:'Refreshments',d:'Enjoy something to drink while you are looked after.'},{t:'Conversation or quiet',d:'Chat with your technician, or simply enjoy the silence.'}];
-  TINTS = ['linear-gradient(160deg,#F3EEE4,#E5E1D7)','linear-gradient(200deg,#EFE6D8,#EBE3D5)','linear-gradient(140deg,#EEE8DC,#F3ECDF)','linear-gradient(180deg,#F5F0E7,#E1D9C9)','linear-gradient(120deg,#E5E1D7,#F6F2EA)'];
+  TINTS = ['linear-gradient(160deg,var(--almond-surface),var(--almond-surface-deep))','linear-gradient(200deg,var(--almond-surface),var(--almond-surface-deep))','linear-gradient(140deg,var(--almond-surface),var(--almond-surface))','linear-gradient(180deg,var(--almond-ivory),var(--almond-surface-deep))','linear-gradient(120deg,var(--almond-surface-deep),var(--almond-ivory))'];
   T = {
     en:{nav:['Services & Prices','About','Gallery','Location & Contact','Policies'],cta:'Contact us',book:'Book now',ctaNote:'Online booking opens soon',eyebrow:'Opening soon · Woodley Park, Washington, DC',h1:'Nail care, in a space of your own.',sub:'Every manicure and pedicure takes place in a private, fully equipped room. Relax, work, watch a film, or simply enjoy the quiet.',explore:'Explore services',promo:'Opening soon at 2629 Connecticut Ave NW, Suite 200. Your private nail-care space in Woodley Park.',promoLive:'Now open at 2629 Connecticut Ave NW, Suite 200. Book your private room online.',menu:'Menu',close:'Close'},
     uk:{nav:['Послуги та ціни','Про нас','Галерея','Адреса та контакти','Правила'],cta:'Зв’язатися',book:'Записатися',ctaNote:'Онлайн-запис незабаром',eyebrow:'Незабаром відкриття · Вудлі-Парк, Вашингтон',h1:'Догляд за нігтями у просторі лише для вас.',sub:'Кожен манікюр і педикюр — в окремій, повністю обладнаній кімнаті. Відпочивайте, працюйте, дивіться фільм або просто насолоджуйтеся тишею.',explore:'Переглянути послуги',promo:'Незабаром відкриття: 2629 Connecticut Ave NW, Suite 200. Ваш приватний простір для догляду за нігтями у Вудлі-Парку.',promoLive:'Ми відкрилися: 2629 Connecticut Ave NW, Suite 200. Записуйтеся онлайн.',menu:'Меню',close:'Закрити'},
@@ -748,7 +750,7 @@ class Component extends DCLogic {
   }
   changeLanguage(lang){ this.setState({lang,menu:false}); document.documentElement.lang=lang; document.title=window.AlmondI18n.translate('ALMOND Beauty Salon — Design Preview',lang); }
   go(p){ this.setState({page:p,menu:false}); try{ window.scrollTo({top:0}); }catch(e){} }
-  chip(label, active, onClick){ return {label,onClick,bg:active?'#69808B':'#F5F3EA',fg:active?'#031017':'#405966',border:active?'#B79A63':'#D9D4C8'}; }
+  chip(label, active, onClick){ return {label,onClick,bg:active?'var(--almond-blue)':'var(--almond-ivory)',fg:active?'var(--almond-on-blue)':'var(--almond-ink)',border:active?'var(--almond-gold)':'var(--almond-border)'}; }
   renderVals(){
     const s=this.state, p=this.props;
     const live=window.AlmondSite.openingConfirmed;
@@ -775,39 +777,39 @@ class Component extends DCLogic {
     const cats=(s.cat==='All'?this.CATS:this.CATS.filter(c=>c.id===s.cat)).map(c=>{const photo=c.id==='Manicures'?photos[0]:c.id==='Add-ons'?photos[2]:null;return {...c,hasPhoto:!!photo,isPlaceholder:!photo,photo:photo?.src,photoAlt:photo?.caption,photoFocus:photo?.focus};});
     const gal=photos.filter(g=>s.gal==='All'||g.tags.includes(s.gal));
     const chatBtnBottom = isMobile ? '80px' : '20px';
-    const ST='repeating-linear-gradient(135deg,rgba(105,128,139,.06) 0 1px,transparent 1px 12px),';
+    const ST='repeating-linear-gradient(135deg,rgba(var(--almond-blue-rgb),.06) 0 1px,transparent 1px 12px),';
     const TT=this.TINTS, E=React.createElement;
     const svcCat=this.CATS.find(c=>c.id===s.svcTab)||this.CATS[0];
     const svcPhotos=s.svcTab==='Manicures'?[photos[0],photos[1],photos[4]]:s.svcTab==='Add-ons'?[photos[2],photos[5],photos[4]]:[null,null,null];
     const sel=svcCat.items[s.svcSel]||svcCat.items[0];
     const r=this.ROOM[s.room];
     const words=live?['Private rooms','Gel manicures','SMART pedicures','Nail design','Woodley Park','Now booking']:['Private rooms','Gel manicures','SMART pedicures','Nail design','Woodley Park','Opening soon'];
-    const run=k=>words.map((w,i)=>E(React.Fragment,{key:k+i},E('span',{style:{fontFamily:"'Cormorant Garamond',Georgia,serif",fontStyle:'italic',fontSize:'clamp(26px,3cqw,40px)',color:'#405966',whiteSpace:'nowrap'}},window.AlmondI18n.translate(w,s.lang)),E('span',{style:{width:8,height:8,background:'#B79A63',transform:'rotate(45deg)',flex:'none'}})));
-    const orn=(st)=>E('div',{'aria-hidden':true,style:Object.assign({position:'absolute',border:'1px solid #B79A63',borderRadius:'50%',animation:'almondFloat 10s ease-in-out infinite',pointerEvents:'none'},st)});
+    const run=k=>words.map((w,i)=>E(React.Fragment,{key:k+i},E('span',{style:{fontFamily:"'Cormorant Garamond',Georgia,serif",fontStyle:'italic',fontSize:'clamp(26px,3cqw,40px)',color:'var(--almond-ink)',whiteSpace:'nowrap'}},window.AlmondI18n.translate(w,s.lang)),E('span',{style:{width:8,height:8,background:'var(--almond-gold)',transform:'rotate(45deg)',flex:'none'}})));
+    const orn=(st)=>E('div',{'aria-hidden':true,style:Object.assign({position:'absolute',border:'1px solid var(--almond-gold)',borderRadius:'50%',animation:'almondFloat 10s ease-in-out infinite',pointerEvents:'none'},st)});
     return window.AlmondI18n.translateTree({
       copy:window.AlmondCopy, mobileCall:'Phone', mobileText:'SMS',
       icons:Object.fromEntries(window.AlmondIcons.names.map(name=>[name,window.AlmondIcons.make(name)])),
       packages, selectedPackage, modalIsPackage:s.modal==='package',
       directionsUrl:'https://www.google.com/maps/dir/?api=1&destination='+encodeURIComponent(window.AlmondSite.address),
       mapUrl:'https://maps.google.com/maps?q='+encodeURIComponent(window.AlmondSite.address)+'&t=m&z=16&output=embed&hl='+s.lang,
-      marquee:E('div',{'aria-hidden':true,style:{overflow:'hidden',borderBottom:'1px solid #ECE8DF',padding:'22px 0',background:'#F5F3EA'}},E('div',{style:{display:'flex',alignItems:'center',gap:40,paddingRight:40,width:'max-content',animation:'almondMarquee 40s linear infinite'}},...run('a'),...run('b'))),
+      marquee:E('div',{'aria-hidden':true,style:{overflow:'hidden',borderBottom:'1px solid var(--almond-border-soft)',padding:'22px 0',background:'var(--almond-ivory)'}},E('div',{style:{display:'flex',alignItems:'center',gap:40,paddingRight:40,width:'max-content',animation:'almondMarquee 40s linear infinite'}},...run('a'),...run('b'))),
       heroMedia:E('video',{ref:this.videoRef,className:'almond-hero-video',src:'./assets/almond-home-loop-blue-first.mp4',poster:'./assets/almond-nail-film-2-poster.jpg',autoPlay:!this.reduce && !s.videoPaused,muted:true,loop:true,playsInline:true,preload:'metadata','aria-label':window.AlmondI18n.translate('Nail-care close-up',s.lang),onPlay:()=>this.setState({videoPlaying:true}),onPause:()=>this.setState({videoPlaying:false})}),
       videoToggleLabel:s.videoPlaying?'Pause video':'Play video',
       videoToggleIcon:E('span',{'aria-hidden':true},s.videoPlaying?'Ⅱ':'▶'),
       toggleVideo:()=>{const video=this.videoRef.current;if(!video)return;if(video.paused){this.setState({videoPaused:false});const play=video.play();if(play && play.catch)play.catch(()=>this.setState({videoPlaying:false}));}else{video.pause();this.setState({videoPaused:true});}},
       pkgOrnament:orn({top:'-60px',right:'-40px',width:'240px',height:'400px',opacity:.7}),
-      svcTabs:['Manicures','Pedicures','Add-ons'].map(c=>({label:c,onClick:()=>this.setState({svcTab:c,svcSel:0,svcFrame:0}),color:s.svcTab===c?'#405966':'#52636D',line:s.svcTab===c?'#B79A63':'transparent'})),
-      svcList:svcCat.items.map((it,i)=>({name:it.name,price:it.price,from:!!it.from,desc:it.desc||'',active:i===s.svcSel,showDesc:i===s.svcSel&&!!it.desc,onClick:()=>this.setState({svcSel:i,svcFrame:0}),bg:i===s.svcSel?'#F1EADF':'transparent',pad:i===s.svcSel?'20px':'0px'})),
+      svcTabs:['Manicures','Pedicures','Add-ons'].map(c=>({label:c,onClick:()=>this.setState({svcTab:c,svcSel:0,svcFrame:0}),color:s.svcTab===c?'var(--almond-ink)':'var(--almond-muted)',line:s.svcTab===c?'var(--almond-blue)':'transparent'})),
+      svcList:svcCat.items.map((it,i)=>({name:it.name,price:it.price,from:!!it.from,desc:it.desc||'',active:i===s.svcSel,showDesc:i===s.svcSel&&!!it.desc,onClick:()=>this.setState({svcSel:i,svcFrame:0}),bg:i===s.svcSel?'var(--almond-surface)':'transparent',pad:i===s.svcSel?'20px':'0px'})),
       svcFrames:svcPhotos.map((photo,i)=>({opacity:i===s.svcFrame?1:0,hasPhoto:!!photo,isPlaceholder:!photo,src:photo?.src,alt:photo?.caption,focus:photo?.focus||'50% 50%',bg:ST+TT[i],label:photo?photo.caption:'Pedicure photograph'})),
       svcPhotoCaption:svcPhotos[s.svcFrame]?.caption||'Pedicure photograph',
       svcCounter:'0'+(s.svcFrame+1)+' / 03',
       svcPrev:()=>this.setState(x=>({svcFrame:(x.svcFrame+2)%3})), svcNext:()=>this.setState(x=>({svcFrame:(x.svcFrame+1)%3})),
-      roomTabs:this.ROOM.map((m,i)=>({label:m.t,num:'0'+(i+1),onClick:()=>this.setState({room:i,roomAuto:false}),bg:i===s.room?'#69808B':'transparent',fg:i===s.room?'#031017':'#405966',border:i===s.room?'#B79A63':'#CFC8B9'})),
+      roomTabs:this.ROOM.map((m,i)=>({label:m.t,num:'0'+(i+1),onClick:()=>this.setState({room:i,roomAuto:false}),bg:i===s.room?'var(--almond-blue)':'transparent',fg:i===s.room?'var(--almond-on-blue)':'var(--almond-ink)',border:i===s.room?'var(--almond-gold)':'var(--almond-border)'})),
       roomFrames:this.ROOM.map((m,i)=>({opacity:i===s.room?1:0,scale:i===s.room?1.05:1,bg:ST+TT[i],label:'Private room · '+m.t.toLowerCase()+' · to be photographed at ALMOND'})),
       roomNum:'0'+(s.room+1), roomTitle:r.t, roomText:r.d,
-      roomProgress:(s.roomAuto&&!this.reduce)?E('div',{key:'p'+s.room,style:{height:2,background:'#B79A63',animation:'almondProgress 5s linear forwards'}}):E('div',{style:{height:2,width:'100%',background:'#B79A63'}}),
+      roomProgress:(s.roomAuto&&!this.reduce)?E('div',{key:'p'+s.room,style:{height:2,background:'var(--almond-gold)',animation:'almondProgress 5s linear forwards'}}):E('div',{style:{height:2,width:'100%',background:'var(--almond-gold)'}}),
       rootRef:this.rootRef, progRef:this.progRef,
-      outerBg: framed ? '#E4E0D7' : '#F5F3EA',
+      outerBg: framed ? 'var(--almond-surface-deep)' : 'var(--almond-ivory)',
       frameMax: framed ? '390px' : 'none',
       promo: live ? t.promoLive : t.promo,
       eyebrow:t.eyebrow, h1:t.h1, sub:t.sub, explore:t.explore,
@@ -816,8 +818,8 @@ class Component extends DCLogic {
       showDesktopNav:!isCompact, isCompact, isMobile,
       showMobileMenu: isCompact && s.menu, menuLabel: s.menu?t.close:t.menu,
       toggleMenu:()=>this.setState({menu:!s.menu}),
-      navItems: ids.map((id,i)=>({label:t.nav[i], onClick:()=>this.go(id), color:'#405966', line:s.page===id?'#B79A63':'transparent'})),
-      langs: [['en','EN','English'],['uk','UA','Українська'],['ru','RU','Русский']].map(([c,code,name])=>({code,name,onClick:()=>this.changeLanguage(c),color:s.lang===c?'#405966':'#52636D',weight:s.lang===c?700:500,bg:s.lang===c?'#69808B':'#F5F3EA',fg:s.lang===c?'#031017':'#405966'})),
+      navItems: ids.map((id,i)=>({label:t.nav[i], onClick:()=>this.go(id), color:'var(--almond-ink)', line:s.page===id?'var(--almond-blue)':'transparent'})),
+      langs: [['en','EN','English'],['uk','UA','Українська'],['ru','RU','Русский']].map(([c,code,name])=>({code,name,onClick:()=>this.changeLanguage(c),color:s.lang===c?'var(--almond-ink)':'var(--almond-muted)',weight:s.lang===c?700:500,bg:s.lang===c?'var(--almond-blue)':'var(--almond-ivory)',fg:s.lang===c?'var(--almond-on-blue)':'var(--almond-ink)'})),
       goHome:()=>this.go('home'), goServices:()=>this.go('services'), goGallery:()=>this.go('gallery'), goPolicies:()=>this.go('policies'), goNotes:()=>this.go('notes'),
       isHome:s.page==='home', isServices:s.page==='services', isAbout:s.page==='about', isGallery:s.page==='gallery', isLocation:s.page==='location', isPolicies:s.page==='policies', isNotes:s.page==='notes',
       featuredMani:this.CATS[0].items.slice(0,3), pedicures:this.CATS[1].items,
@@ -839,7 +841,7 @@ class Component extends DCLogic {
       chatOpen:s.chat, toggleChat:()=>this.setState({chat:!s.chat}),
       chatOnline:online, chatOffline:!online,
       chatStatus: online ? 'Daytime demo · not connected' : 'After-hours demo · not connected',
-      chatDot: online ? '#69808B' : '#A6A9B3',
+      chatDot: online ? 'var(--almond-blue)' : '#A6A9B3',
       chatLog:s.chatLog, chatHasLog:s.chatLog.length>0, chatMsg:s.chatMsg,
       onChatInput:e=>this.setState({chatMsg:e.target.value}),
       sendChat:()=>{ const v=s.chatMsg.trim(); if(v) this.setState({chatLog:[...s.chatLog,{text:v}],chatMsg:''}); },

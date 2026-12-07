@@ -41,8 +41,7 @@ test('composed photo labels and gift-card dialogs translate all surrounding text
 
 test('new palette, booking and video feedback translates while corrected names and address stay exact', () => {
   const updatedCopy = [
-    'Swiss Coffee, Artifact blue, and champagne gold.',
-    'Color: Swiss Coffee, Artifact blue, and champagne gold.',
+    'Color: ivory, deep blue, and warm gold from the ALMOND logo.',
     'Book with Fresha',
     'Choose your service, technician, and appointment time on Fresha.',
     'ALMOND’s booking link is being connected. Please contact us to arrange your visit.',
@@ -69,6 +68,10 @@ test('new palette, booking and video feedback translates while corrected names a
   }
   assert.ok(!JSON.stringify(i18n.catalog).includes('2639 Connecticut'));
   assert.ok(!JSON.stringify(i18n.catalog).includes('Olisia Karpets'));
+  const palette = 'Color: ivory, deep blue, and warm gold from the ALMOND logo.';
+  assert.equal(readBrowserData('copy.js', 'AlmondCopy').k157, palette);
+  assert.equal(i18n.translate(palette, 'uk'), 'Кольори: слонова кістка, глибокий синій і тепле золото з логотипа ALMOND.');
+  assert.equal(i18n.translate(palette, 'ru'), 'Цвета: слоновая кость, глубокий синий и тёплое золото из логотипа ALMOND.');
 });
 
 test('translated display trees preserve behavior, structural keys, refs and user text', () => {

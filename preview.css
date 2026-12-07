@@ -1,9 +1,21 @@
+/* Colors follow the owner’s gold-and-blue ALMOND logo. */
 :root {
-  --almond-ivory: #F5F3EA;
-  --almond-blue: #69808B;
-  --almond-ink: #405966;
-  --almond-on-blue: #031017;
-  --almond-gold: #B79A63;
+  --almond-ivory: #FBF8F1;
+  --almond-blue: #406375;
+  --almond-blue-hover: #355D73;
+  --almond-ink: #243F4D;
+  --almond-muted: #53636B;
+  --almond-on-blue: #FBF8F1;
+  --almond-gold: #C99A43;
+  --almond-gold-light: #E4BD76;
+  --almond-gold-dark: #91621B;
+  --almond-surface: #F4EBDD;
+  --almond-surface-deep: #EDE0CB;
+  --almond-border: #D7C4A4;
+  --almond-border-soft: #E8DECD;
+  --almond-blue-rgb: 64,99,117;
+  --almond-ivory-rgb: 251,248,241;
+  --almond-gold-rgb: 201,154,67;
 }
 
 html, body { background: var(--almond-ivory); color: var(--almond-ink); }
@@ -12,8 +24,35 @@ input, textarea { border-radius: 10px; }
 button, a { -webkit-tap-highlight-color: transparent; }
 button:focus-visible, a:focus-visible, input:focus-visible, textarea:focus-visible {
   outline: 2px solid var(--almond-ink);
-  outline-offset: 4px;
+  outline-offset: 3px;
+  box-shadow: 0 0 0 5px var(--almond-ivory) !important;
 }
+
+h1, h2, h3 { color: var(--almond-blue); }
+.almond-action-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  box-sizing: border-box;
+  min-height: 52px;
+  max-width: 100%;
+  padding: 12px 28px;
+  border: none;
+  background: var(--almond-blue);
+  color: var(--almond-on-blue);
+  font-size: 15px;
+  font-weight: 600;
+  line-height: 1.4;
+  text-align: center;
+  cursor: pointer;
+  transition: background .2s, box-shadow .3s;
+}
+.almond-action-button:hover {
+  background: var(--almond-blue-hover);
+  box-shadow: inset 0 0 0 1px var(--almond-gold), 0 12px 26px -14px rgba(var(--almond-gold-rgb),.9);
+}
+.almond-gallery-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 16px; max-width: 100%; }
+.almond-gallery-arrows { display: flex; gap: 16px; }
 
 .almond-icon { display: inline-block; flex: none; vertical-align: -.2em; }
 .almond-link-with-icon { display: inline-flex; align-items: center; gap: 9px; }
@@ -30,7 +69,7 @@ dt .almond-icon { color: var(--almond-gold); margin-right: 8px; }
 .almond-icon-label { display: inline-flex; align-items: center; gap: 9px; }
 .almond-packages { background: var(--almond-blue); color: var(--almond-on-blue); padding: clamp(64px, 8cqw, 112px) clamp(20px, 5cqw, 64px); }
 .almond-packages-inner { max-width: 1200px; margin: 0 auto; }
-.almond-packages h2 { font-family: 'Cormorant Garamond', Georgia, serif; font-weight: 500; font-size: clamp(38px, 4.6cqw, 62px); line-height: 1.08; margin: 18px 0 32px; }
+.almond-packages h2 { color: var(--almond-on-blue); font-family: 'Cormorant Garamond', Georgia, serif; font-weight: 500; font-size: clamp(38px, 4.6cqw, 62px); line-height: 1.08; margin: 18px 0 32px; }
 .almond-package-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 290px), 1fr)); gap: 22px; }
 .almond-package-card { border: 1px solid var(--almond-gold); border-radius: 20px; background: var(--almond-ivory); color: var(--almond-ink); padding: clamp(24px, 3cqw, 34px); display: flex; flex-direction: column; gap: 18px; min-width: 0; }
 .almond-package-label { display: flex; align-items: center; gap: 9px; font-size: 12px; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; }
@@ -38,7 +77,7 @@ dt .almond-icon { color: var(--almond-gold); margin-right: 8px; }
 .almond-package-card h3 { font-family: 'Cormorant Garamond', Georgia, serif; font-weight: 500; font-size: 36px; line-height: 1.05; margin: 0; }
 .almond-package-card p { font-size: 15px; line-height: 1.65; margin: 0; }
 .almond-package-price { font-family: 'Cormorant Garamond', Georgia, serif; font-size: 52px; font-weight: 500; line-height: 1; margin-top: 4px; }
-.almond-package-terms { font-size: 13px !important; color: #52636D; }
+.almond-package-terms { font-size: 13px !important; color: var(--almond-muted); }
 .almond-package-card ul { list-style: none; padding: 0; margin: 0 0 4px; display: flex; flex-direction: column; gap: 9px; }
 .almond-package-card li { display: flex; align-items: center; gap: 9px; font-size: 14px; line-height: 1.5; }
 .almond-package-card button { margin-top: auto; min-height: 50px; display: flex; justify-content: center; align-items: center; gap: 10px; padding: 12px 18px; background: var(--almond-blue); color: var(--almond-on-blue); border: 0; cursor: pointer; font-size: 14px; font-weight: 600; }
@@ -48,19 +87,19 @@ dt .almond-icon { color: var(--almond-gold); margin-right: 8px; }
 
 .almond-photo-link { display: block; position: absolute; inset: 0; }
 .almond-cover-photo { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center; }
-.almond-service-preview, .almond-home-photo { border: 1px solid #E1DCD1; border-radius: 12px; background: var(--almond-ivory); }
+.almond-service-preview, .almond-home-photo { border: 1px solid var(--almond-border-soft); border-radius: 12px; background: var(--almond-ivory); }
 .almond-service-preview { min-width: 0; padding: 14px; }
 .almond-service-toolbar { display: flex; justify-content: space-between; align-items: center; margin-bottom: 12px; font-size: 13px; font-weight: 700; letter-spacing: .06em; }
 .almond-service-toolbar > div { display: flex; gap: 6px; }
-.almond-service-toolbar button { width: 44px; height: 44px; border: 1px solid #D9D4C8; background: var(--almond-ivory); color: var(--almond-ink); font-size: 18px; cursor: pointer; }
+.almond-service-toolbar button { width: 44px; height: 44px; border: 1px solid var(--almond-border); background: var(--almond-ivory); color: var(--almond-ink); font-size: 18px; cursor: pointer; }
 .almond-service-carousel { position: relative; aspect-ratio: 1 / 1; overflow: hidden; border-radius: 8px; }
 .almond-service-caption { margin-top: 12px; font-size: 14px; line-height: 1.45; }
 .almond-home-photo .almond-photo-link { position: relative; inset: auto; width: calc(100% - 24px); aspect-ratio: 1 / 1; margin: 12px 12px 0; overflow: hidden; border-radius: 8px; }
 .almond-home-photo figcaption { margin: 12px 14px 16px; min-height: 42px; font-size: 14px; line-height: 1.45; color: var(--almond-ink); }
 .almond-service-photo .almond-cover-photo { inset: 12px; width: calc(100% - 24px); height: calc(100% - 24px); }
 .almond-team-portrait { display: block; width: 100%; height: auto; aspect-ratio: 4 / 5; object-fit: cover; }
-.almond-service-photo { position: relative; aspect-ratio: 1 / 1; overflow: hidden; margin-top: 8px; background: #ECE6DA; }
-.almond-photo-pending { display: flex; align-items: flex-end; padding: 14px; background-image: repeating-linear-gradient(135deg,rgba(105,128,139,.06) 0 1px,transparent 1px 12px); }
+.almond-service-photo { position: relative; aspect-ratio: 1 / 1; overflow: hidden; margin-top: 8px; background: var(--almond-surface-deep); }
+.almond-photo-pending { display: flex; align-items: flex-end; padding: 14px; background-image: repeating-linear-gradient(135deg,rgba(var(--almond-blue-rgb),.06) 0 1px,transparent 1px 12px); }
 .almond-photo-pending span { padding: 5px 9px; background: var(--almond-ivory); color: var(--almond-ink); font-size: 12px; }
 .almond-gallery-grid { max-width: 1200px; margin: 0 auto; display: grid; grid-template-columns: repeat(auto-fit,minmax(min(100%,260px),1fr)); gap: 24px; }
 .almond-gallery-grid figure { min-width: 0; margin: 0 !important; }
@@ -71,7 +110,7 @@ dt .almond-icon { color: var(--almond-gold); margin-right: 8px; }
 .almond-portfolio-video-grid { display: grid; grid-template-columns: repeat(auto-fit,minmax(min(100%,280px),1fr)); gap: 24px; }
 .almond-portfolio-video-grid figure { margin: 0; }
 .almond-portfolio-video-grid figcaption { font-size: 14px; margin-top: 12px; }
-.almond-portfolio-video { display: block; width: 100%; height: 520px; max-height: 65vh; background: #E9E4D9; object-fit: contain; border-radius: 8px; }
+.almond-portfolio-video { display: block; width: 100%; height: 520px; max-height: 65vh; background: var(--almond-surface-deep); object-fit: contain; border-radius: 8px; }
 
 .almond-home-logo { width: 172px; height: 116px; overflow: hidden; position: relative; }
 .almond-logo { display: block; width: 270px; height: 180px; max-width: none; position: absolute; left: -49px; top: -17px; }
@@ -82,7 +121,7 @@ dt .almond-icon { color: var(--almond-gold); margin-right: 8px; }
 .almond-film-backdrop { position: absolute; inset: -24px; background: url('./assets/almond-nail-film-2-poster.jpg') center / cover; filter: blur(20px); opacity: .4; }
 .almond-hero-video { display: block; position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; }
 .almond-film-caption { position: absolute; left: 20px; bottom: 84px; right: 20px; display: flex; align-items: flex-start; flex-direction: column; gap: 6px; pointer-events: none; }
-.almond-film-caption span, .almond-film-caption small { color: var(--almond-ink); background: rgba(245,243,234,.96); padding: 6px 10px; font-size: 12px; line-height: 1.4; }
+.almond-film-caption span, .almond-film-caption small { color: var(--almond-ink); background: rgba(var(--almond-ivory-rgb),.96); padding: 6px 10px; font-size: 12px; line-height: 1.4; }
 .almond-film-caption span { font-weight: 700; }
 .almond-video-toggle { position: absolute; left: 20px; bottom: 20px; display: inline-flex; gap: 10px; align-items: center; min-height: 44px; background: var(--almond-ivory); color: var(--almond-ink); border: 1px solid var(--almond-gold); padding: 10px 16px; cursor: pointer; font-weight: 600; }
 

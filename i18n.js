@@ -89,6 +89,7 @@
     ['Color: Warm ivory, deep navy, and champagne gold.','Кольори: тепла слонова кістка, глибокий темно-синій і шампанське золото.','Цвета: тёплая слоновая кость, глубокий тёмно-синий и шампанское золото.'],
     ['Swiss Coffee, Artifact blue, and champagne gold.','Swiss Coffee, синій Artifact і шампанське золото.','Swiss Coffee, синий Artifact и шампанское золото.'],
     ['Color: Swiss Coffee, Artifact blue, and champagne gold.','Кольори: Swiss Coffee, синій Artifact і шампанське золото.','Цвета: Swiss Coffee, синий Artifact и шампанское золото.'],
+    ['Color: ivory, deep blue, and warm gold from the ALMOND logo.','Кольори: слонова кістка, глибокий синій і тепле золото з логотипа ALMOND.','Цвета: слоновая кость, глубокий синий и тёплое золото из логотипа ALMOND.'],
     ['All pages are available in English, Ukrainian, and Russian; final wording is subject to Lillia’s review.','Усі сторінки доступні англійською, українською та російською; остаточні формулювання має перевірити Lillia.','Все страницы доступны на английском, украинском и русском; окончательные формулировки должна проверить Lillia.'],
     ['Google Maps shows the salon address and nearby places in full color.','Кольорова карта Google Maps показує адресу салону та місця поблизу.','Цветная карта Google Maps показывает адрес салона и места поблизости.'],
     ['Buttons have rounded corners and no click animation.','Кнопки мають заокруглені кути й не мають анімації натискання.','У кнопок скруглённые углы, анимация нажатия отсутствует.'],
