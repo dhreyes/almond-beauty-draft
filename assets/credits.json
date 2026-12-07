@@ -1,14 +1,14 @@
 {
-  "reviewed_date": "2026-11-30",
+  "reviewed_date": "2026-12-06",
   "assets": [
     {
       "files": [
-        "almond-logo.png"
+        "almond-logo-gold-transparent.png"
       ],
-      "description": "Latest owner-approved almond-and-leaf ALMOND / BEAUTY SALON logo, supplied as an image on 2026-11-30.",
-      "source": "Owner-provided original image.",
-      "processing": "Copied unchanged. Website CSS crops surrounding blank space for display only.",
-      "status": "Current approved website logo; supersedes the temporary screenshot-derived reproduction."
+      "description": "Gold-and-blue almond-and-leaf ALMOND / BEAUTY SALON logo, supplied by the owner on 2026-12-06.",
+      "source": "Owner-provided logo image.",
+      "processing": "Background extracted with the built-in image editor into an RGBA PNG. Original lettering, gold gradients, and blue accents retained. CSS crops only transparent outer margins.",
+      "status": "Current website logo; supersedes the November 30 blue logo."
     },
     {
       "batch": "owner-photos-2026-11-30",
